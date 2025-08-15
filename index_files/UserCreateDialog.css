@@ -1,0 +1,41 @@
+check_user_account_block#UsersEditTable th{
+    font-size: 14px;
+    font-weight: normal;
+    color: lightgray;
+    padding: 4px;
+}
+#UsersEditTable .form-group{
+    margin-bottom: 0px;
+}
+#UsersEditTable td{
+    padding: 4px;
+}
+#UsersEditTable td.leftTd{
+    text-align: right;
+}
+.leftSide {
+    width: 50%;
+    float: left;
+}
+#crDialLoader{
+    margin-right: 9px;
+    top: 5px;
+    position: relative;
+}
+#emploeeType{
+    display: inline-block;
+    width: 300px;
+    position: absolute;
+    top: 10px;
+    left: 215px;
+}
+.check_user_account_block img {
+    position: relative;
+    top: -2px;
+    left: -5px;
+}
+.check_user_account_block, .check_user_account_block_accept {
+    display: none;
+    position: relative;
+    left: -20px;
+}

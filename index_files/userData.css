@@ -1,0 +1,8 @@
+a.addEmail, a.addPhone, a.delRow {
+    margin-left: -20px;
+    padding-top: 7px;
+    display: block;
+}
+.userdataform h4, .ucoform h4{
+    color: lightgray;
+}

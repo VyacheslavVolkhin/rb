@@ -1,0 +1,23 @@
+.topBlaBla{
+    position: relative;
+}
+.topBlaBla img{
+    width: 527px;
+}
+.topBlaBla div{
+    /*position: absolute;
+    top: 46px;
+    left: 202px;
+    width: 288px;*/
+    font-weight: bold;
+}
+.input-group.date{
+    width: 160px;
+}
+.addgrv{
+    position: absolute;
+    top: 7px;
+}
+.lbs {
+    padding-top: 15px;
+}

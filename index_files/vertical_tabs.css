@@ -1,0 +1,82 @@
+.vtabs .tabs-left, .vtabs .tabs-right {
+  border-bottom: none;
+  padding-top: 15px;
+}
+.vtabs .tabs-left {
+  border-right: 1px solid #ddd;
+}
+.vtabs .tabs-right {
+  border-left: 1px solid #ddd;
+}
+.vtabs .tabs-left>li, .vtabs .tabs-right>li {
+  float: none;
+  margin-bottom: 2px;
+}
+.vtabs .tabs-left>li {
+  margin-right: -1px;
+}
+.vtabs .tabs-right>li {
+  margin-left: -1px;
+}
+.vtabs .tabs-left>li.active>a,
+.vtabs .tabs-left>li.active>a:hover,
+.vtabs .tabs-left>li.active>a:focus {
+  border-bottom-color: #ddd;
+  border-right-color: transparent;
+}
+
+.vtabs .tabs-right>li.active>a,
+.vtabs .tabs-right>li.active>a:hover,
+.vtabs .tabs-right>li.active>a:focus {
+  border-bottom: 1px solid #ddd;
+  border-left-color: transparent;
+}
+.vtabs .tabs-left>li>a {
+  border-radius: 4px 0 0 4px;
+  margin-right: 0;
+  display:block;
+}
+.vtabs .tabs-right>li>a {
+  border-radius: 0 4px 4px 0;
+  margin-right: 0;
+}
+
+
+.vtabsleft > div > .tab-content, .vtabsleft > .tab-content {
+    border-left: 0px none;
+    border-top: 1px solid #ddd;
+    border-right: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+.vtabsright > div > .tab-content, .vtabsright > .tab-content {
+    border-left: 1px solid #ddd;
+    border-top: 1px solid #ddd;
+    border-right: 0px none;
+    border-bottom: 1px solid #ddd;
+}
+.vtabs .tab-content {
+    min-height: 260px;
+    /*overflow: auto;*/
+}
+/*
+.vtabsleft .vtabsmenu {
+    padding-right: 0px;
+    position: relative;
+    z-index: 700;
+}
+.vtabsleft .vtabscontent {
+    padding-left: 0px;
+    border-left: 1px solid #ddd;
+    margin-left: -1px;
+    position: relative;
+    z-index: 500;
+}
+
+.vtabsleft .vtabscontent .tab-content{
+    padding-left: 0px;
+    border-left: 1px solid #ddd;
+    margin-left: -1px;
+    position: relative;
+    z-index: 500;
+}
+*/

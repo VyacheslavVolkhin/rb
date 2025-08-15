@@ -1,0 +1,6085 @@
+.newheader{
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: row;
+
+}
+.newheadermen{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    justify-items: flex-end;
+}
+
+.main-container {
+    overflow: hidden;
+}
+
+.main-container,
+.main-container * {
+    box-sizing: border-box;
+}
+
+.main-container {
+    position: relative;
+    width: 100%;
+    height: 1469px;
+    margin: 0 auto;
+    background: #f0f1f3;
+    overflow: hidden;
+}
+
+.rectangle {
+    position: fixed;
+    width: 330px;
+    height: 100vh;
+    top: 0;
+    left: -150px;
+    background: linear-gradient(180deg, #0FA7C1 0%, #197BA3 100%);
+    z-index: 197;
+}
+
+.rectangle.active {
+    margin-left: -120px;
+}
+
+#sidebarCollapse.active {
+    margin-left: -5px;
+}
+
+#logo.active {
+    margin: 29px 0 0 282px;
+    width: 35.5px;
+    height: 35.5px;
+}
+
+.linkmenu.active{
+    left: 119px;
+    width: 38px;
+    height: 38px;
+    position: absolute;
+    display: block;
+    z-index: 10000000;
+}
+.linkmenu{
+    left: 2px;
+    width: 38px;
+    height: 38px;
+    position: absolute;
+    display: block;
+    z-index: 10000000;
+    top: 1px;
+}
+#txtico.active {
+    display: none;
+}
+
+#txtico {
+    display: inline-block;
+}
+
+#chevron.active {
+    display: none;
+}
+
+#add-account.active {
+    width: 30px;
+    height: 30px;
+    margin-left: 282px;
+}
+
+#auto-layer-row-dac.active {
+    left: 10px;
+    top: 3px;
+}
+
+
+.tutnicaccaunta.active {
+
+    left: 140px;
+
+}
+.group-2e .active{
+    left: 32px;
+}
+.group-2e {
+    position: absolute;
+    width: 37px;
+    height: 37px;
+    left: 15px;
+    /*background: url(./images/d4f3f797-4ae0-4ce8-98ad-c4087e3bca63.png) no-repeat center;*/
+    background-size: cover;
+    z-index: 227;
+    bottom: 32px;
+}
+
+
+#circle {
+    width: 37px;
+    height: 37px;
+    -webkit-border-radius: 25px;
+    -moz-border-radius: 25px;
+    border-radius: 25px;
+    background: white;
+    font-size: 24px;
+    color: #646464;
+    font-weight: bold;
+}
+
+.fa-angle-right {
+    margin-left: 16px;
+    margin-top: 5px;
+
+}
+
+.fa-angle-left {
+    margin-left: 13px;
+    margin-top: 5px;
+
+}
+
+.group_logo {
+    position: relative;
+    width: 70.5px;
+    height: 70.5px;
+    margin: 29px 0 0 198px;
+    background: url(../index_files/1.png) no-repeat center;
+    background-size: cover;
+    z-index: 226;
+}
+
+.auto-layer-row {
+    position: relative;
+    width: 154px;
+    height: 30px;
+    margin: 10px 0 0 160px;
+    z-index: 225;
+}
+#icon.active {
+    left: 7px;
+}
+#icon{
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: 5px;
+    left: 4px;
+}
+
+
+.billingicon {
+    background: url(./images/icon/lc.png) no-repeat center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: 225;
+    /*overflow: hidden;*/
+}
+
+.actsicon{
+    background: url(./images/icon/acts.png) no-repeat center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: 225;
+    /*overflow: hidden;*/
+}
+
+
+.markicon{
+    background: url(./images/icon/markicon.png) no-repeat center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: 225;
+    /*overflow: hidden;*/
+}
+
+
+.docicon {
+    background: url(./images/icon/docs.png) no-repeat center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: 225;
+    /*overflow: hidden;*/
+}
+
+
+.autoicon {
+    background: url(./images/icon/auto.png) no-repeat center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: 225;
+    /*overflow: hidden;*/
+}
+
+
+.histicon {
+    background: url(./images/icon/hist.png) no-repeat center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: 225;
+    /*overflow: hidden;*/
+}
+
+
+.dovicon {
+    background: url(./images/icon/dov.png) no-repeat center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: 225;
+    /*overflow: hidden;*/
+}
+
+
+.accounticon {
+    background: url(./images/icon/account.png) no-repeat center;
+    background-size: cover;
+    z-index: 206;
+    overflow: hidden;
+}
+.emploeeicon {
+    background: url(./images/icon/emploee.png) no-repeat center;
+    background-size: cover;
+    z-index: 206;
+    overflow: hidden;
+}
+.upravicon {
+    background: url(./images/icon/uprav.png) no-repeat center;
+    background-size: cover;
+    z-index: 206;
+    overflow: hidden;
+}
+
+.utmicon {
+    background: url(./images/icon/utm.png) no-repeat center;
+    background-size: cover;
+    z-index: 206;
+    overflow: hidden;
+}
+.tacticsicon {
+    background: url(./images/icon/tactics.png) no-repeat center;
+    background-size: cover;
+    z-index: 206;
+    overflow: hidden;
+}
+.gkicon {
+    background: url(./images/icon/gk.png) no-repeat center;
+    background-size: cover;
+    z-index: 206;
+    overflow: hidden;
+}
+.noteicon {
+    background: url(./images/icon/notification.png) no-repeat center;
+    background-size: cover;
+    z-index: 206;
+    overflow: hidden;
+}
+.task-ppornwvhwb {
+    background: url(./images/3561a027-3a32-44c9-a889-f27e42266954.png) no-repeat center;
+    background-size: cover;
+    z-index: 223;
+    overflow: hidden;
+}
+
+.notifications-gyoobtkcb {
+    background: url(./images/a1445f82-958a-43ba-b015-407f3891f7a4.png) no-repeat center;
+    background-size: cover;
+    z-index: 224;
+    overflow: hidden;
+}
+
+.textpos{
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: 3px;
+    left: -18px;
+}
+
+.txtico {
+    position: absolute;
+    height: 25px;
+    top: 4px;
+    left: 40px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #f1f2f4;
+    font-size: 15px;
+    line-height: 24.588px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 209;
+}
+
+.accounts {
+    position: absolute;
+    height: 25px;
+    top: 3px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #f1f2f4;
+    line-height: 24.588px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 199;
+}
+
+.tasks {
+    position: absolute;
+    width: 100px;
+    height: 42px;
+    top: 3px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #f1f2f4;
+    line-height: 24.588px;
+    text-align: left;
+    z-index: 200;
+}
+.recpos {
+    position: absolute;
+    left: 140px;
+    top: -1px;
+    margin-top: 13px;
+    z-index: 1000000;
+}
+#chevron{
+    /*position: absolute;*/
+    width: 12px;
+    height: 12px;
+    top: 12px;
+    left: 158px;
+    display: block;
+}
+.chevron-right {
+    background: url(./images/ac8241f0-382c-4720-bba3-456b0e73fc16.png) no-repeat center;
+    background-size: cover;
+    z-index: 202;
+    overflow: hidden;
+}
+
+.chevron-down-w {
+    background: url(./images/down.png) no-repeat center;
+    background-size: cover;
+    z-index: 202;
+    overflow: hidden;
+}
+
+.chevron-down {
+    background: url(./images/02fb20f1-65d2-43c3-a470-b0050c92cc7a.png) no-repeat center;
+    background-size: cover;
+    z-index: 57;
+    overflow: hidden;
+}
+
+.chevron-down-b {
+    background: url(./images/chevron-down.png) no-repeat center;
+    background-size: cover;
+    z-index: 57;
+    overflow: hidden;
+}
+
+.chevron-up-b {
+    background: url(./images/chevron-up.png) no-repeat center;
+    background-size: cover;
+    z-index: 57;
+    overflow: hidden;
+    margin-left: -25px;
+}
+
+
+
+.history {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 22px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #f1f2f4;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21.856px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 211;
+}
+
+.submenu {
+    margin-bottom: -5px;
+}
+
+.submenu .frame_m {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 1px;
+    position: relative;
+    width: 77px;
+    margin: -15px 0 0 200px;
+    z-index: 210;
+    color: #FFFFFF;
+}
+.frame_m li{
+    background-color: rgba(255,255,255, 0);
+    display: block;
+    height: 34px;
+    padding: 5px;
+    z-index: 100001;
+    position: relative;
+    border-radius: 6px;
+    line-height: 15px;
+}
+
+.frame_m li.visible{
+    /*height: 47px;*/
+}
+
+.frame_m li a{
+    background-color: rgba(255,255,255, 0);
+    display: inline-block;
+    /*height: 34px;*/
+    padding: 5px;
+    z-index: 100001;
+    position: relative;
+
+    line-height: 15px;
+    margin-left: -3px;
+}
+
+
+.frame_m li.visible #iconb.active {
+    left: -116px;
+}
+
+#iconb.active {
+    left: 79px;
+}
+
+
+#iconb{
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: -1px;
+    left: -40px;
+}
+#txticob.active {
+    display: none;
+}
+.txticob {
+    position: absolute;
+    height: 25px;
+    top: 1px;
+    left: -6px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei", "Source Han Sans CN", sans-serif;
+    color: #f1f2f4;
+    font-size: 15px;
+    line-height: 24.588px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 209;
+}
+.frame_m li.visible .activepunct.active {
+    width: 38px;
+    left: 118px;
+}
+
+
+
+.activepunct{
+    display: block;
+    height: 34px;
+    line-height: 32px;
+    z-index: 100001;
+    position: relative;
+    border-radius: 6px;
+    width: 160px;
+}
+.frame_m li.visible div{
+    background-color: rgba(255,255,255, .3);
+    margin-left: -44px;
+    /*position: absolute;*/
+    display: block;
+    border-radius: 6px;
+    margin-top: 12px;
+}
+.submenuactive.active {
+    display: block;
+    height: 34px;
+    line-height: 32px;
+    z-index: 100001;
+    position: relative;
+    border-radius: 6px;
+    width: 42px;
+    left: 121px;
+}
+
+.submenuactive {
+    display: block;
+    height: 34px;
+    line-height: 32px;
+    z-index: 100001;
+    position: relative;
+    border-radius: 6px;
+    width: 42px;
+    left: 44px;
+}
+
+.menu-hover{
+    background-color: rgba(255,255,255, 0);
+    display: block;
+    height: 34px;
+    padding: 18px;
+    line-height: 32px;
+    z-index: 100001;
+    position: relative;
+    border-radius: 6px;
+    width: 160px;
+}
+
+.menu-hover.active{
+    max-width: 38px;
+    margin-left: 119px;
+    float: right;
+    position: absolute;
+}
+
+.menu-hover a{
+    margin-top: 3px;
+}
+
+.menu-hover.visible{
+    background-color: rgba(255,255,255, .3);
+}
+
+
+
+
+.inficp{
+    margin-top: 10px;
+    margin-left: -5px;
+}
+
+.datacp{
+    color: #0FA7C1;
+}
+
+.datacpbig{
+    color: #197BA3;
+}
+
+.clockcont{
+    width: 17.69px;
+    height: 17.69px;
+    margin-top: 4px;
+    margin-left: -15px;
+}
+.clockicon {
+    display: block;
+    width: 17.69px;
+    height: 17.69px;
+    top: 0;
+    left: 0;
+    background: url(./images/clock.png) no-repeat center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: 225;
+    /*overflow: hidden;*/
+}
+.allmanytext{
+    margin-left: -15px;
+}
+
+.actualTime {
+    margin-top: 0px;
+    margin-left: 5px;
+    width: 31px;
+    height: 31px;
+}
+
+.semibold {
+    font-weight: 600;
+}
+
+.mediumbold {
+    font-weight: 500;
+}
+
+.colorstand{
+    color: #191919;
+}
+
+.spanbtn{
+    width: 31px;
+    height: 31px;
+}
+
+.font18 {
+    height: 25px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    font-size: 18px;
+    line-height: 24.588px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 209;
+}
+
+
+.font16 {
+    height: 25px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    font-size: 16px;
+    line-height: 24.588px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 209;
+}
+
+.font20 {
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    font-size: 20px;
+    line-height: 24.588px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 209;
+}
+
+
+.billing {
+    position: absolute;
+    height: 25px;
+    top: 1px;
+    left: 37px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    font-size: 18px;
+    color: #f1f2f4;
+    line-height: 24.588px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 209;
+}
+
+.rectangle a:hover {
+    text-decoration-line: underline;
+    -webkit-text-decoration-line: underline;
+    text-decoration-color: white;
+    -webkit-text-decoration-color: white;
+}
+
+.rectangle a {
+    text-decoration-line: none;
+    -webkit-text-decoration-line: none;
+}
+
+#txtico:hover {
+    text-decoration-line: underline;
+    /*font-weight: 800;*/
+}
+
+.menubold {
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.menuboldl {
+   /*text-decoration: underline;*/
+}
+
+.menunormal {
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.submenuactive {
+    font-weight: 400;
+    font-size: 14px;
+}
+
+a .submenuactive {
+    /*text-decoration: underline;*/
+}
+
+.submenunormal {
+    font-weight: 400;
+    font-size: 14px;
+
+}
+
+.submenunormal a {
+
+    text-decoration: none;
+}
+
+.operations {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 22px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #f1f2f4;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21.856px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 212;
+}
+
+.auto-layer-row-ea {
+    position: relative;
+    width: 189px;
+    height: 30px;
+    margin: 10px 0 0 171px;
+    z-index: 206;
+}
+
+
+.chevron-right-1 {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: 1px;
+    left: 165px;
+    background: url(./images/2c21e2bd-ff16-40bb-9acc-43b9a168999e.png) no-repeat center;
+    background-size: cover;
+    z-index: 203;
+    overflow: hidden;
+}
+
+.auto-layer-row-c {
+    position: relative;
+    width: 188px;
+    height: 43px;
+    margin: 19px 0 0 172px;
+    z-index: 223;
+}
+
+
+.chevron-right-2 {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: 1px;
+    left: 164px;
+    background: url(./images/bda5dfed-2b56-449d-9408-402e034c9462.png) no-repeat center;
+    background-size: cover;
+    z-index: 204;
+    overflow: hidden;
+}
+
+.auto-layer-row-a {
+    position: relative;
+    width: 189px;
+    height: 30px;
+    margin: 7px 0 0 171px;
+    z-index: 224;
+}
+
+
+.chevron-right-3 {
+    position: absolute;
+    height: 24px;
+    top: 4px;
+    left: 41px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #f1f2f4;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 201;
+}
+
+.rectangle-4 {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: 4px;
+    left: 165px;
+    background: url(./images/b1c119f5-f961-4e9e-a4ac-e0198683674d.png) no-repeat center;
+    background-size: cover;
+    z-index: 205;
+    overflow: hidden;
+}
+
+
+.add-account {
+    position: relative;
+    width: 148px;
+    height: 46px;
+    margin: 34px 0 0 165px;
+    background: #f1f2f4;
+    z-index: 217;
+    border-radius: 5px;
+}
+
+.auto-layer-row-dac {
+    position: absolute;
+    height: 25px;
+    top: 10px;
+    left: 28px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #197ba3;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 25px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 217;
+}
+
+.your-manager.active {
+    left: -200px;
+}
+
+
+.your-manager {
+    position: absolute;
+    width: 124px;
+    height: 16px;
+    top: 15px;
+    left: -14px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #197ba3;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 16px;
+    text-align: right;
+    white-space: nowrap;
+    z-index: 216;
+}
+
+.ellipse {
+    position: relative;
+    width: 177px;
+    height: 57px;
+    margin: 179px 0 0 185px;
+    z-index: 221;
+}
+
+.ellipse.active{
+    position: relative;
+    width: 177px;
+    height: 57px;
+    margin: 179px 0 0 -190px;
+    z-index: 221;
+}
+
+
+.manager {
+    position: relative;
+    width: 177px;
+    height: 57px;
+    margin-top:50px;
+    margin-left: 180px;
+    z-index: 221;
+}
+
+
+.manager.active{
+    position: relative;
+    width: 177px;
+    height: 57px;
+    margin: 50px 0 0 -190px;
+    z-index: 221;
+}
+
+.txticoq {
+    color: #f1f2f4;
+    font-size: 24px;
+    line-height: 24.588px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 209;
+    font-weight: 100;
+}
+
+.txticov{
+    color: #f1f2f4;
+    font-size: 24px;
+    line-height: 30.588px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 209;
+    font-weight: 100;
+}
+
+.quests.active {
+    margin-left: -200px;
+}
+
+
+.quests {
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.txticoq.active {
+    position: absolute;
+    left: 118px;
+}
+
+.txticov.active{
+    position: absolute;
+    left: 130px;
+}
+
+
+
+.txticoq {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: 4px;
+    left: 5px;
+    background: url(./images/quest.png) no-repeat center;
+    background-size: cover;
+    z-index: 205;
+    overflow: hidden;
+}
+
+.txticov {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: 2px;
+    left: 5px;
+    background: url(./images/video.png) no-repeat center;
+    background-size: 28px 28px;
+    z-index: 205;
+    overflow: hidden;
+}
+
+.auto-layer-row-q {
+    position: relative;
+    width: 189px;
+    height: 30px;
+    margin: 50px 0 0 185px;
+    z-index: 225;
+}
+
+.andreenkov-ilya {
+
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 220;
+}
+
+.documents {
+
+    width: 114px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 19.124px;
+    text-align: left;
+    z-index: 221;
+}
+
+.group-5 {
+    position: absolute;
+    width: 48px;
+    height: 48px;
+    top: 5px;
+    left: 0;
+    background: url(./images/76e74767-f92b-4c13-9969-f784cb2b83c1.png) no-repeat center;
+    background-size: cover;
+    z-index: 219;
+    border-radius: 50%;
+}
+
+.textava {
+    position: absolute;
+    left: 115px; /* horizontal alignment */
+    top: 50%; /* vertical alignment */
+    transform: translate(-50%, -50%);
+}
+
+
+.log-out {
+    position: relative;
+    width: 138.348px;
+    height: 24.738px;
+    margin: 21px 0 0 187px;
+    background: url(./images/b968d3f0-7b6c-4b21-9d37-b36df1c7ccd1.png) no-repeat center;
+    background-size: cover;
+    z-index: 222;
+}
+
+.tutnicaccaunta {
+    position: absolute;
+    height: 33px;
+    top: 29px;
+    left: 260px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #646464;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32.784px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 100;
+}
+
+.exit {
+    /*position: absolute;*/
+    width: 24px;
+    height: 24px;
+    top: 24px;
+    /*left: 93%;*/
+    right: 80px;
+    background: url(./images/0f9d522f-27f8-4b00-ab13-2a70a0d47009.png) no-repeat center;
+    background-size: cover;
+    z-index: 4;
+    overflow: hidden;
+}
+
+
+.new-contract {
+   /* position: absolute;*/
+    height: 22px;
+    top: 28px;
+    /*left: 94.5%;*/
+    right: 30px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 21.856px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 3;
+}
+
+
+.rectangle-6 {
+   /* position: absolute;*/
+    height: 19px;
+    top: 26px;
+    right: 110px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #197ba3;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 2;
+}
+
+.last-documents {
+    position: absolute;
+    width: 1082px;
+    height: 104px;
+    top: 102px;
+    left: 273px;
+    background: rgba(15, 167, 193, 0.15);
+    border: 2px dashed #197ba3;
+    z-index: 6;
+    border-radius: 10px;
+}
+
+.frame-7 {
+    position: absolute;
+    height: 14.687px;
+    top: 40.258px;
+    left: 55.017px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #197ba3;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 14.687px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 7;
+}
+
+.group-8 {
+    position: absolute;
+    height: 22px;
+    top: 243px;
+    left: 273px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 21.856px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 8;
+}
+
+.rectangle-9 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 14px;
+    position: absolute;
+    width: 1080px;
+    height: 301px;
+    top: 277px;
+    left: 273px;
+    z-index: 9;
+}
+
+.auto-layer-row-be {
+    flex-shrink: 0;
+    position: relative;
+    width: 1080px;
+    height: 91px;
+    z-index: 10;
+}
+
+.group-4 {
+    position: absolute;
+    width: 1080px;
+    height: 91px;
+    top: 0;
+    left: 0;
+    background: #ffffff;
+    z-index: 11;
+    border-radius: 10px;
+    box-shadow: 0 8px 26px 0 rgba(0, 0, 0, 0.05);
+}
+
+.section-5 {
+    position: absolute;
+    width: 986.484px;
+    height: 45.389px;
+    top: 21px;
+    left: 31px;
+    z-index: 24;
+}
+
+/*.date {
+    position: absolute;
+    height: 19px;
+    top: 0;
+    left: 443px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 12;
+}*/
+
+.group-a {
+    position: absolute;
+    width: 343.484px;
+    height: 39.389px;
+    top: 6px;
+    left: 643px;
+    z-index: 14;
+}
+
+.rectangle-b {
+    position: absolute;
+    width: 158.484px;
+    height: 39.389px;
+    top: 0;
+    left: 0;
+    background: rgba(25, 163, 63, 0.17);
+    z-index: 15;
+    border-radius: 4.281px;
+}
+
+.rectangle-c {
+    position: absolute;
+    width: 158.484px;
+    height: 39.389px;
+    top: 0;
+    left: 185px;
+    background: rgba(15, 167, 193, 0.13);
+    z-index: 19;
+    border-radius: 5px;
+}
+
+.frame-d {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 5px;
+    position: absolute;
+    width: 127px;
+    height: 24px;
+    top: 8px;
+    left: 16px;
+    z-index: 16;
+}
+
+.eye {
+    flex-shrink: 0;
+    position: relative;
+    width: 24px;
+    height: 24px;
+    background: url(./images/39df50d7-6fa5-4ecc-b30a-26e208811c33.png) no-repeat center;
+    background-size: cover;
+    z-index: 17;
+    overflow: hidden;
+}
+
+.link {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 19px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 18;
+}
+
+.frame-e {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 5px;
+    position: absolute;
+    width: 95px;
+    height: 24px;
+    top: 8px;
+    left: 217px;
+    z-index: 20;
+}
+
+.download {
+    flex-shrink: 0;
+    position: relative;
+    width: 24px;
+    height: 24px;
+    background: url(./images/c534d175-7388-4548-ae73-8fff46a9e49c.png) no-repeat center;
+    background-size: cover;
+    z-index: 21;
+    overflow: hidden;
+}
+
+.link-f {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 19px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 22;
+}
+
+.link-10 {
+    position: absolute;
+    height: 22px;
+    top: 13px;
+    left: 0;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 21.856px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 23;
+}
+
+.company {
+    position: absolute;
+    height: 25px;
+    top: 13px;
+    left: 174px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #0fa7c1;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 24.588px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 24;
+}
+
+.reference {
+    position: absolute;
+    height: 19px;
+    top: 52px;
+    left: 474px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 13;
+}
+
+.group-11 {
+    flex-shrink: 0;
+    position: relative;
+    width: 1080px;
+    height: 91px;
+    z-index: 25;
+}
+
+.rectangle-12 {
+    position: absolute;
+    width: 1080px;
+    height: 91px;
+    top: 0;
+    left: 0;
+    background: #ffffff;
+    z-index: 26;
+    border-radius: 10px;
+    box-shadow: 0 8px 26px 0 rgba(0, 0, 0, 0.05);
+}
+
+.auto-layer-row-13 {
+    position: absolute;
+    width: 543.484px;
+    height: 45.389px;
+    top: 21px;
+    left: 474px;
+    z-index: 31;
+}
+
+.date-14 {
+    position: absolute;
+    height: 19px;
+    top: 0;
+    left: 0;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 27;
+}
+
+.group-15 {
+    position: absolute;
+    width: 343.484px;
+    height: 39.389px;
+    top: 6px;
+    left: 200px;
+    z-index: 31;
+}
+
+.rectangle-16 {
+    position: absolute;
+    width: 158.484px;
+    height: 39.389px;
+    top: 0;
+    left: 0;
+    background: rgba(25, 163, 63, 0.17);
+    z-index: 32;
+    border-radius: 4.281px;
+}
+
+.rectangle-17 {
+    position: absolute;
+    width: 158.484px;
+    height: 39.389px;
+    top: 0;
+    left: 185px;
+    background: rgba(15, 167, 193, 0.13);
+    z-index: 36;
+    border-radius: 5px;
+}
+
+.frame-18 {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 5px;
+    position: absolute;
+    width: 127px;
+    height: 24px;
+    top: 8px;
+    left: 16px;
+    z-index: 33;
+}
+
+.eye-19 {
+    flex-shrink: 0;
+    position: relative;
+    width: 24px;
+    height: 24px;
+    background: url(./images/f3195c4a-8fc8-4d92-8c72-f60d85583efc.png) no-repeat center;
+    background-size: cover;
+    z-index: 34;
+    overflow: hidden;
+}
+
+.link-1a {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 19px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 35;
+}
+
+.frame-1b {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 5px;
+    position: absolute;
+    width: 95px;
+    height: 24px;
+    top: 8px;
+    left: 217px;
+    z-index: 37;
+}
+
+.download-1c {
+    flex-shrink: 0;
+    position: relative;
+    width: 24px;
+    height: 24px;
+    background: url(./images/e811d2fa-17cf-476a-a9d5-33b55f803060.png) no-repeat center;
+    background-size: cover;
+    z-index: 38;
+    overflow: hidden;
+}
+
+.link-1d {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 19px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 39;
+}
+
+.auto-layer-row-1e {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    width: 338px;
+    height: 25px;
+    top: 34px;
+    left: 31px;
+    z-index: 30;
+}
+
+.link-1f {
+    flex-shrink: 0;
+    position: relative;
+    height: 22px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 21.856px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 29;
+}
+
+.company-20 {
+    flex-shrink: 0;
+    position: relative;
+    height: 25px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #0fa7c1;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 24.588px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 30;
+}
+
+.reference-21 {
+    position: absolute;
+    height: 19px;
+    top: 52px;
+    left: 474px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 28;
+}
+
+.group-22 {
+    flex-shrink: 0;
+    position: relative;
+    width: 1080px;
+    height: 91px;
+    z-index: 40;
+}
+
+.rectangle-23 {
+    position: absolute;
+    width: 1080px;
+    height: 91px;
+    top: 0;
+    left: 0;
+    background: #ffffff;
+    z-index: 41;
+    border-radius: 10px;
+    box-shadow: 0 8px 26px 0 rgba(0, 0, 0, 0.05);
+}
+
+.auto-layer-row-24 {
+    position: absolute;
+    width: 543.484px;
+    height: 45.389px;
+    top: 21px;
+    left: 474px;
+    z-index: 46;
+}
+
+.date-25 {
+    position: absolute;
+    height: 19px;
+    top: 0;
+    left: 0;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 42;
+}
+
+.group-26 {
+    position: absolute;
+    width: 343.484px;
+    height: 39.389px;
+    top: 6px;
+    left: 200px;
+    z-index: 46;
+}
+
+.rectangle-27 {
+    position: absolute;
+    width: 158.484px;
+    height: 39.389px;
+    top: 0;
+    left: 0;
+    background: rgba(25, 163, 63, 0.17);
+    z-index: 47;
+    border-radius: 4.281px;
+}
+
+.rectangle-28 {
+    position: absolute;
+    width: 158.484px;
+    height: 39.389px;
+    top: 0;
+    left: 185px;
+    background: rgba(15, 167, 193, 0.13);
+    z-index: 51;
+    border-radius: 5px;
+}
+
+.frame-29 {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 5px;
+    position: absolute;
+    width: 127px;
+    height: 24px;
+    top: 8px;
+    left: 16px;
+    z-index: 48;
+}
+
+.eye-2a {
+    flex-shrink: 0;
+    position: relative;
+    width: 24px;
+    height: 24px;
+    background: url(./images/f12d4583-2e6c-4d59-aaac-5a0920620322.png) no-repeat center;
+    background-size: cover;
+    z-index: 49;
+    overflow: hidden;
+}
+
+.link-2b {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 19px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 50;
+}
+
+.frame-2c {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 5px;
+    position: absolute;
+    width: 95px;
+    height: 24px;
+    top: 8px;
+    left: 217px;
+    z-index: 52;
+}
+
+.download-2d {
+    flex-shrink: 0;
+    position: relative;
+    width: 24px;
+    height: 24px;
+    background: url(./images/f25cd814-ca04-44d1-9f3b-8b4aaca5b058.png) no-repeat center;
+    background-size: cover;
+    z-index: 53;
+    overflow: hidden;
+}
+
+.text-1e {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 19px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 54;
+}
+
+.auto-layer-row-fac {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    width: 338px;
+    height: 25px;
+    top: 34px;
+    left: 31px;
+    z-index: 45;
+}
+
+.text-1f {
+    flex-shrink: 0;
+    position: relative;
+    height: 22px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 21.856px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 44;
+}
+
+.text-20 {
+    flex-shrink: 0;
+    position: relative;
+    height: 25px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #0fa7c1;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 24.588px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 45;
+}
+
+.text-21 {
+    position: absolute;
+    height: 19px;
+    top: 52px;
+    left: 474px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 43;
+}
+
+
+
+.text-22 {
+    position: absolute;
+    height: 19px;
+    top: 595px;
+    left: 1250px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 56;
+}
+
+.rectangle-2f {
+    position: absolute;
+    width: 131px;
+    height: 40px;
+    top: 668px;
+    left: 837px;
+    background: #ffffff;
+    border: 1px solid #636363;
+    z-index: 187;
+    border-radius: 5px;
+}
+
+.calendarnew {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: 7px;
+    left: 9px;
+    background: url(./images/b211cfb2-e214-489b-9259-ecd5d5529938.png) no-repeat center;
+    background-size: cover;
+    z-index: 192;
+    overflow: hidden;
+}
+.calendar-ico {
+    float: left;
+    width: 20px;
+    height: 20px;
+    background: url(./images/calendar1.png) no-repeat center;
+    background-size: cover;
+    z-index: 192;
+    overflow: hidden;
+}
+
+.input-with-icon {
+    background: url(./images/b211cfb2-e214-489b-9259-ecd5d5529938.png) white no-repeat 8px center;
+    background-size: 24px 24px;
+    padding-left: 38px;
+    border-radius: 4.2px;
+    -webkit-border-radius: 4.2px;
+    -moz-border-radius: 4.2px;
+}
+
+
+.text-23 {
+    position: absolute;
+    height: 22px;
+    top: 9px;
+    left: 42px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 21.856px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 188;
+}
+
+.rectangle-30 {
+    position: absolute;
+    width: 131px;
+    height: 40px;
+    top: 668px;
+    left: 998px;
+    background: #ffffff;
+    border: 1px solid #636363;
+    z-index: 189;
+    border-radius: 5px;
+}
+
+.calendar-31 {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: 7px;
+    left: 9px;
+    background: url(./images/2e164773-5594-4c51-8b6e-0638d7ac6fcb.png) no-repeat center;
+    background-size: cover;
+    z-index: 193;
+    overflow: hidden;
+}
+
+.text-24 {
+    position: absolute;
+    height: 22px;
+    top: 9px;
+    left: 39px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 21.856px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 190;
+}
+
+.search {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: 675px;
+    left: 1183px;
+    background: url(./images/3aea1036-62ff-469d-8688-6849f5786c15.png) no-repeat center;
+    background-size: cover;
+    z-index: 67;
+    overflow: hidden;
+}
+
+.text-25 {
+    position: absolute;
+    height: 22px;
+    top: 676px;
+    left: 1216px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 21.856px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 66;
+}
+
+.frame-32 {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 9px;
+    position: absolute;
+    width: 234px;
+    height: 22px;
+    top: 677px;
+    left: 383px;
+    z-index: 73;
+}
+
+.rectangle-33 {
+    flex-shrink: 0;
+    position: relative;
+    width: 22px;
+    height: 22px;
+    background: #ffffff;
+    border: 1px solid #636363;
+    z-index: 74;
+    border-radius: 2px;
+}
+
+.text-26 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 22px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 21.856px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 75;
+}
+
+.frame-34 {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 9px;
+    position: absolute;
+    width: 91px;
+    height: 22px;
+    top: 677px;
+    left: 721px;
+    z-index: 79;
+}
+
+.rectangle-35 {
+    flex-shrink: 0;
+    position: relative;
+    width: 22px;
+    height: 22px;
+    background: #ffffff;
+    border: 1px solid #636363;
+    z-index: 80;
+    border-radius: 2px;
+}
+
+.text-27 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 22px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 21.856px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 81;
+}
+
+.frame-36 {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 9px;
+    position: absolute;
+    width: 79px;
+    height: 22px;
+    top: 677px;
+    left: 279px;
+    z-index: 70;
+}
+
+.rectangle-37 {
+    flex-shrink: 0;
+    position: relative;
+    width: 22px;
+    height: 22px;
+    background: #ffffff;
+    border: 1px solid #636363;
+    z-index: 71;
+    border-radius: 2px;
+}
+
+.text-28 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 22px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 21.856px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 72;
+}
+
+.frame-38 {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 9px;
+    position: absolute;
+    width: 54px;
+    height: 22px;
+    top: 677px;
+    left: 642px;
+    z-index: 76;
+}
+
+.rectangle-39 {
+    flex-shrink: 0;
+    position: relative;
+    width: 22px;
+    height: 22px;
+    background: #ffffff;
+    border: 1px solid #636363;
+    z-index: 77;
+    border-radius: 2px;
+}
+
+.text-29 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 22px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 21.856px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 78;
+}
+
+.span- {
+    position: absolute;
+    height: 19px;
+    top: 678px;
+    left: 979px;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 191;
+}
+
+.line {
+    position: absolute;
+    width: 1077px;
+    top: 724px;
+    left: 278px;
+    background: url(./images/f89383c3-30e3-4bde-9b53-2beb495b5286.png) no-repeat center;
+    background-size: cover;
+    z-index: 64;
+}
+
+
+
+.group-d {
+    position: absolute;
+    width: 215px;
+    height: 22px;
+    top: 744px;
+    left: 278px;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 19.364px;
+    text-align: left;
+    text-overflow: initial;
+    white-space: nowrap;
+    z-index: 62;
+}
+
+.text-2b {
+    position: relative;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 19.364px;
+    text-align: left;
+}
+
+.text-2c {
+    position: relative;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #197ba3;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 19.364px;
+    text-align: left;
+}
+
+.text-2d {
+    position: absolute;
+    height: 22px;
+    top: 744px;
+    left: 570px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 21.856px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 63;
+}
+
+.frame-3b {
+    position: absolute;
+    width: 1079px;
+    height: 616.026px;
+    top: 781px;
+    left: 277px;
+    background: #ffffff;
+    z-index: 83;
+    border-radius: 10px;
+    box-shadow: 0 8px 26px 0 rgba(0, 0, 0, 0.05);
+}
+
+.rectangle-3c {
+    position: absolute;
+    width: 1079px;
+    height: 56px;
+    top: 781px;
+    left: 277px;
+    background: rgba(15, 167, 193, 0.15);
+    z-index: 185;
+    border-radius: 10px 10px 0 0;
+}
+
+.text-2e {
+    position: absolute;
+    height: 19px;
+    top: 19.241px;
+    left: 573px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 184;
+}
+
+.section-f {
+    position: absolute;
+    width: 64px;
+    height: 19px;
+    top: 19.242px;
+    left: 316.24px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 19px;
+    text-align: left;
+    text-overflow: initial;
+    white-space: nowrap;
+    z-index: 182;
+}
+
+.text-2f {
+    position: relative;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 19.124px;
+    text-align: left;
+}
+
+.span-tag-name {
+    position: relative;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 19.124px;
+    text-align: left;
+}
+
+.span-tag-name-3d {
+    position: absolute;
+    height: 19px;
+    top: 19.242px;
+    left: 433.494px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 183;
+}
+
+.span-tag-name-3e {
+    position: absolute;
+    height: 19px;
+    top: 19.242px;
+    left: 209.721px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 181;
+}
+
+.span-tag-name-3f {
+    position: absolute;
+    height: 19px;
+    top: 19.242px;
+    left: 19.24px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 88;
+}
+
+.span-tag-name-40 {
+    position: absolute;
+    height: 19px;
+    top: 19.242px;
+    left: 118.329px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 180;
+}
+
+.div-tag-name {
+    position: absolute;
+    width: 1079px;
+    height: 80px;
+    top: 837px;
+    left: 277px;
+    background: rgba(223, 223, 223, 0.2);
+    z-index: 85;
+}
+
+.div-tag-name-41 {
+    position: relative;
+    width: 1025.76px;
+    height: 19px;
+    margin: 31.001px 0 0 19.24px;
+    z-index: 102;
+}
+
+.span-tag-name-42 {
+    position: absolute;
+    height: 19px;
+    top: calc(50% - 9.5px);
+    left: calc(50% - 324.322998046875px);
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 99;
+}
+
+.span-tag-name-43 {
+    position: absolute;
+    height: 19px;
+    top: calc(50% - 9.5px);
+    left: calc(50% - 214.91796875px);
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #197ba3;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 100;
+}
+
+.span-tag-name-44 {
+    position: absolute;
+    height: 19px;
+    top: calc(50% - 9.5px);
+    left: calc(50% - 98.6268310546875px);
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 101;
+}
+
+.span-tag-name-45 {
+    position: absolute;
+    height: 19px;
+    top: calc(50% - 9.5px);
+    left: calc(50% - -40.8797607421875px);
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 102;
+}
+
+.div-tag-name-46 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    width: 145.088px;
+    height: 19px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-353.49%, -50%);
+    z-index: 98;
+}
+
+.span-tag-name-47 {
+    flex-shrink: 0;
+    position: relative;
+    height: 19px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 97;
+}
+
+.span-tag-name-48 {
+    flex-shrink: 0;
+    position: relative;
+    height: 19px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 98;
+}
+
+.div-tag-name-49 {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 20px;
+    position: absolute;
+    width: 312px;
+    height: 18px;
+    top: 50%;
+    left: 50%;
+    transform: translate(64.38%, -49.62%);
+    z-index: 93;
+}
+
+.span-tag-name-4a {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 18px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #0a9d10;
+    font-size: 13.468354225158691px;
+    font-weight: 800;
+    line-height: 18px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 94;
+}
+
+.span-tag-name-4b {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 18px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #0fa7c1;
+    font-size: 13.468354225158691px;
+    font-weight: 800;
+    line-height: 18px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 95;
+}
+
+.div-tag-name-4c {
+    position: relative;
+    width: 1079px;
+    margin: 29.684px 0 0 0;
+    background: url(./images/a0368ace-d96a-46ee-b25a-ef33030fc10a.png) no-repeat center;
+    background-size: cover;
+    z-index: 91;
+}
+
+.span-tag-name-4d {
+    position: absolute;
+    height: 19px;
+    top: 946.685px;
+    left: 850px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 115;
+}
+
+.span-tag-name-4e {
+    position: absolute;
+    height: 19px;
+    top: 946.685px;
+    left: 710.493px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 114;
+}
+
+.span-tag-name-4f {
+    position: absolute;
+    height: 19px;
+    top: 946.685px;
+    left: 484.797px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 112;
+}
+
+.span-tag-name-50 {
+    position: absolute;
+    height: 19px;
+    top: 946.685px;
+    left: 594.202px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #197ba3;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 113;
+}
+
+.span-tag-name-51 {
+    position: absolute;
+    height: 19px;
+    top: 946.685px;
+    left: 296.24px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 110;
+}
+
+.span-tag-name-52 {
+    position: absolute;
+    height: 19px;
+    top: 946.685px;
+    left: 395.329px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 111;
+}
+
+.div-tag-name-53 {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 20px;
+    position: absolute;
+    width: 312px;
+    height: 18px;
+    top: 947.253px;
+    left: 1010px;
+    z-index: 106;
+}
+
+.span-tag-name-54 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 18px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #0a9d10;
+    font-size: 13.468354225158691px;
+    font-weight: 800;
+    line-height: 18px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 107;
+}
+
+.span-tag-name-55 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 18px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #0fa7c1;
+    font-size: 13.468354225158691px;
+    font-weight: 800;
+    line-height: 18px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 108;
+}
+
+.div-tag-name-56 {
+    position: absolute;
+    width: 1079px;
+    top: 995.368px;
+    left: 50%;
+    background: url(./images/d65b3712-7202-4278-8626-f6b992537843.png) no-repeat center;
+    background-size: cover;
+    transform: translate(-42.91%, 0);
+    z-index: 104;
+}
+
+.span-tag-name-57 {
+    position: absolute;
+    height: 19px;
+    top: 1025.368px;
+    left: 850px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 128;
+}
+
+.span-tag-name-58 {
+    position: absolute;
+    height: 19px;
+    top: 1025.368px;
+    left: 710.493px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 127;
+}
+
+.span-tag-name-59 {
+    position: absolute;
+    height: 19px;
+    top: 1025.368px;
+    left: 484.797px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 125;
+}
+
+.span-tag-name-5a {
+    position: absolute;
+    height: 19px;
+    top: 1025.368px;
+    left: 594.202px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #197ba3;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 126;
+}
+
+.span-tag-name-5b {
+    position: absolute;
+    height: 19px;
+    top: 1025.368px;
+    left: 296.24px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 123;
+}
+
+.span-tag-name-5c {
+    position: absolute;
+    height: 19px;
+    top: 1025.368px;
+    left: 395.329px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 124;
+}
+
+.div-tag-name-5d {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 20px;
+    position: absolute;
+    width: 312px;
+    height: 18px;
+    top: 1025.937px;
+    left: 1010px;
+    z-index: 119;
+}
+
+.span-tag-name-5e {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 18px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #0a9d10;
+    font-size: 13.468354225158691px;
+    font-weight: 800;
+    line-height: 18px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 120;
+}
+
+.span-tag-name-5f {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 18px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #0fa7c1;
+    font-size: 13.468354225158691px;
+    font-weight: 800;
+    line-height: 18px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 121;
+}
+
+.div-tag-name-60 {
+    position: absolute;
+    width: 1079px;
+    top: 1074.052px;
+    left: 277.203px;
+    background: url(./images/adc5429c-1517-4512-8c34-78eb49e5bc1b.png) no-repeat center;
+    background-size: cover;
+    z-index: 117;
+}
+
+.span-tag-name-61 {
+    position: absolute;
+    height: 19px;
+    top: 1104.052px;
+    left: 850px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 141;
+}
+
+.span-tag-name-62 {
+    position: absolute;
+    height: 19px;
+    top: 1104.052px;
+    left: 710.493px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 140;
+}
+
+.span-tag-name-63 {
+    position: absolute;
+    height: 19px;
+    top: 1104.052px;
+    left: 484.797px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 138;
+}
+
+.span-comma {
+    position: absolute;
+    height: 19px;
+    top: 1104.052px;
+    left: 594.202px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #197ba3;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 139;
+}
+
+.span-closed-doc {
+    position: absolute;
+    height: 19px;
+    top: 1104.052px;
+    left: 296.24px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 136;
+}
+
+.span-192837 {
+    position: absolute;
+    height: 19px;
+    top: 1104.052px;
+    left: 395.329px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 137;
+}
+
+.div-frame {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 20px;
+    position: absolute;
+    width: 312px;
+    height: 18px;
+    top: 1104.621px;
+    left: 1010px;
+    z-index: 132;
+}
+
+.span-download-with-print {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 18px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #0a9d10;
+    font-size: 13.468354225158691px;
+    font-weight: 800;
+    line-height: 18px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 133;
+}
+
+.span-download-without-print {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 18px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #0fa7c1;
+    font-size: 13.468354225158691px;
+    font-weight: 800;
+    line-height: 18px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 134;
+}
+
+.div-line {
+    position: absolute;
+    width: 1079px;
+    top: 1152.735px;
+    left: 277.203px;
+    background: url(./images/a9f81c88-93d4-4b26-b326-449b3d2a7cad.png) no-repeat center;
+    background-size: cover;
+    z-index: 130;
+}
+
+.span-ooo-alexandria {
+    position: absolute;
+    height: 19px;
+    top: 1182.735px;
+    left: 850px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 154;
+}
+
+.span-of-885680-18 {
+    position: absolute;
+    height: 19px;
+    top: 1182.735px;
+    left: 710.493px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 153;
+}
+
+.span-date {
+    position: absolute;
+    height: 19px;
+    top: 1182.735px;
+    left: 484.797px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 151;
+}
+
+.span-comma-64 {
+    position: absolute;
+    height: 19px;
+    top: 1182.735px;
+    left: 594.202px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #197ba3;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 152;
+}
+
+.span-closed-doc-65 {
+    position: absolute;
+    height: 19px;
+    top: 1182.735px;
+    left: 296.24px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 149;
+}
+
+.span-192837-66 {
+    position: absolute;
+    height: 19px;
+    top: 1182.735px;
+    left: 395.329px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 150;
+}
+
+.div-frame-67 {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 20px;
+    position: absolute;
+    width: 312px;
+    height: 18px;
+    top: 1183.304px;
+    left: 1010px;
+    z-index: 145;
+}
+
+.span-download-with-print-68 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 18px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #0a9d10;
+    font-size: 13.468354225158691px;
+    font-weight: 800;
+    line-height: 18px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 146;
+}
+
+.span-download-without-print-69 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 18px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #0fa7c1;
+    font-size: 13.468354225158691px;
+    font-weight: 800;
+    line-height: 18px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 147;
+}
+
+.div-line-6a {
+    position: absolute;
+    width: 1079px;
+    top: 1231.419px;
+    left: 277.203px;
+    background: url(./images/c7b5435e-a881-4fde-8136-4b1054705e80.png) no-repeat center;
+    background-size: cover;
+    z-index: 143;
+}
+
+.span-ooo-alexandria-6b {
+    position: absolute;
+    height: 19px;
+    top: 1261.419px;
+    left: 850px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 167;
+}
+
+.span-of-885680-18-6c {
+    position: absolute;
+    height: 19px;
+    top: 1261.419px;
+    left: 710.493px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 166;
+}
+
+.span-date-6d {
+    position: absolute;
+    height: 19px;
+    top: 1261.419px;
+    left: 484.797px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 164;
+}
+
+.span-comma-6e {
+    position: absolute;
+    height: 19px;
+    top: 1261.419px;
+    left: 594.202px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #197ba3;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 165;
+}
+
+.span-closed-doc-6f {
+    position: absolute;
+    height: 19px;
+    top: 1261.419px;
+    left: 296.24px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 162;
+}
+
+.span-192837-70 {
+    position: absolute;
+    height: 19px;
+    top: 1261.419px;
+    left: 395.329px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 163;
+}
+
+.div-frame-71 {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 20px;
+    position: absolute;
+    width: 312px;
+    height: 18px;
+    top: 1261.988px;
+    left: 1010px;
+    z-index: 158;
+}
+
+.span-download-with-print-72 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 18px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #0a9d10;
+    font-size: 13.468354225158691px;
+    font-weight: 800;
+    line-height: 18px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 159;
+}
+
+.span-download-without-print-73 {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 18px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #0fa7c1;
+    font-size: 13.468354225158691px;
+    font-weight: 800;
+    line-height: 18px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 160;
+}
+
+.div-line-74 {
+    position: absolute;
+    width: 1079px;
+    top: 1310.103px;
+    left: 277.203px;
+    background: url(./images/dcbfecd4-75fd-4806-a1cf-4006c7a3c6c7.png) no-repeat center;
+    background-size: cover;
+    z-index: 156;
+}
+
+.span-ooo-alexandria-75 {
+    position: absolute;
+    height: 19px;
+    top: 1340.103px;
+    left: 850px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 179;
+}
+
+.span-of-885680-18-76 {
+    position: absolute;
+    height: 19px;
+    top: 1340.103px;
+    left: 710.493px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 178;
+}
+
+.span-date-77 {
+    position: absolute;
+    height: 19px;
+    top: 1340.103px;
+    left: 484.797px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 176;
+}
+
+.span-comma-78 {
+    position: absolute;
+    height: 19px;
+    top: 1340.103px;
+    left: 594.202px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #197ba3;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 177;
+}
+
+.span-closed-doc-79 {
+    position: absolute;
+    height: 19px;
+    top: 1340.103px;
+    left: 296.24px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #3c3b3b;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 174;
+}
+
+.span-192837-7a {
+    position: absolute;
+    height: 19px;
+    top: 1340.103px;
+    left: 395.329px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 175;
+}
+
+.div-frame-7b {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 20px;
+    position: absolute;
+    width: 312px;
+    height: 18px;
+    top: 1340.671px;
+    left: 1010px;
+    z-index: 170;
+}
+
+.span-download-with-print-7c {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 18px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #0a9d10;
+    font-size: 13.468354225158691px;
+    font-weight: 800;
+    line-height: 18px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 171;
+}
+
+.span-download-without-print-7d {
+    flex-shrink: 0;
+    flex-basis: auto;
+    position: relative;
+    height: 18px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #0fa7c1;
+    font-size: 13.468354225158691px;
+    font-weight: 800;
+    line-height: 18px;
+    text-align: left;
+    text-decoration: underline;
+    white-space: nowrap;
+    z-index: 172;
+}
+
+.div-chevron-down {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: 1412px;
+    left: 1315px;
+    background: url(./images/d77407e9-68a5-40e4-ae49-eee030aae4c8.png) no-repeat center;
+    background-size: cover;
+    z-index: 61;
+    overflow: hidden;
+}
+
+
+.staryellow {
+    width: 24px;
+    height: 24px;
+    background: url(./images/starY.png) no-repeat center;
+    background-size: cover;
+    z-index: 61;
+    overflow: hidden;
+}
+
+.starb {
+    width: 24px;
+    height: 24px;
+    background: url(./images/star.png) no-repeat center;
+    background-size: cover;
+    z-index: 61;
+    overflow: hidden;
+}
+
+.thumbnail11 {
+    display: block;
+    padding: 4px;
+    margin-bottom: 20px;
+    line-height: 1.42857143;
+    background-color: #fff;
+    border: 0px solid #ddd;
+    border-radius: 4px;
+    -webkit-transition: border .2s ease-in-out;
+    -o-transition: border .2s ease-in-out;
+    transition: border .2s ease-in-out;
+}
+
+
+.div-chevron-down16 {
+    display: block;
+    width: 24px;
+    height: 24px;
+    background: url(./images/d77407e9-68a5-40e4-ae49-eee030aae4c8.png) no-repeat center;
+    background-size: cover;
+    z-index: 61;
+    overflow: hidden;
+    margin-top: -5px;
+}
+
+.span-expand {
+    position: absolute;
+    height: 19px;
+    top: 1414px;
+    left: 1233px;
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+    "Source Han Sans CN", sans-serif;
+    color: #191919;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: left;
+    white-space: nowrap;
+    z-index: 60;
+}
+
+
+.collapse:not(.in) {
+    display: none;
+}
+
+.collapse {
+    display: none;
+}
+
+.lisst-unstyled {
+    text-decoration-line: none;
+    -webkit-text-decoration-line: none;
+}
+
+.submenu li:hover {
+    list-style-type: none;
+    padding-bottom: 5px;
+    text-decoration-line: underline;
+    -webkit-text-decoration-line: underline;
+    text-decoration-color: white;
+    -webkit-text-decoration-color: white;
+}
+
+li {
+    list-style-type: none; /* Убираем маркеры */
+}
+
+.submenu li {
+    list-style-type: none;
+    padding-bottom: 5px;
+    /* Убираем маркеры */
+}
+
+.submenu ul {
+    min-width: 200px;
+    padding-left: 0;
+    /* Отступ слева в браузере Firefox, Safari, Chrome */
+}
+
+.content {
+    margin-left: 160px;
+    margin-top: 25px
+}
+
+.content.active {
+    margin-left: 40px;
+    /*margin-top: 80px*/
+}
+
+.boxdocs {
+    width: 100%;
+    height: 91px;
+    flex-shrink: 0;
+    margin-bottom: 15px;
+    padding-bottom: 25px;
+    padding-top: 26px;
+}
+
+.tabdocs {
+    border-radius: 10px;
+    background: #FFF;
+
+    /* таблицы */
+    box-shadow: 0px 8px 26px 0px rgba(0, 0, 0, 0.05);
+}
+
+.adddocs {
+
+    border-radius: 10px;
+    border: 2px dashed #197BA3;
+    background: rgba(15, 167, 193, 0.15);
+}
+
+
+.btnsuss {
+    flex-shrink: 0;
+    border-radius: 5px;
+    background: rgba(25, 163, 64, 0.17);
+    color: #3D3C3C;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 40px;
+    vertical-align: middle;
+    text-transform: uppercase;
+    width: auto;
+}
+
+.btninfo {
+    flex-shrink: 0;
+    border-radius: 5px;
+    background: rgba(15, 167, 193, 0.13);
+    color: #3D3C3C;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 40px;
+    vertical-align: middle;
+    text-transform: uppercase;
+    width: auto;
+}
+
+.btninfo39 {
+    border-radius: 5px;
+    background: rgba(15, 167, 193, 0.13);
+    color: #3D3C3C;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 800;
+    vertical-align: middle;
+    text-transform: uppercase;
+}
+
+
+
+.btninfo .txtspan {
+    position: relative;
+    top: -6px;
+}
+
+.btnsuss .txtspan {
+    position: relative;
+    top: -6px;
+}
+
+
+.btnico {
+    width: 24px;
+    height: 24px;
+    margin-top: 5px;
+}
+
+#createDialog .panelt {
+    border-radius: 10px 10px 0px 0px;
+    background: rgba(15, 167, 193, 0.15);
+}
+
+#createDialog .panel-default > .panel-heading {
+    color: #333;
+    border-radius: 10px 10px 0px 0px;
+    background: rgba(15, 167, 193, 0.15);
+}
+
+#createDialog .panel-default {
+    border-radius: 10px;
+    border-color: rgba(25, 25, 25, 0.15);
+}
+
+#createDialog #createForms{
+    border-radius: 10px;
+}
+
+#createDialog .modal-title {
+    margin-top: 15px;
+    line-height: 1.42857143;
+     margin-left: 3px;
+}
+
+.downloadwith {
+    color: #0B9D11;
+    font-family: Manrope;
+    font-size: 13.468px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    text-decoration-line: underline;
+    text-transform: uppercase;
+}
+
+.downloadwithout {
+    color: #0FA7C1;
+    font-family: Manrope;
+    font-size: 13.468px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    text-decoration-line: underline;
+    text-transform: uppercase;
+}
+
+#mainContentTxt {
+    padding: 15px;
+}
+
+.wrapper {
+    background: #F0F1F3;
+    min-width: 640px;
+}
+
+.bg-loading {
+    opacity: 0.3;
+}
+
+
+.paginationalt {
+    display: inline-block;
+    padding-left: 0;
+    margin: 20px 0;
+    border-radius: 4px;
+}
+
+.paginationalt > li {
+    display: inline;
+}
+
+
+menu, ol, ul {
+    padding: 0 0 0 40px;
+    padding-left: 40px;
+}
+
+.paginationalt > li > a, .paginationalt > li > span {
+    position: relative;
+    float: left;
+    padding: 1px 2px;
+    text-decoration: none;
+    background-color: transparent;
+    margin-left: 3px;
+    border: 0px solid #ddd;
+    color: #191919;
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+
+.paginationalt > li:last-child > a, .paginationalt > li:last-child > span {
+    border-bottom-right-radius: 4px;
+    border-top-right-radius: 4px;
+}
+
+.paginationalt > li > a, .paginationalt > li > span {
+    position: relative;
+    float: left;
+    padding: 1px 2px;
+    text-decoration: none;
+    background-color: transparent;
+    margin-left: 3px;
+    border: 0px solid #ddd;
+    color: #191919;
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+/*
+.transition-all, a, [class^="btn-"], [class*=" btn-"] {
+    -o-transition: all 0.1s linear;
+    -moz-transition: all 0.1s linear;
+    -webkit-transition: all 0.1s linear;
+    transition: all 0.1s linear;
+}
+
+a, input[type="radio"], input[type="checkbox"], select {
+    cursor: pointer;
+}
+a {
+    background: transparent;
+    background-color: transparent;
+}
+*/
+
+
+.paginationalt > .active > a,
+.paginationalt > .active > span,
+.paginationalt > .active > a:hover,
+.paginationalt > .active > span:hover,
+.paginationalt > .active > a:focus,
+.paginationalt > .active > span:focus {
+    z-index: 2;
+    cursor: default;
+    color: #197BA3;
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    background-color: transparent;
+    border-color: transparent;
+
+}
+
+.paginationalt > .disabled > span,
+.paginationalt > .disabled > span:hover,
+.paginationalt > .disabled > span:focus,
+.paginationalt > .disabled > a,
+.paginationalt > .disabled > a:hover,
+.paginationalt > .disabled > a:focus {
+    background-color: transparent;
+    border-color: transparent;
+    cursor: not-allowed;
+    color: #191919;
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+
+.pag {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.chklabel {
+    position: relative;
+    margin-top: 5px;
+    margin-left: 5px;
+    margin-right: 10px;
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+/*
+.form-control option:hover {
+    box-shadow: 0 0 10px 100px #1882A8 inset;
+}*/
+
+.font16_800{
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+
+}
+
+.font16_600{
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    color:#191919
+}
+
+.tLabel{
+    color: #0e0e0e;
+}
+body{
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.font16_400{
+     font-family: Manrope;
+     font-size: 16px;
+     font-style: normal;
+     font-weight: 400;
+     line-height: normal;
+ }
+
+.font16_600{
+    font-family: Manrope;
+    font-size: 16px;!important
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+
+.font12_400{
+    font-family: Manrope;
+    font-size: 12px;!important
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.font14_700{
+    font-family: Manrope;
+    font-size: 14px;!important
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+
+.font16_400::-webkit-input-placeholder { /* WebKit, Blink, Edge */
+    color:    #3D3C3C;
+}
+.font16_400:-moz-placeholder { /* Mozilla Firefox 4 to 18 */
+    color:    #3D3C3C;
+    opacity:  1;
+}
+.font16_400::-moz-placeholder { /* Mozilla Firefox 19+ */
+    color:    #3D3C3C;
+    opacity:  1;
+}
+.font16_400:-ms-input-placeholder { /* Internet Explorer 10-11 */
+    color:    #3D3C3C;
+}
+.font16_400::-ms-input-placeholder { /* Microsoft Edge */
+    color:    #3D3C3C;
+}
+.font16_400::placeholder { /* Most modern browsers support this now. */
+    color:    #3D3C3C;
+}
+
+.mbpay {
+
+    border-radius: 0px;
+    border: 1px solid #197BA3;
+    background: rgba(15, 167, 193, 0.15);
+    width: 454px;
+    left: 221px;
+    position: absolute;
+    height: 41px;
+    padding: 7px 1px;
+    color: #197BA3;
+}
+.mmbpay{
+    width: auto;
+    left: 10px;
+    position: absolute;
+    text-align: left;
+}
+
+.withdrawalAve {
+    color: #197BA3;
+}
+
+.font14_semi{
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+
+.font14_400{
+    font-family: Manrope;
+    font-size: 14px;!important
+    font-style: normal;
+    font-weight: 400 !important;
+    line-height: normal;
+}
+
+.font14_bold{
+    font-family: Manrope;
+    font-size: 14px;!important
+    font-style: normal;
+    font-weight: bold;
+    line-height: normal;
+}
+
+.font14_800{
+    font-family: Manrope;
+    font-size: 14px !important;
+    font-style: normal;
+    font-weight: 800 !important;
+    line-height: normal;
+    color: black;
+}
+
+.font14{
+    font-size: 14px;
+}
+.font16{
+    font-size: 16px;
+}
+
+.marksize{
+    width: 155px;
+    height: 40px;
+}
+
+#historyBlockContent  input[type=checkbox]
+{
+    width: 22px;
+    height: 22px;
+}
+
+#marking input[type=checkbox]
+{
+    width: 22px;
+    height: 22px;
+    margin-top: 3px;
+}
+
+
+.font14_{
+    font-family:Manrope;
+    text-align:left;
+    font-size:14px;
+    letter-spacing:0;
+}
+
+.font14_bold{
+    font-family:Manrope;
+    font-size:14px;
+    font-style: normal;
+    font-weight: bold;
+    line-height: normal;
+}
+
+.font16_bold{
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: bold;
+    line-height: normal;
+}
+
+.font16_semibold{
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+
+
+#loansTable th {
+    font-family:Manrope;
+    text-align:left;
+    font-size:14px;
+    letter-spacing:0;
+}
+
+ .tablen{
+    display: table;background-color:#fff;
+    border-radius: 15px 15px 15px 15px;
+    -webkit-border-radius: 15px 15px 15px 15px;
+    -moz-border-radius: 15px 15px 15px 15px;
+    border-collapse: revert;
+    border-spacing: 0;
+    border: 1px solid #fff;
+}
+
+ .tablen > thead > tr > td {
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    border-radius: 15px 15px 15px 15px;
+    -webkit-border-radius: 15px 15px 15px 15px;
+    -moz-border-radius: 15px 15px 15px 15px;
+}
+.payacc{
+    color:#0FA7C1;
+    margin-top: 2px;
+}
+.payacctitle{
+    color:#646464;
+    font-family: Manrope;
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+    line-height: normal;
+}
+
+.paytab{
+    color:#191919;
+}
+
+.paytabname{
+    color:#646464;
+}
+
+.summfont{
+ color:#197BA3;
+}
+ .tablen > thead > tr > th {
+    vertical-align: bottom;
+    border-bottom: 0px solid #ddd;
+    width:250px;
+    border-radius: 15px 15px 15px 15px;
+    -webkit-border-radius: 15px 15px 15px 15px;
+    -moz-border-radius: 15px 15px 15px 15px;
+}
+ .tablen > caption + thead > tr > th:first-child,  .tablen > colgroup + thead > tr > th:first-child,  .tablen > thead:first-child > tr> th:first-child ,  .tablen > caption + thead > tr > td:first-child,  .tablen > colgroup + thead > tr > td:first-child,  .tablen > thead:first-child > tr > td:first-child {
+    padding: 12px 20px;
+}
+ .tablen > thead > tr > th:first-child,  .tablen > tbody > tr > td:first-child {
+    padding: 12px 20px;
+}
+ .tablen > thead > tr > th,  .tablen > tbody > tr > th,  .tablen > tfoot > tr > th,  .tablen > thead > tr > td,  .tablen > tbody > tr > td,  .tablen > tfoot > tr > td {
+    padding: 12px;
+    line-height: 1.42857143;
+    vertical-align: top;
+    border-top: 1px solid #F0F0F0;
+}
+
+/*td, th {
+    text-overflow: ellipsis;
+    width: 250px;
+    overflow:hidden;
+}*/
+
+
+.tabletoo{
+    display: table;background-color:#fff;
+    border-radius: 15px ;
+    -webkit-border-radius: 15px ;
+    -moz-border-radius: 15px ;
+    border-collapse: separate;
+    overflow: hidden;
+    /*border-spacing: 0px;*/
+    border: 1px solid #fff;
+    padding: 15px;
+}
+
+.tabletoo > thead > tr > td {
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+
+.summfont{
+    color:#197BA3;
+}
+.tabletoo > thead > tr > th {
+    vertical-align: bottom;
+    border-bottom: 1px solid #646464;
+    width:auto;
+}
+.tabletoo > thead {
+    border-bottom: 1px solid #646464;
+}
+.tabletoo > caption + thead > tr > th:first-child, .tabletoo > colgroup + thead > tr > th:first-child,
+.tabletoo > thead:first-child > tr> th:first-child , .tabletoo > caption + thead > tr > td:first-child,
+.tabletoo > colgroup + thead > tr > td:first-child, .tabletoo > thead:first-child > tr > td:first-child {
+    padding: 12px 20px;
+}
+
+.tabletoo > thead > tr:first-child {
+    padding: 12px 20px;
+    border-bottom: 1px solid #646464;
+}
+
+.tabletoo > tbody > tr {
+    padding: 12px 20px;
+    height: 53px;
+    vertical-align: middle;
+}
+
+.tabletoo > tbody > tr > td span {
+    display: inline-block;
+    vertical-align: middle;
+    line-height: normal;
+    text-overflow: ellipsis;
+    width: 28ch;
+    max-width: 30ch;
+    white-space: nowrap;
+    overflow:hidden;
+}
+
+.tabletoo > thead > tr > th:first-child, .tabletoo > tbody > tr > td:first-child {
+    padding: 12px 20px;
+}
+.tabletoo > thead > tr > th, .tabletoo > tbody > tr > th, .tabletoo> tfoot > tr > th, .tabletoo > thead > tr > td, .tabletoo > tbody > tr > td, .tabletoo > tfoot > tr > td {
+    padding: 12px;
+    line-height: 1.42857143;
+    vertical-align:middle;
+    border-top: 0px solid #F0F0F0;
+}
+
+#lcTable .table{
+    display: table;background-color:#fff;
+    border-radius: 15px 15px 15px 15px;
+    -webkit-border-radius: 15px 15px 15px 15px;
+    -moz-border-radius: 15px 15px 15px 15px;
+    border-collapse: revert;
+    border-spacing: 0;
+    border: 0px solid #fff;
+}
+#lcTable .table > thead > tr > th, #lcTable .table > tbody > tr > th, #lcTable .table > tfoot > tr > th, #lcTable .table > thead > tr > td, #lcTable .table > tbody > tr > td, #lcTable .table > tfoot > tr > td {
+    padding: 12px;
+    line-height: 1.42857143;
+    vertical-align: top;
+    border-top: 0px solid #F0F0F0;
+}
+
+
+.icoXLS{
+
+
+    float: right;
+    margin-right: 0px;
+
+}
+
+.downloadXls{
+    display: inline-flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content:flex-start;
+}
+
+
+.xls_ar {
+    width: 30px;
+    height: 30px;
+    margin-left: 5px;
+    background: url(./images/xls_arpofqacam6c1.png) no-repeat center;
+    background-size: cover;
+    z-index: 61;
+    overflow: hidden;
+}
+
+.loadHistory {
+width: 100px;
+    height: 16px;
+    float: left;
+}
+.loader {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    background: url(/images/img/spinner.gif);
+    margin-top: 12px;
+    margin-left: 100px;
+}
+.pagt {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 195px;
+    margin-top: 34px;
+    position: absolute;
+    margin-left: -190px;
+}
+
+.pagt span {
+    margin-top: 5px;
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.alert-circle{
+    /*position: absolute;*/
+    width: 16px;
+    height: 16px;
+    margin-top: -5px;
+    margin-left: 5px;
+    background: url(./images/alert-circle.png) no-repeat center;
+    background-size: cover;
+    z-index: 61;
+    overflow: hidden;
+}
+
+
+.plusteo{
+    width: 18px;
+    height: 23px;
+    background: url(./images/plus2.png) no-repeat center;
+    background-size: cover;
+    z-index: 61;
+    overflow: hidden;
+    margin-left: 5px;
+}
+
+
+.page-sizer{
+    border-radius: 8px 8px 8px 8px; /* Уголки */
+    -webkit-border-radius: 8px 8px 8px 8px;
+    -moz-border-radius: 8px 8px 8px 8px;
+    width: 65px;
+
+}
+
+@media (min-width: 768px) {
+    .form-inline .radio, .form-inline .checkbox {
+        display: inline-flex;
+        height: 32px;
+    }
+}
+
+.btn-ok {
+    border: 1px solid rgba(25, 163, 64, 0.17);
+    border-radius: 4.281px;
+    background: rgba(25, 163, 64, 0.17);
+    color: #3D3C3C;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: normal;
+    line-height: normal;
+    padding: 5px 25px;
+}
+
+.btn-ok:disabled {
+    border-radius: 4.281px;
+    border: 1px solid rgba(25, 163, 64, 0.17);
+    background: #fff;
+    color: #3D3C3C;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: normal;
+    line-height: normal;
+    padding: 5px 25px;
+}
+
+
+.btn-ok_tp {
+    border-radius: 4.281px;
+    background: rgba(25, 163, 64, 0.17);
+    color: #3D3C3C;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: normal;
+    line-height: normal;
+    text-transform: lowercase;
+    padding: 3px 45px;
+}
+
+.btn-cancel {
+    border-radius: 4.281px;
+    width: 107.333px;
+    background: rgba(15, 167, 193, 0.13);
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: normal;
+    line-height: normal;
+    text-transform: lowercase;
+    padding: 5px 25px;
+    display:inline-block
+}
+
+.btn-cancel:disabled {
+    border: 1px solid rgba(15, 167, 193, 0.13);
+    border-radius: 4.281px;
+    width: 107.333px;
+    background: #fff;
+    color: #3D3C3C;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: normal;
+    line-height: normal;
+    text-transform: lowercase;
+    padding: 5px 25px;
+    display:inline-block
+}
+
+
+
+.btn-cancel_tp {
+    border-radius: 4.281px;
+    width: 107.333px;
+    background: rgba(15, 167, 193, 0.13);
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: normal;
+    line-height: normal;
+    text-transform: lowercase;
+    padding: 3px 45px;
+    display:inline-block
+}
+
+.btn-add{
+    width: 20px;
+    height: 20px;
+    background: url(./images/add.png) no-repeat center;
+    background-size: cover;
+    z-index: 61;
+    overflow: hidden;
+}
+.nobtn{
+background-color: transparent;
+    border-color: transparent;
+    width: 16px;
+    height: 16px;
+    margin-left: -18px;
+    margin-top: -9px;
+    position: absolute;
+}
+.mtitle{
+    color: #646464;
+    font-family: Manrope;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-transform: uppercase;
+}
+
+.download-3a {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    background: url(./images/1d8f906a-17eb-47d5-8ea6-010e22008c57.png) no-repeat center;
+    background-size: cover;
+    z-index: 82;
+    overflow: hidden;
+}
+
+
+.downloadTrustPaymentsXlsNew a{
+margin-left: 3px;
+}
+
+.downloadTrustPaymentsXlsNew {
+
+    font-family: Manrope;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 22px;
+    letter-spacing: 0em;
+    text-align: left;
+
+}
+.downloadTrustPaymentsXls span {
+    margin-left: 5px;
+}
+.updown{
+    display: flex;
+    justify-content: right;
+    color: black;
+}
+
+.split {
+    text-overflow: ellipsis;
+    width: 30ch;
+    max-width: 30ch;
+    white-space: nowrap;
+    overflow:hidden;
+}
+
+.docsplit {
+    text-overflow: ellipsis;
+    width: 30ch;
+    max-width: 35ch;
+    white-space: nowrap;
+    overflow:hidden;
+}
+
+.mtitle{
+    color: #646464;
+    font-family: Manrope;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-transform: uppercase;
+}
+
+.thtext{
+    color: #191919;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+
+.curtext{
+    color: #197BA3;
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.withdrawalAve{
+    color: #197BA3;
+}
+
+
+.reset {
+    display: flex;
+    width: 230px;
+    padding: 8px 16px;
+    margin: 0 auto;
+    margin-bottom: 10px;
+    border: solid 1px #c7ccd1;
+    border-radius: 5px;
+    transition: all 0.2s ease-out;
+    cursor: pointer;
+    font-weight: bold;
+    background-color: #ffffff;
+    color: #333333;
+}
+.reset:hover {
+    background-color: #0FA7C1;
+    color: #ffffff;
+}
+
+.__select__content {
+    position: absolute;
+    top: 34px;
+    left: 3px;
+    display: none;
+    height: 130px;
+    flex-direction: column;
+    width: calc(100% - 5px);
+    background-color: #ffffff;
+    border: 1px solid #c7ccd1;
+    border-top: none;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    transition: all 0.3s ease-out;
+    opacity: 0;
+    visibility: hidden;
+    z-index: 100008;
+    overflow: auto;
+    scrollbar-width: thin;         /* "auto" или "thin"  */
+    scrollbar-color: #197BA3 rgba(0,0,0,0.3) ;   /* плашка скролла и дорожка */
+}
+
+.__select__input {
+    display: none;
+}
+.__select__input:checked + label {
+    background-color: #dedede;
+}
+.__select__input:disabled + label {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.__select__label {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 34px;
+    max-height: 0;
+    min-height: 34px;
+    padding: 0 16px;
+    transition: all 0.2s ease-out;
+    cursor: pointer;
+    overflow: hidden;
+}
+.__select__label + input + .__select__label {
+    border-top: 0 solid #C7CCD160;
+}
+.__select__label:hover {
+    background-color: #0FA7C1 !important;
+    color: #ffffff;
+}
+
+.btn-plus-ico{
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    background: url(./images/plus-circle.png) no-repeat center;
+    background-size: cover;
+    z-index: 61;
+    overflow: hidden;
+    margin-left: -30px;
+    margin-top: -2px;
+}
+
+
+.btn-plus {
+    border-radius: 4.281px;
+    background: rgba(25, 163, 64, 0.17);
+    color: #3D3C3C;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    text-transform: uppercase;
+    padding: 10px 15px 5px 38px;
+    width: 158px;
+    height: 40px;
+    display: block;
+    margin-top: -10px;
+}
+.btn-minus-ico{
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    background: url(./images/minus-circle.png) no-repeat center;
+    background-size: cover;
+    z-index: 61;
+    overflow: hidden;
+    margin-left: -30px;
+    margin-top: -2px;
+}
+.btn-minus {
+    width: 158px;
+    height: 40px;
+    display: block;
+    border-radius: 4.281px;
+    background: rgba(15, 167, 193, 0.13);
+    color: #3D3C3C;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    text-transform: uppercase;
+    padding: 10px 20px 5px 50px;
+    margin-top: -10px;
+    margin-left: 15px;
+}
+
+
+
+
+.btn-blocked {
+    display: block;
+    width: 202px;
+    height: 39px;
+    border-radius: 4.281px;
+    background: rgba(193, 15, 47, 0.15);
+    color: #DA425D;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    text-transform: uppercase;
+    padding: 10px 40px;
+}
+
+.btn-pay {
+    display: block;
+    width: 202px;
+    height: 39px;
+    border-radius: 4.281px;
+    background: rgba(15, 167, 193, 0.13);
+    color: #0FA7C1;
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    text-transform: uppercase;
+    padding: 10px 40px;
+}
+
+
+.btn-payPP {
+    display: block;
+    width: 202px;
+    height: 39px;
+    border-radius: 4.281px;
+    color: #7F8895;
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    padding: 10px 40px;
+}
+
+.btn-ok {
+    border-radius: 4.281px;
+    background: rgba(25, 163, 64, 0.17);
+    color: #3D3C3C;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    text-transform: uppercase;
+}
+
+.btn-cancel {
+    border-radius: 5px;
+    background: rgba(15, 167, 193, 0.13);
+    color: #3D3C3C;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    text-transform: uppercase;
+}
+
+.btn-back {
+    border-radius: 5px;
+    background: #197BA3;
+    color: white;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    padding: 10px 55px;
+}
+
+
+.selecttexy{
+    width: 150px;
+}
+
+.cpStyle {
+    width: 90px;
+}
+
+
+#CampWithdrawalDialog.active > .modal-dialog > .modal-content {
+    /*height: 425px;*/
+    overflow-y: auto;
+}
+
+#CampWithdrawalDialog.active > .modal-dialog > .modal-content> .modal-body {
+    /*height: 280px;*/
+    max-height: 220px;
+}
+#CampWithdrawalDialog.active > .modal-dialog > .modal-content> .modal-footer {
+    position: relative;
+    z-index: 8;
+}
+
+.markers > table {
+    overflow: auto;
+}
+
+.markers > thead > tr > th {
+    vertical-align: bottom;
+    border-bottom: 0px solid #646464;
+    width:auto;
+}
+.markers thead {
+    border-bottom: 0px solid #646464;
+    border-radius: 15px 15px 15px 15px; /* Уголки */
+    -webkit-border-radius: 15px 15px 15px 15px;
+    -moz-border-radius: 15px 15px 15px 15px;
+}
+
+.markers {
+border-radius: 15px 15px 15px 15px; /* Уголки */
+-webkit-border-radius: 15px 15px 15px 15px;
+-moz-border-radius: 15px 15px 15px 15px;
+}
+
+.markers > caption + thead > tr > th:first-child, .markers > colgroup + thead > tr > th:first-child,
+.markers > thead:first-child > tr> th:first-child , .markers > caption + thead > tr > td:first-child,
+.markers > colgroup + thead > tr > td:first-child, .markers > thead:first-child > tr > td:first-child {
+    padding: 12px 20px;
+}
+
+.markers > thead > tr:first-child {
+    padding: 12px 20px;
+    border-bottom: 0px solid #646464;
+}
+
+.markers > thead > tr > th:first-child, .markers > tbody > tr > td:first-child {
+    padding: 12px 20px;
+    width: 10px
+}
+.markers > thead > tr > th, .markers > tbody > tr > th, .markers> tfoot > tr > th, .markers > thead > tr > td, .markers > tbody > tr > td, .markers > tfoot > tr > td {
+    padding: 12px;
+    line-height: 1.42857143;
+    vertical-align: middle;
+    border-top: 0px solid #F0F0F0;
+}
+
+input.cmn-toggle-round:checked + label::before {
+    background-color: #0FA7C1;
+}
+.right{
+    float: right;
+}
+.panell{
+    background-color: white;
+    padding: 15px 15px;
+}
+
+.page-header {
+    padding-bottom: 9px;
+    margin: 0px 0 0px;
+    margin-top: 40px;
+    border-bottom: 1px solid #eee;
+}
+
+
+@media (min-width: 768px) {
+    .form-horizontal .control-label {
+        text-align: right;
+        margin-bottom: 0;
+        padding-top: 7px;
+    }
+    #addAccDialog  .form-horizontal .control-label {
+        text-align: left;
+        margin-bottom: 0;
+        padding-top: 7px;
+    }
+}
+#CPopen .modal-content {
+    height: auto;
+
+
+}
+
+#CPopen .modal-header {
+    padding: 15px;
+    border-bottom: 0px solid #e5e5e5;
+    min-height: 16.42857143px;
+}
+
+#CPopen .modal-dialog {
+    width: 50%;
+    margin: 30px auto;
+    height: 100%;
+}
+
+#CPopen .modal-body {
+    height: auto;
+    min-height: auto;
+    max-height: 750px;
+    overflow-y: auto;}
+
+.wsp{
+    white-space: -moz-pre-wrap; /* Firefox */
+    white-space: -o-pre-wrap; /* Opera */
+    white-space: nowrap; /* Chrome */
+    word-wrap: break-word; /* IE */
+}
+
+
+.isImportant{
+    width: 20px;
+}
+
+.modal-body .thumbnail{
+    width: 100%;
+    display: table;background-color:#fff;
+    border-radius: 15px 15px 15px 15px;
+    -webkit-border-radius: 15px 15px 15px 15px;
+    -moz-border-radius: 15px 15px 15px 15px;
+    border-collapse: revert;
+    border-spacing: 0;
+    border: 1px solid #fff;
+}
+
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 10000;
+    display: none;
+    float: none;
+    min-width: 160px;
+    padding: 5px 0;
+    margin: 2px 0 0;
+    list-style: none;
+    font-size: 14px;
+    text-align: left;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border: 1px solid rgba(0,0,0,0.15);
+    border-radius: 4px;
+    -webkit-box-shadow: 0 6px 12px rgba(0,0,0,0.175);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.175);
+    -webkit-background-clip: padding-box;
+    background-clip: padding-box;
+}
+
+.refresh-ico {
+    position: absolute;
+    width: 31px;
+    height: 31px;
+    background: url(./images/Group8.png) no-repeat center;
+    background-size: cover;
+    z-index: 61;
+    overflow: hidden;
+}
+
+.thumbnail .captionnew {
+    padding: 9px;
+    color: #333;
+    margin-left: -99px;
+    margin-top: -13px;
+}
+.loginuser:hover{
+
+    color: #0FA7C1;
+    cursor: pointer;
+}
+.loginuser{
+    color: #333;
+    cursor: auto;
+}
+.tabbutok{
+    width: 185px;
+    /*display: block;
+    float: left;*/
+}
+.btn-infobr{
+    background: rgba(15, 167, 193, 0.13);
+    border: 1px solid rgba(15, 167, 193, 0.13);
+    display: block;
+    width: 158px;
+    height: 39px;
+    border-radius: 4.281px;
+}
+
+.btn-successbr{
+    background: rgba(25, 163, 64, 0.17);
+    border: 1px solid rgba(25, 163, 64, 0.17);
+    display: block;
+    width: 171px;
+    height: 39px;
+    border-radius: 4.281px;
+}
+.truncate {
+    width: 245px;
+    white-space: nowrap; /* Текст не переносится */
+    overflow: hidden; /* Обрезаем всё за пределами блока */
+    text-overflow: ellipsis; /* Добавляем многоточие */
+}
+.scheduleBox  .select2-container .select2-selection--single .select2-selection__rendered {
+    display: block;
+    padding-left: 8px;
+    padding-right: 20px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 230px;
+    max-width: 230px;
+    padding-top: 3px;
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+
+}
+
+.scheduleBox .select2-selection--single.input-sm,.scheduleBox  .input-group-sm .select2-container--bootstrap .select2-selection--single,.scheduleBox  .form-group-sm .select2-container--bootstrap .select2-selection--single {
+    border-radius: 3px;
+    font-size: 12px;
+    line-height: 1.5;
+    padding: 5px 22px 5px 10px;
+    height: 40px;
+    min-height: 40px;
+}
+
+.scheduleBox .select2-dropdown
+.scheduleBox .select2-dropdown--below{
+    width: 230px;
+}
+
+.scheduleBox .input-group-addon {
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: normal;
+    line-height: 1;
+    color: #555;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0);
+    border: 1px solid #ffffff;
+    border-left-color: rgb(255, 255, 255);
+    border-left-style: solid;
+    border-left-width: 1px;
+    border-radius: 4px;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+}
+
+.scheduleBox input {
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+}
+.scheduleBox input:disabled {
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+}
+
+#summPay{
+    min-width: 123px;
+}
+
+.font18_600  h4{
+    margin-top:-6px;
+    margin-left: 50px;
+    font-weight: 600;
+}
+
+.pannel-header{
+    padding-left: 0px;
+    margin-top: 0px;
+    padding-top: 20px;
+    border-radius: 10px 10px 0px 0px;
+    background: rgba(15, 167, 193, 0.15);
+    /*background: #0FA7C1;*/
+    min-height: 51px;
+}
+
+.btn_upload{
+    border-radius: 3px 3px 3px 3px;
+    background: rgba(15, 167, 193, 0.15);
+    border: 1px dotted #197BA3;
+    color: #197BA3;
+}
+
+.pannel_upload{
+    border-radius: 3px 3px 3px 3px;
+    background: rgba(15, 167, 193, 0.15);
+    border: 1px dotted #197BA3;
+    color: #197BA3;
+    padding:8px;
+    width: 381px;
+    height: 39px;
+    display:none;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 4px;
+}
+
+.pannel_upload_empty{
+    border-radius: 3px 3px 3px 3px;
+    background: rgba(15, 167, 193, 0);
+    border: 1px dotted rgba(25, 123, 163, 0);
+    color: rgba(25, 123, 163, 0);
+    padding:8px;
+    width: 381px;
+    height: 39px;
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center
+}
+
+
+.ppActions{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 15px;
+    padding-bottom: 15px;
+}
+.button_upload{
+    margin-top: 3px;
+}
+
+
+.options {
+  display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin-top:-8px;
+    margin-left: 20px;
+    /*left: 3px;*/
+    background: url(./images/3b09e225-cbcb-4866-b422-8d310f863acb.png) no-repeat center;
+    background-size: cover;
+    z-index: 82;
+    overflow: hidden;
+    float: left;
+}
+
+.btn-ok-schedule {
+    display: block;
+    border-radius: 4.281px;
+    background: rgba(25, 163, 64, 0.17);
+    color: #3D3C3C;
+    font-family: Manrope;
+    padding: 10px 55px;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    text-transform: uppercase;
+    width: 283px;
+    height: 46px;
+}
+.panell{
+    border-radius: 0px 0px 15px 15px;
+    -webkit-border-radius: 0px 0px 15px 15px;
+    -moz-border-radius: 0px 0px 15px 15px;
+}
+
+#schedule_params_minSum-error{
+    margin-left: -110px;
+    padding-bottom:20px;
+    display: block;
+    height: 37px;
+}
+
+.tab-pane#pp {
+    text-align: left;
+    font-size: 14px;
+}
+
+#paymentDialog .modal-footer {
+    padding: 0px 20px 20px 20px;
+    text-align: right;
+    border-top: 0px solid #e5e5e5;
+}
+
+#paymentDialog .modal-body{
+    padding: 20px 20px 0px 20px;
+}
+
+#paymentDialog .tab-pane{
+    padding: 0px 0px 0px 0px;
+}
+.btn-infobr:disabled{
+    background:#F0F0F0 ;
+    border: 1px solid #0FA7C1;
+    border-radius: 4.281px;
+}
+
+.btn-successbr:disabled{
+    background:#F0F0F0 ;
+    border: 1px solid #0B9D11;
+    border-radius: 4.281px;
+ }
+
+.input-group-addon {
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: normal;
+    line-height: 1;
+    color: #555;
+    text-align: center;
+    background-color: #fff;
+    border: 0px solid #ccc;
+    border-right-color: rgb(204, 204, 204);
+    border-right-style: solid;
+    border-right-width:0px;
+    border-radius: 4px;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+.chkb{
+
+}
+
+.buttonbox{
+    margin-top: -7px;
+    float: right;
+}
+
+#filterDocsForm label{
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+#filterDocsForm input[type=checkbox]
+{
+    width: 22px;
+    height: 22px;
+    margin-top: -3px;
+}
+
+.searchDocumentsBtn .searchb {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    margin-left: -24px;
+    background: url(./images/3aea1036-62ff-469d-8688-6849f5786c15.png) no-repeat center;
+    background-size: auto;
+    background-size: cover;
+    z-index: 67;
+    overflow: hidden;
+    display: block;
+    padding-right: 3px;
+}
+.input-group.date {
+    width: 120px;
+    margin-top: -12px;
+}
+.searchDocumentsBtn{
+    margin-left: 55px;
+    border: 0;
+    background-color: transparent;
+    color: #191919;
+    font-size: 16px;
+    font-weight: 600;
+    width: 70px;
+}
+
+.tableheadbg th{
+    vertical-align: middle !important;
+}
+.tableheadbg {
+    /*border-radius: 10px 10px 0px 0px;
+    background-color: white;*/
+    height: 56px;
+}
+#documentsListContainer tr{
+    height: 70px;
+}
+
+#documentsListContainer tr td{
+    vertical-align: middle;
+    line-height: 70px;
+}
+
+#docTable{
+    margin-top: 15px;
+    border-radius: 15px;
+
+
+    border-bottom: solid 1px #fff;
+    overflow: hidden;
+}
+
+#docTable thead tr th {
+    border-color: transparent;
+}
+
+#docTable thead tr th {
+    border-color: transparent;
+}
+
+
+.tableheadbg th {
+
+    background: rgba(15, 167, 193, 0.15);
+}
+
+.downloadall{
+    margin-left: 50px;
+}
+
+.fountcount{
+    color: #197BA3;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+.download-3a {
+    width: 24px;
+    height: 24px;
+    background: url(./images/1d8f906a-17eb-47d5-8ea6-010e22008c57.png) no-repeat center;
+    background-size: cover;
+    z-index: 82;
+    overflow: hidden;
+}
+
+.dwnltext{
+    margin-left: 35px;
+    color: #191919;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.div-chevron-down17 {
+    display: block;
+    width: 24px;
+    height: 24px;
+    background: url(./images/d77407e9-68a5-40e4-ae49-eee030aae4c8.png) no-repeat center;
+    background-size: cover;
+    z-index: 61;
+    overflow: hidden;
+}
+
+.newdoc:hover{
+    cursor:pointer;
+}
+
+#createDialog .control-label{
+    font-weight: 600;
+    font-size: 14px;
+    color:#191919;
+}
+
+
+#docTable {
+    border-radius: 15px 15px 15px 15px;
+    -webkit-border-radius: 15px 15px 15px 15px;
+    -moz-border-radius: 15px 15px 15px 15px;
+}
+
+#docTable head{
+    border-top: 1px solid #191919;
+}
+
+
+#createDialog .panel-heading{
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+
+#filterDocsFrom .form-control {
+
+    border: 1px solid #646464;
+
+}
+
+#filterDocsTo .form-control {
+
+    border: 1px solid #646464;
+
+}
+
+.tableheadbg th small {
+    color:#191919;
+}
+
+
+/*.blockTitleacc.active {
+    position: absolute;
+    top: 33px;
+    left: 333px;
+}*/
+
+.blockTitletak{
+    position: absolute;
+    top: 23px;
+    left: 617px;
+    font-size: 16px;
+}
+
+#PCO_holder {
+    position: fixed;
+    bottom: 0px;
+    padding: 5px;
+    padding-left: 260px;
+    width: 100%;
+    border-top: 1px lightgray solid;
+    background-color: white;
+    left: 0px;
+    z-index: 2;
+}
+
+
+#user-accounts-full .table {
+    font-family: Manrope;
+    color:#191919;
+    /*border: 1px solid #ffffff;*/
+
+}
+
+#mainContentTxt{
+    border-radius: 15px 15px 15px 15px;
+    -webkit-border-radius: 15px 15px 15px 15px;
+    -moz-border-radius: 15px 15px 15px 15px;
+}
+/*
+#user-accounts-full .table > thead > tr:nth-child(0) > th, #user-accounts-full .table > tbody > tr > th, #user-accounts-full .table > tfoot > tr > th, #user-accounts-full .table > thead > tr > td, #user-accounts-full .table > tbody > tr > td, #user-accounts-full .table > tfoot > tr > td {
+    padding: 8px;
+    line-height: 1.42857143;
+    vertical-align: top;
+    border-top: 0px solid #ddd;
+}*/
+#user-accounts-full .table > thead > tr > th {
+    vertical-align: bottom;
+    border-bottom: 0px solid #ddd;
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+#user-accounts-full .table > thead > tr:nth-child(0) > th {
+    vertical-align: bottom;
+    border-bottom: 0px solid #ddd;
+    border-top: 1px solid #3D3C3C;
+    padding: 15px;
+}
+
+#user-accounts-full .table > thead > tr > th{
+    color: #191919;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+#user-accounts-full .table > tbody > tr > td{
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+#user-accounts-full .table > tbody > tr > td:nth-child(5){
+    left: -170px;
+    position: relative;
+}
+
+#user-accounts-full .remove{
+
+}
+
+#user-accounts-full .removeYD{
+    right: -24px;
+}
+
+#user-accounts-full .gridloader{
+    margin-left: 38%;
+}
+
+#user-accounts-full .table > thead > tr > th,
+#user-accounts-full .table > tbody > tr > th,
+#user-accounts-full .table > tfoot > tr > th,
+#user-accounts-full .table > thead > tr > td,
+#user-accounts-full .table > tbody > tr > td,
+#user-accounts-full .table > tfoot > tr > td {
+    padding: 8px;
+    line-height: 1.42857143;
+    vertical-align: top;
+    border-top: 0px solid #ddd;
+}
+
+
+#user-accounts-full .filter-container {
+    vertical-align: bottom;
+    height: 30px;
+}
+
+#user-accounts-full .filters > td {
+    padding: 0px;    border-bottom: 1px solid #3D3C3C;
+}
+
+#user-accounts-full .table-condensed > thead > tr > th,
+#user-accounts-full .table-condensed > tbody > tr > th,
+#user-accounts-full .table-condensed > tfoot > tr > th,
+#user-accounts-full .table-condensed > thead > tr > td,
+#user-accounts-full .table-condensed > tbody > tr > td,
+#user-accounts-full .table-condensed > tfoot > tr > td {
+    padding: 15px;
+}
+
+#addAccDialog .modal-title{
+    margin: 0;
+    line-height: 1.42857143;
+    font-size: 20px;
+    line-height: 20px;
+    font-weight: 700 ;
+     color: #646464;
+}
+
+.addbittonn{
+    display: block;
+    width: 202px;
+    height: 30px;
+    border-radius: 15px 15px 15px 15px;
+    -webkit-border-radius: 15px 15px 15px 15px;
+    -moz-border-radius: 15px 15px 15px 15px;
+    background: rgba(15, 167, 193, 0.13);
+    border: 2px dotted #0FA7C1;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    padding: 2px 15px;
+
+}
+.addbittonn a:hover{ text-transform: none}
+
+.novaldtext{
+    color: #191919;
+}
+
+.novaldcont {
+    position: relative;
+    right: 0px;
+    top: 11px;
+}
+.blockTitleacc {
+    position: relative;
+    top: -17px;
+    right: -174px;
+    margin-left: 0px;
+}
+
+.user-account-full .addAccLink {
+    border-bottom: 0px dashed #5B9BD5;
+}
+.user-account-full .addAccLink:hover {
+    border-bottom: 0px dashed #5B9BD5;
+}
+
+.user-account-full .page-container{
+    display:none;
+}
+
+#addAccDialog .modal-header {
+    padding: 15px;
+    border-bottom: 0px solid #e5e5e5;
+    min-height: 16.42857143px;
+}
+
+#addAccDialog .modal-body {
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    color: #191919;
+}
+
+#addAccDialog .modal-footer {
+    padding: 20px;
+    text-align: right;
+    border-top: 0px solid #e5e5e5;
+}
+
+
+#userslist .table {
+    font-family: Manrope;
+}
+
+#userslist{
+    margin-top: -25px;
+}
+
+
+/*
+#userslist .table > thead > tr:nth-child(0) > th, #userslist .table > tbody > tr > th, #userslist .table > tfoot > tr > th, #userslist .table > thead > tr > td, #userslist .table > tbody > tr > td, #userslist .table > tfoot > tr > td {
+    padding: 8px;
+    line-height: 1.42857143;
+    vertical-align: top;
+    border-top: 0px solid #ddd;
+}*/
+#userslist .table > thead > tr > th {
+    vertical-align: bottom;
+    border-bottom: 0px solid #ddd;
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+#userslist .table > thead > tr:nth-child(0) > th {
+    vertical-align: bottom;
+    border-bottom: 0px solid #ddd;
+    border-top: 1px solid #3D3C3C;
+    padding: 15px;
+}
+
+
+
+#userslist .table > thead > tr > th,
+#userslist .table > tbody > tr > th,
+#userslist .table > tfoot > tr > th,
+#userslist .table > thead > tr > td,
+#userslist .table > tbody > tr > td,
+#userslist .table > tfoot > tr > td {
+    padding: 8px;
+    line-height: 1.42857143;
+    vertical-align: top;
+    border-top: 0px solid #ddd;
+}
+
+
+#userslist .filters {
+     vertical-align: bottom;
+     border-bottom: 1px solid #3D3C3C;
+ }
+
+#userslist .filters > th {
+    padding: 15px;
+}
+
+#userslist .table-condensed > thead > tr > th,
+#userslist .table-condensed > tbody > tr > th,
+#userslist .table-condensed > tfoot > tr > th,
+#userslist .table-condensed > thead > tr > td,
+#userslist .table-condensed > tbody > tr > td,
+#userslist .table-condensed > tfoot > tr > td {
+    padding: 15px;
+}
+
+
+
+.addbitton{
+    display: block;
+    width: 150px;
+    height: 30px;
+    border-radius: 15px 15px 15px 15px;
+    -webkit-border-radius: 15px 15px 15px 15px;
+    -moz-border-radius: 15px 15px 15px 15px;
+    background: rgba(15, 167, 193, 0.13);
+    border: 2px dotted #0FA7C1;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-decoration: none;
+    padding: 3px 33px;
+}
+
+.addbitton a{
+    text-decoration: none;
+}
+.bootbox .modal-header  {
+    padding: 15px;
+    border-bottom: 0px solid #e5e5e5;
+    min-height: 16.42857143px;
+}
+
+.bootbox .modal-title  {
+    font-family: Manrope;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    color: #646464;
+}
+
+.bootbox .bootbox-body {
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+}
+
+
+.bootbox .modal-footer {
+    padding: 20px;
+    text-align: right;
+    border-top: 0px solid #e5e5e5;
+}
+#deleteCertDialog .modal-title  {
+    font-family: Manrope;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    color: #646464;
+}
+
+#deleteCertDialog .modal-body {
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+}
+
+#deleteCertDialog .modal-header  {
+    padding: 15px;
+    border-bottom: 0px solid #e5e5e5;
+    min-height: 16.42857143px;
+}
+
+#deleteCertDialog .modal-footer {
+    padding: 20px;
+    text-align: right;
+    border-top: 0px solid #e5e5e5;
+}
+
+.bsizeok{
+    width: 135px;height: 39px;
+}
+.bsizecl{
+    width: 135px;height: 39px;
+}
+.alert-success {
+    background-color: #dff0d8;
+    border-color: #d6e9c6;
+    color: #646464;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+}
+
+.alert-danger, .alert-error {
+    color: #646464;
+    background-color: #f2dede;
+    border-color: #eed3d7;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+}
+
+.alert-success .close, .alert-danger .close, .alert-error .close{
+    margin-top: -19px;
+    left: 12px;
+    position: relative;
+    color: #646464;
+}
+
+#content {
+    font-family: Manrope;
+    font-size: 14px;
+    line-height: 1.42857143;
+    color: #333;
+    background-color: transparent;
+}
+
+.hoverActions a {
+    color: #0FA7C1;
+}
+
+.refreshacc{
+    margin-left: -40px;
+}
+
+.docclose{
+    position: relative;
+    right: 24px;
+    top: -4px;
+    font-size: 30px;
+}
+
+#billing-raport table tbody td {
+    font-family: Manrope;
+    font-size: 14px;
+    line-height: 1.42857143;
+    font-weight: 600;
+    color: #333;
+    background-color: white;
+}
+
+#billing-raport table thead th{
+    background: rgba(15, 167, 193, 0.15);
+
+}
+
+#billing-raport table thead th:first-child{
+    border-radius: 15px 0px 0px 0px;
+}
+#billing-raport table thead th:last-child{
+    border-radius: 0px 15px 0px 0px;
+}
+#billing-raport pagination{
+
+}
+
+
+#billing-raport  .pagination {
+    display: inline-block;
+    padding-left: 0;
+    margin: 0px 0;
+    border-radius: 4px;
+}
+
+#billing-raport  .pagination > li {
+    display: inline;
+}
+
+
+menu, ol, ul {
+    padding: 0 0 0 40px;
+    padding-left: 40px;
+}
+
+#billing-raport  .pagination > li > a, #billing-raport  .pagination > li > span {
+    position: relative;
+    float: left;
+    padding: 1px 2px;
+    text-decoration: none;
+    background-color: transparent;
+    margin-left: 3px;
+    border: 0px solid #ddd;
+    color: #191919;
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+
+#billing-raport  .pagination > li:last-child > a, #billing-raport  .pagination > li:last-child > span {
+    border-bottom-right-radius: 4px;
+    border-top-right-radius: 4px;
+}
+
+#billing-raport  .pagination > li > a, #billing-raport  .pagination > li > span {
+    position: relative;
+    float: left;
+    padding: 1px 2px;
+    text-decoration: none;
+    background-color: transparent;
+    margin-left: 3px;
+    border: 0px solid #ddd;
+    color: #191919;
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+#billing-raport .pagesize{
+    right: 64px;
+    position: absolute;
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    background-color: transparent;
+    border-color: transparent;
+}
+
+#billing-raport .pagesize select{
+    margin-top: -4px;
+    margin-left: 5px;
+}
+
+#billing-raport  .pagination > .selected > a,
+#billing-raport  .pagination > .selected > span,
+#billing-raport  .pagination > .selected > a:hover,
+#billing-raport  .pagination > .selected > span:hover,
+#billing-raport  .pagination > .selected > a:focus,
+#billing-raport  .pagination > .selected > span:focus {
+    z-index: 2;
+    cursor: default;
+    color: #197BA3;
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    background-color: transparent;
+    border-color: transparent;
+
+}
+
+#billing-raport  .pagination > .disabled > span,
+#billing-raport  .pagination > .disabled > span:hover,
+#billing-raport  .pagination > .disabled > span:focus,
+#billing-raport  .pagination > .disabled > a,
+#billing-raport  .pagination > .disabled > a:hover,
+#billing-raport  .pagination > .disabled > a:focus {
+    background-color: transparent;
+    border-color: transparent;
+    cursor: not-allowed;
+    color: #191919;
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+
+
+
+.downact{
+    font-family: Manrope;
+    font-size: 14px;
+  font-weight: 800;
+    color: #0B9D11;
+}
+
+.downsch{
+    font-family: Manrope;
+    font-size: 14px;
+    font-weight: 800;
+    color: #0FA7C1;
+}
+.downact:hover{
+    font-family: Manrope;
+    font-size: 14px;
+    font-weight: 800;
+    color: #0B9D11;
+}
+
+.downsch:hover{
+    font-family: Manrope;
+    font-size: 14px;
+    font-weight: 800;
+    color: #0FA7C1;
+}

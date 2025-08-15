@@ -1,0 +1,14 @@
+.chWidth {
+    width: 30px;
+}
+.accesson{
+    margin-left: 5px;
+    color: lightgray;
+}
+.accessoff{
+    margin-right: 5px;
+    color: lightgray;
+}
+.hilightedAccess{
+    color: black;
+}

@@ -1,0 +1,2345 @@
+<!DOCTYPE html>
+<!-- saved from url=(0046)http://future.r-broker.ru/user_administration/ -->
+<html lang="ru-RU"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+            
+    <link rel="shortcut icon" href="http://future.r-broker.ru/images/fav.ico" type="image/x-icon">
+    <link rel="stylesheet" type="text/css" href="./index_files/vertical_tabs.css">
+<link rel="stylesheet" type="text/css" href="./index_files/ua.css">
+<link rel="stylesheet" type="text/css" href="./index_files/new.css">
+<link rel="stylesheet" type="text/css" href="./index_files/daterangepicker.css" media="screen">
+<link rel="stylesheet" type="text/css" href="./index_files/styles.css">
+<link rel="stylesheet" type="text/css" href="./index_files/UserList.css">
+<link rel="stylesheet" type="text/css" href="./index_files/UserCreateDialog.css">
+<link rel="stylesheet" type="text/css" href="./index_files/userData.css">
+<link rel="stylesheet" type="text/css" href="./index_files/UserCreateOptionsAgency.css">
+<link rel="stylesheet" type="text/css" href="./index_files/UserCreateOptionsClient.css">
+<link rel="stylesheet" type="text/css" href="./index_files/UserCreateOptionsClientEmploee.css">
+<link rel="stylesheet" type="text/css" href="./index_files/ClientSelect.css">
+<link rel="stylesheet" type="text/css" href="./index_files/jquery-ui.css">
+<link rel="stylesheet" type="text/css" href="./index_files/all.css">
+<link rel="stylesheet" type="text/css" href="./index_files/clients.css">
+<link rel="stylesheet" type="text/css" href="./index_files/main.css">
+<link rel="stylesheet" type="text/css" href="./index_files/bootstrap-editable.css">
+<link rel="stylesheet" type="text/css" href="./index_files/index.css">
+<link rel="stylesheet" type="text/css" href="./index_files/index(1).css">
+<link rel="stylesheet" type="text/css" href="./index_files/bootstrap-datetimepicker.min.css">
+<link rel="stylesheet" type="text/css" href="./index_files/bootstrap-theme.min.css">
+<link rel="stylesheet" type="text/css" href="./index_files/bootstrap-switch.min.css">
+<link rel="stylesheet" type="text/css" href="./index_files/bubble-edit.css">
+<link rel="stylesheet" type="text/css" href="./index_files/bootstrap-multiselect.css">
+<link rel="stylesheet" type="text/css" href="./index_files/TaskCreateDialog.css">
+<link rel="stylesheet" type="text/css" href="./index_files/attachments.css" media="screen">
+<link rel="stylesheet" type="text/css" href="./index_files/TaskFileManager.css">
+<link rel="stylesheet" type="text/css" href="./index_files/blocker.css">
+<script type="text/javascript" src="./index_files/jquery.min.js"></script>
+<script type="text/javascript" src="./index_files/jquery.ba-bbq.min.js"></script>
+<script type="text/javascript" src="./index_files/jquery-ui.min.js"></script>
+<script type="text/javascript" src="./index_files/bootstrap.min.js"></script>
+<script type="text/javascript" src="./index_files/moment-with-locales.min.js"></script>
+<script type="text/javascript" src="./index_files/bootstrap-datetimepicker.min.js"></script>
+<script type="text/javascript" src="./index_files/bootstrap-switch.min.js"></script>
+<script type="text/javascript" src="./index_files/bootbox.min.js"></script>
+<script type="text/javascript" src="./index_files/jquery.form.min.js"></script>
+<script type="text/javascript" src="./index_files/jquery.md5.js"></script>
+<script type="text/javascript" src="./index_files/Chart.js"></script>
+<script type="text/javascript" src="./index_files/user.js"></script>
+<script type="text/javascript" src="./index_files/jquery.cookie.js"></script>
+<script type="text/javascript" src="./index_files/bubble-edit.js"></script>
+<script type="text/javascript" src="./index_files/helpers.js"></script>
+<script type="text/javascript" src="./index_files/jquery.bootpag.min.js"></script>
+<script type="text/javascript" src="./index_files/bootstrap-multiselect.js"></script>
+<script type="text/javascript" src="./index_files/jquery.number.js"></script>
+<script type="text/javascript" src="./index_files/jquery.priceformat.min.js"></script>
+<script type="text/javascript" src="./index_files/ajax_call_unit.js"></script>
+<script type="text/javascript" src="./index_files/index.js"></script>
+<script type="text/javascript" src="./index_files/jquery.tablesorter.js"></script>
+<title>R-брокер</title>
+    <meta name="keywords" content="">
+    <meta name="description" content="">
+    <!--[if IE]><script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
+    <!-- Media queries -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="format-detection" content="telephone=no">
+
+        <!--конфликт с расширением<link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>-->
+    <!-- Minified version of es6-promise-auto below. -->
+    <script src="./index_files/es6-promise.min.js"></script>
+    <script src="./index_files/es6-promise.auto.min.js"></script>
+    <!--Кофликтует с прокси серверами<script src="https://cdnjs.cloudflare.com/ajax/libs/vue/2.6.10/vue.min.js"></script>-->
+    <script src="./index_files/vue@2.6.10"></script>
+    <script src="./index_files/vue@2.6.10"></script>
+    <script src="./index_files/vue-select.min.js" integrity="sha512-8cspxJJy2o6o4UuzwOk5jU06L6GF3PwpamsQvWjFDgNIy2fT26H6NTAYi+LIr9LJ4hkJwfx6IKQhk8ALAHUHIQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="./index_files/vue-select.min.css" integrity="sha512-C1bN+iUcgXgHikIo1K+1DbYwze/RzWmEDjF6z3yYlIZV+Rpv4PpuYtDl/UD8qx9Dz5KjeTvPyvxn+hpnsJFMqg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <!--<script src="https://cdn.jsdelivr.net/npm/vue-socket.io@3.0.10"></script>-->
+        
+    <link rel="stylesheet" href="./index_files/bootstrap.min.css">
+    <link rel="stylesheet" href="./index_files/all(1).css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" crossorigin="anonymous">
+        <script>
+        bootbox.setLocale('ru');
+        api = {};
+        var RbPageConfig = {"route":{"route":"user_administration\/clients\/index","controller":"clients","action":"index","module":"user_administration"},"mainSite":"http:\/\/future.r-broker.ru\/","currentUid":"26958","currentLogin":"agency_r3","currentFio":"agency_r3","chatServer":"http:\/\/mcc-r1.in-fo.ru:3000","csrf":"cmY1Ym5PRHNMYWdlRkpXMEZHMFJVUktRVWFGZTFFN3idEaMxpEkxwwFTudWkLmLDIpJ9WFUXfo07_tthMSmR1Q=="};
+    </script>
+
+                    
+    
+    <!--<script src="/js/jQuery-sortable.js"></script>-->
+
+    <!--ОЧЕНЬ ВАЖНО, ЧТОБЫ ЭТОТ СКРИПТ ПОДРУБАЛСЯ В КОНЦЕ-->
+    <link href="./index_files/controls.css" rel="stylesheet" media="screen">
+    <link href="./index_files/simple-scrollbar.css" rel="stylesheet" media="screen">
+    <script src="./index_files/simple-scrollbar.min.js"></script>
+    <script>
+        var RBAPP = {};
+    </script>
+        <style>
+        .rbpopover {
+            position: relative;
+            cursor: pointer;
+        }
+        .glyphicon-question-sign {
+            color: #000 !important;
+            font-size: 14px !important;
+            position: relative;
+            top: 3px;
+        }
+        .rbpopover-message p {
+            display: block;
+            padding: 10px;
+        }
+        .rbpopover-message {
+            display: none;
+            position: absolute;
+            background: #fff;
+            color: #000;
+            box-shadow: 0 0 5px rgba(0,0,0,.3);
+            top: -11px;
+            width: max-content;
+            left: 18px;
+            border: 1px solid #ccc;
+        }
+        .rbpopover:hover .rbpopover-message {
+            display: inline-block;
+        }
+    </style>
+    <!--<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/css/bootstrap.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/js/bootstrap.bundle.min.js"></script>-->
+    <link rel="stylesheet" href="./index_files/css2">
+    <link rel="stylesheet" href="./index_files/css2(1)">
+    <link rel="stylesheet" href="./index_files/index(2).css">
+    <link rel="stylesheet" href="./index_files/theme.blue.css">
+    <link rel="stylesheet" href="./index_files/font-awesome.min.css">
+
+                                    <link rel="stylesheet" href="./index_files/userlist_styles.css">
+    
+
+    <link rel="stylesheet" href="./index_files/navigation_left_new.css">
+    <link rel="stylesheet" href="./index_files/style.css">
+<script type="text/javascript" charset="utf-8" async="" src="./index_files/6.b33fd291e92d72767455a2c7e128ddd8.js"></script>
+
+
+
+<link rel="stylesheet" href="./css/style.css">
+
+
+
+
+
+</head>
+    <body><script type="text/javascript" src="./index_files/accounts.js"></script>
+<script type="text/javascript" src="./index_files/accounts_additions.js"></script>
+<script type="text/javascript" src="./index_files/daterangepicker.js"></script>
+<script type="text/javascript" src="./index_files/UserList.js"></script>
+<script type="text/javascript" src="./index_files/UserCreateDialog.js"></script>
+<script type="text/javascript" src="./index_files/jquery.serialize-object.js"></script>
+<script type="text/javascript" src="./index_files/userData.js"></script>
+<script type="text/javascript" src="./index_files/UserCreateOptionsAgency.js"></script>
+<script type="text/javascript" src="./index_files/UserCreateOptionsAccessClient.js"></script>
+<script type="text/javascript" src="./index_files/UserCreateOptionsBilling.js"></script>
+<script type="text/javascript" src="./index_files/UserCreateOptionsClient.js"></script>
+<script type="text/javascript" src="./index_files/UserCreateOptionsClientEmploee.js"></script>
+<script type="text/javascript" src="./index_files/ClientSelect.js"></script>
+<script type="text/javascript" src="./index_files/global_actions.js"></script>
+<script type="text/javascript" src="./index_files/main.js"></script>
+<script type="text/javascript" src="./index_files/jquery.stickytableheaders.min.js"></script>
+<script type="text/javascript" src="./index_files/TaskCreateDialog.js"></script>
+<script type="text/javascript" src="./index_files/advert.js"></script>
+<script type="text/javascript" src="./index_files/blocker.js"></script>
+
+        
+                <div class="wrapper">
+
+
+                                <!-- Подключение CSS файла с вынесенными стилями -->
+
+            <div id="rectangle" class="rectangle ">
+                <a href="http://future.r-broker.ru/billing/"><div id="logo" class="group_logo "></div></a>
+
+				
+
+
+
+
+				<!--side-menu-box-->
+				<div class="side-menu-box">
+					<ul class="menu">
+						<li>
+							<a href="" class="btn-menu">
+								<div class="button-ico">
+									<img src="./images/icon.png" alt="">
+								</div>
+								<div class="button-title">Лицевой счет</div>
+								<div class="button-toggle-menu" onclick="this.closest('li').classList.toggle('open');return false;"></div>
+							</a>
+							<ul class="menu">
+								<li>
+									<a href="" class="btn-menu">
+										<div class="button-ico">
+											<img src="./images/icon.png" alt="">
+										</div>
+										<div class="button-title">История</div>
+									</a>
+								</li>
+								<li>
+									<a href="" class="btn-menu">
+										<div class="button-ico">
+											<img src="./images/icon.png" alt="">
+										</div>
+										<div class="button-title">Автопополнение</div>
+									</a>
+								</li>
+								<li>
+									<a href="" class="btn-menu">
+										<div class="button-ico">
+											<img src="./images/icon.png" alt="">
+										</div>
+										<div class="button-title">Документы</div>
+									</a>
+								</li>
+								<li>
+									<a href="" class="btn-menu">
+										<div class="button-ico">
+											<img src="./images/icon.png" alt="">
+										</div>
+										<div class="button-title">Маркировка</div>
+									</a>
+								</li>
+							</ul>
+						</li>
+						<li>
+							<a href="" class="btn-menu">
+								<div class="button-ico">
+									<img src="./images/icon.png" alt="">
+								</div>
+								<div class="button-title">Аккаунты</div>
+								<div class="button-toggle-menu" onclick="this.closest('li').classList.toggle('open');return false;"></div>
+							</a>
+							<ul class="menu">
+								<li>
+									<a href="" class="btn-menu">
+										<div class="button-ico">
+											<img src="./images/icon.png" alt="">
+										</div>
+										<div class="button-title">История</div>
+									</a>
+								</li>
+								<li>
+									<a href="" class="btn-menu">
+										<div class="button-ico">
+											<img src="./images/icon.png" alt="">
+										</div>
+										<div class="button-title">Автопополнение</div>
+									</a>
+								</li>
+								<li>
+									<a href="" class="btn-menu">
+										<div class="button-ico">
+											<img src="./images/icon.png" alt="">
+										</div>
+										<div class="button-title">Документы</div>
+									</a>
+								</li>
+								<li>
+									<a href="" class="btn-menu">
+										<div class="button-ico">
+											<img src="./images/icon.png" alt="">
+										</div>
+										<div class="button-title">Маркировка</div>
+									</a>
+								</li>
+							</ul>
+						</li>
+						<li>
+							<a href="" class="btn-menu">
+								<div class="button-ico">
+									<img src="./images/icon.png" alt="">
+								</div>
+								<div class="button-title">Управление</div>
+								<div class="button-toggle-menu" onclick="this.closest('li').classList.toggle('open');return false;"></div>
+							</a>
+							<ul class="menu">
+								<li>
+									<a href="" class="btn-menu">
+										<div class="button-ico">
+											<img src="./images/icon.png" alt="">
+										</div>
+										<div class="button-title">История</div>
+									</a>
+								</li>
+								<li>
+									<a href="" class="btn-menu">
+										<div class="button-ico">
+											<img src="./images/icon.png" alt="">
+										</div>
+										<div class="button-title">Автопополнение</div>
+									</a>
+								</li>
+								<li>
+									<a href="" class="btn-menu">
+										<div class="button-ico">
+											<img src="./images/icon.png" alt="">
+										</div>
+										<div class="button-title">Документы</div>
+									</a>
+								</li>
+								<li>
+									<a href="" class="btn-menu">
+										<div class="button-ico">
+											<img src="./images/icon.png" alt="">
+										</div>
+										<div class="button-title">Маркировка</div>
+									</a>
+								</li>
+							</ul>
+						</li>
+						<li>
+							<a href="" class="btn-menu">
+								<div class="button-ico">
+									<img src="./images/icon.png" alt="">
+								</div>
+								<div class="button-title">Goodkey</div>
+								<div class="button-toggle-menu" onclick="this.closest('li').classList.toggle('open');return false;"></div>
+							</a>
+							<ul class="menu">
+								<li>
+									<a href="" class="btn-menu">
+										<div class="button-ico">
+											<img src="./images/icon.png" alt="">
+										</div>
+										<div class="button-title">История</div>
+									</a>
+								</li>
+								<li>
+									<a href="" class="btn-menu">
+										<div class="button-ico">
+											<img src="./images/icon.png" alt="">
+										</div>
+										<div class="button-title">Автопополнение</div>
+									</a>
+								</li>
+								<li>
+									<a href="" class="btn-menu">
+										<div class="button-ico">
+											<img src="./images/icon.png" alt="">
+										</div>
+										<div class="button-title">Документы</div>
+									</a>
+								</li>
+								<li>
+									<a href="" class="btn-menu">
+										<div class="button-ico">
+											<img src="./images/icon.png" alt="">
+										</div>
+										<div class="button-title">Маркировка</div>
+									</a>
+								</li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+				<!--/side-menu-box-->
+				
+				
+				
+				
+				
+              
+                <a href="http://future.r-broker.ru/user_administration/?modal=open" id="add-account" class="add-account  nav-add-account-btn">
+          <span id="auto-layer-row-dac" class="auto-layer-row-dac ">+</span><span id="txtico" class="your-manager txtico ">ДОБАВИТЬ</span>
+                </a>
+                                <!--<div class="manager " >
+                    <div class="nav-manager-avatar-container">
+                    <div class="group-5" style="background: url('/images/img/ava.png') no-repeat center;"></div>
+                        <div class="textava">
+                    <span class="andreenkov-ilya" >Ваш менеджер</span>
+                    <span class="documents" > нет менеджера</span>
+                        </div>
+
+                    </div>
+                </div>-->
+
+                <!--<div class="ellipse auto-layer-row-q">
+
+                    <div class="nav-faq-container">
+                    <a href="https://r-broker.ru/faq/" target="_blank" ><div id="iconq" class="txticoq "></div>
+                    <div id="txticoquest" class="txtico  quests">Задать вопрос</div></a>
+                    </div>
+                </div>-->
+
+
+                <!--<div class="auto-layer-row-q">
+                    <div class="nav-video-container">
+                <a                     href="https://www.youtube.com/channel/UC1ye9GXX1qI5DACSoXmXjOw/featured"
+                                        target="_blank">
+                    <div id="iconv" class="txticov "></div>
+                    <div id="txticoquest" class="txtico  quests">Видео</div>
+                </a>
+                    </div>
+
+                </div>-->
+                <!--<div class="log-out">11111111</div>-->
+            </div>
+            <div id="sidebarCollapse" class="group-2e header-toggle  nav-sidebar-collapse">
+                <div id="circle"><i class="fa facollapse fa-angle-left" aria-hidden="true"></i></div>
+
+            </div>
+            
+            <div class="tutnicaccaunta ">площадки и аккаунты</div>
+            <div class="newheader">
+
+
+                <div class="newheadermen">
+                    
+
+                    <div style="padding-right: 30px;margin-top: 31px !important;">
+                                                <span class="rectangle-6"><a href="http://future.r-broker.ru/user_administration/personal/" id="avatarLink">agency_r3             </a></span>
+                    </div>
+
+
+                    <div class="exit nav-exit-container"></div>
+
+                    <div class="name nav-name-container"><a href="http://future.r-broker.ru/logout/"><span class="new-contract">Выйти</span></a></div>
+
+                </div>
+            </div>
+            <!--<div class="nav-bar">
+        <ul class="nav-bar-list">
+                                        <li >
+                                            <a href=""  class="" title=""></a>
+                                    </li>
+                            <li class="active">
+                                            <a href="/user_administration/"  class="icon-cp" title="Аккаунты"></a>
+                                    </li>
+                            <li >
+                                            <a href="/billing/"  class="icon-currency" title="Лицевой счет"></a>
+                                    </li>
+                            <li >
+                                            <a href="/instruments/wordstatProjects"  class="icon-cc" title="Goodkey"></a>
+                                    </li>
+                            <li >
+                                            <a href="/login/pCLReLogin/?dest=/competition/" target="_blank" class="" title=""></a>
+                                    </li>
+                    </ul>
+        <ul class="nav-bar-list nav-bar-list-margin">
+                        
+                        <li><a title='Вознаграждения' target='_blank' href='/'><img src='/images/leftPartnersIcon.png' class='nav-partner-icon' alt='icon'></a></li>
+                            </ul>
+    </div>-->
+
+                        <style type="text/css">
+        .masterUnder {
+            font-size: 12px;
+            color: gray;
+            margin-left: -3px;
+        }
+
+    </style>
+        <div id="WorkCreateDialog" class="modal fade">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+                    <h4 class="modal-title"><div class="modeView modeView_normal">Новая задача</div><div class="modeView modeView_sub">Новая подзадача</div></h4>
+                </div>
+                <div class="modal-body">
+                    <div class="topBlaBla">
+                        <!--<img src="/images/snake.png"/>-->
+                        <div class="help1">
+                            <div class="form">
+                                <div class="form-group">
+                                    <label for="wname" class="control-label">Описание</label>
+                                    <input type="text" class="form-control" id="WCD_name" placeholder="Введите название задачи">
+                                </div>
+                                <div class="form-group">
+                                    <textarea class="form-control" id="WCD_about" placeholder="Введите описание задачи" style="min-height: 300px;"></textarea>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="FileManager panel panel-default" data-wid="0">
+    <div class="fmDefaultFile hide">
+        <div class="row fileRow" style="display: none;">
+            <div class="col-sm-1 fnPin"><span class="glyphicon glyphicon-paperclip"></span></div>
+            <div class="col-sm-7 fnName">
+                <div class="uploadProgress progress progress-striped active" style="margin-bottom: 0px;">
+                    <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" style="width: 100%">
+                        <span class="fnNameProgress"></span> - <span class="complition">0</span>%
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3 fnDate"></div>
+            <div class="col-sm-3 fnSize"></div>
+            <div class="col-sm-1 fnDel"><span class="glyphicon glyphicon-remove" onclick="FM.delFile(this);"></span></div>
+        </div>
+    </div>
+    <div class="panel-heading">
+        <h3 class="panel-title">Документы <span class="addFileHolder"><a href="http://future.r-broker.ru/user_administration/#" onclick="return FM.addFile(this);">+ добавить</a></span><span class="addFileHint">(Максимальный размер 15mb.)</span></h3>
+    </div>
+    <div class="panel-body">
+        <div class="noFilesHint" style="margin-top: 20px;">Нет прикрепленных файлов</div>
+        <div class="aFileList">
+    </div>
+    <input type="file" class="fmUpload" multiple="multiple" style="display: none;">
+    </div>
+</div>
+                            </div>
+                            <div class="form">
+                                <div class="form-group">
+                                    <label>
+                                        <input type="checkbox" class="afterTC" style="margin-top: -2px"> Перейти к редактированию карточки после создания
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="help2" style="display: none;">
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <span class="loader" id="WorkCreatetDialogLoader" style="margin-right: 15px; display: none;"></span>
+                    <span id="WorkCreatetDialogError" style="margin-right: 15px; display: none; color: red; font-weight: bold;">Не все поля заполнены</span>
+                    <button id="WorkCreateDialogGoToSubtask" style="float:left;" type="button" onclick="document.location = &#39;/works/default/show/wid/&#39; + jQuery(this).attr(&#39;crId&#39;) + &#39;/&#39;;
+                                return false;" class="btn btn-success">Открыть подзадачу</button>
+                    <button id="createWork" type="button" onclick="WCD.sender.send();
+                                return false;" class="btn btn-info">Создать</button>
+                    <button id="workShow" style="display: none;" type="button" onclick="location.href = &#39;/works/&#39;;
+                                return false;" class="btn btn-info">Открыть список задач</button>
+                    <button type="button" class="btn btn-default" id="workDiaClose" onclick="WCD.close();">Отмена</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <style>
+        #content{
+            font-family: "Helvetica Neue",Helvetica,Arial,sans-serif;
+            font-size: 14px;
+            line-height: 1.42857143;
+            color: #333;
+            background-color: transparent;
+        }
+    </style>
+
+            <div id="content" class="content " role="main">
+                                                                        
+                <div class="content-box ">
+                                        <div class="content-inner newPage noBorder">
+                                                    <div id="mainContent">
+                                <div class="onclose" data-on="0"></div>
+<div id="content" style="display:none;" class="adblockallert">
+    <div class="blokcerContent">
+        <div class="closer">
+            <a class="closeerl" onclick="return false;" href="http://future.r-broker.ru/user_administration/#"><span class="textl">Закрыть</span> <span class="x">Х</span></a>
+        </div>
+        <div class="col-md-12 containerBlocker">
+            <h3>Пожалуйста, отключите ADBlock!</h3>
+            <p>Сервис ADBlock рассматривает Ваши рекламные объявления, как рекламу и блокирует часть функций
+                сервиса.</p>
+            <p>Для корректной работы сервиса, необходимо сделать исключение для mcc.r-broker.ru</p>
+            <p><a href="https://r-broker.ru/faq/faq/kak-otklyuchit-adblock/" target="_blank">Подробнее</a></p>
+        </div>
+
+    </div>
+
+</div>
+                                <div class="portlet" id="yw2">
+<div class="portlet-decoration">
+<div class="portlet-title"></div>
+</div>
+<div class="portlet-content">
+
+<a name="messages"></a>
+
+<!--<div class="alert alert-error">
+    <button type="button" class="close" data-dismiss="alert">&times;</button>
+
+        <strong>ваываываываыв</strong> цукцсмцусуцацуацуацу у ывм цусц у уа цууауц
+</div>
+
+<div class="alert alert-success">
+    <button type="button" class="close" data-dismiss="alert">&times;</button>
+
+        <strong>ываываываыва</strong> ывыаывыаваываыва
+</div>-->
+
+<script>
+    setTimeout(function () {
+        jQuery('.alert:not(.alert-no-fadeout)').fadeOut(1000);
+    }, 10000);
+</script>
+</div>
+</div>                                <style>
+    #mainContentTxt > .vtabsleft > .vtabscontent{
+        float: left;
+        width: 100%;
+    }
+    #mainContentTxt > .vtabsleft > .vtabscontent > .tab-content{
+        margin-left: 199px;
+        border-left: 1px solid #ddd;
+        position: relative;
+        /*z-index: 500;*/
+    }
+    #mainContentTxt > .vtabsleft > .vtabsmenu {
+        float: left;
+        width: 200px;
+        margin-left: -100%;
+        position: relative;
+        z-index: 700;
+    }
+    .clr{
+        clear: both;
+    }
+    .tab-content h1{
+        color: gray;
+        margin-top: 0px;
+    }
+</style>
+<div id="content">
+    <div id="mainContentTxt">
+            <script>
+        api.accounts.bu = '/user_administration/clients/';
+        jQuery(document).ready(function () {
+            jQuery('table.block_parent').each(function (key, value) {
+                $this = jQuery(value);
+                jQuery('tr#userAccountRow_' + $this.attr('data-parent')).after($this.find('tbody').html());
+            })
+            jQuery(document).on("click",".createAccLink",function(){
+               var acc =  $(this).data("acc");
+               $(".fromaccount").val(acc);
+               $("#createAccDialog").modal("show");
+            });
+        })
+    </script>
+    <div id="deleteCertDialog" class="modal fade">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+                    <h4 class="modal-title">Удалить аккаунт <span class="delCertLogin"></span></h4>
+                    <input type="hidden" name="cert_id" class="delCert_cert_id">
+                    <input type="hidden" name="cert_id" class="delCert_direct_login">
+                    <input type="hidden" name="cert_id" class="delCert_adv">
+                </div>
+                <div class="modal-body">
+                    <p class="yd desc">Вы действительно хотите удалить данный аккаунт?</p>
+                    <div class="deleteInProgres" style=" display: none; text-align: center; width: 100% "><img src="./index_files/ajax-loader.gif" height="48"></div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary deleteCertButton" onclick="api.accounts.accountsDeleteCertConfirm(); return false;">Удалить
+                    </button>
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Отмена</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="createAccDialog" class="modal fade">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+                    <h4 class="modal-title">Создать аккаунт <span class="delCertLogin"></span></h4>
+                    <input type="hidden" name="fromaccount" class="fromaccount">
+                    <input type="hidden" name="curuid" class="curuid" value="26958">
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <div class="row">
+                            <div class="col-sm-2">Логин:</div>
+                            <div class="input-group col-sm-6" style="margin-top: -8px;">
+                                <input type="text" name="token" placeholder="Логин" class="form-control loginyd" value="">
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-2">ИНН:</div>
+                            <div class="input-group col-sm-6" style="margin-top: -8px;">
+                                <input type="text" name="token" placeholder="ИНН" class="form-control inn" value="">
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-2">Email:</div>
+                            <div class="input-group col-sm-6" style="margin-top: -8px;">
+                                <input type="text" name="token" placeholder="email" class="form-control email" value="">
+                            </div>
+                        </div>
+                        <div class="createInProgres" style=" display: none; text-align: center; width: 100% ">
+                            <img src="./index_files/ajax-loader.gif" height="48">
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary deleteCertButton" onclick="api.accounts.accountsCreateCertConfirm(); return false;">Создать
+                    </button>
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Отмена</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="addMasterToken" class="modal fade">
+        <input type="hidden" name="master_token_account_id" class="master_token_account_id" value="0">
+        <input type="hidden" name="master_token_account_login" class="master_token_account_login" value="">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+                    <h4 class="modal-title">Добавление мастер-токена для аккаунта <span class="master_token_account_login"></span></h4>
+                </div>
+                <div class="modal-body">
+
+                    <p>Выписать мастер-токена Вы можете на <a class="dialoglink" href="https://direct.yandex.ru/registered/main.pl?cmd=apiFinanceSettings" target="_blank">странице настроек аккаунта
+                            Яндекс.Директа</a></p>
+                    <p>Инструкция на <a class="dialoglink" href="http://api.yandex.ru/direct/doc/concepts/finance-token.xml" target="_blank">странице помощи Яндекса</a></p>
+                    <div class="input-group col-sm-6">
+                        <input type="text" name="token" placeholder="Введите мастер-токен:" class="form-control master-token" value="">
+                    </div>
+                    <p></p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" onclick="api.accounts.saveMasterToken(); return false;" class="btn btn-primary">Добавитьs
+                    </button>
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Отмена</button>
+                </div>
+            </div>
+        </div>
+    </div>
+<div id="addAccDialog" class="modal fade">
+    <div class="modal-dialog">
+        <div class="modal-content" id="addAccountBlockTS">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+                <h4 class="modal-title" style="display: inline-block;">ДОБАВЛЕНИЕ АККАУНТА </h4>
+                                    <form class="form-inline" style="display: inline-block; margin-left: 5px; margin-top: -6px; margin-bottom: -6px;" role="form">
+                        <input type="hidden" name="clientLogin" value="agency_r3" id="clientLogin">
+                                                <select class="form-control selectAdv" style="margin-top: -8px;margin-left: 40px;">
+                                                                                    <optgroup label="Управление ставками и бюджетом">
+                                    <option value="yd">Яндекс.Директ</option><option value="ga">Google Analytics</option><option value="pv">Priceva</option><option value="rs">RoiStat</option>                                </optgroup>
+                                                                    <optgroup label="Управление бюджетом">
+                                        <option value="vk">VK</option><option value="other_business">Яндекс.Бизнес</option><option value="other_market">Яндекс.Маркет</option><option value="other_handbook">Яндекс.Справочник</option><option value="other_begun">Begun</option><option value="other_mkbbojan">МКБ («Баян»)</option><option value="other_bojan2">Яндекс.Дисплей</option><option value="mytarget">myTarget</option><option value="facebook">Facebook</option><option value="other_comagic">Comagic</option><option value="other_colltach">CallTouch</option><option value="other_colltrack">CallTracking</option><option value="other_other">Прочее</option><option value="other_custom">Своя площадка</option><option value="other_personal_acc">Лицевой счёт</option><option value="other_avito">Avito</option>                                    </optgroup>
+                                                                                    </select>
+                    </form>
+                            </div>
+            <div class="modal-body">
+                <br><br>
+                                    <p class="yd desc" style="display: block;">Перед добавлением логина необходимо авторизоваться на <a target="_blank" href="http://direct.yandex.ru/">direct.yandex.ru</a> под тем логином, который Вы намерены добавить. Далее необходимо подтвердить, что Вы согласны открыть доступ к своим рекламным кампаниям на Яндекс.Директе.</p>
+                                <p class="adwords desc" style="display: none;">Перед добавлением логина необходимо авторизоваться на <a target="_blank" href="http://adwords.google.com/">GoogleAds</a> под тем логином, который Вы намерены добавить. Далее необходимо подтвердить, что Вы согласны открыть доступ к своим рекламным кампаниям на GoogleAds.</p>
+                <p class="ga desc" style="display: none;">Перед добавлением логина необходимо авторизоваться в Google под тем логином, который Вы намерены добавить. Далее необходимо подтвердить, что Вы согласны открыть доступ к своим счетчикам Google Analytics.</p>
+                <!--
+                <p class="vk desc">Для добавления аккаунта в R-брокер необходимо авторизоваться на ВК. Далее необходимо подтвердить, что Вы согласны открыть доступ к данным своих рекламных кабинетов.</p>
+                <p class="ym desc">Для добавления магазина в R-брокер необходимо авторизоваться в Яндексе под тем логином, который содержит желаемый магазин. Далее необходимо подтвердить, что Вы согласны открыть доступ к данным своих магазинов.</p>
+                -->
+                <p class="other desc" style="display: none;">
+                    <span class="other_avito_account" style="display: none">
+                        Пополнение аккаунтов площадки Avito происходит автоматически в течении 5 минут после перевода средств. Списание средств с данной площадки невозможно.
+                        Укажите номер профиля - девятизначный номер, который можно посмотреть в кабинете Avito в разделе "Управление профилем"
+                    </span>
+                    <span class="other_desc_text">
+                        Площадка <span class="platformHolder">Facebook</span> доступна только для пополнения
+                        с Вашего Лицевого счета. Пополнение происходят в
+                        рабочее время с 10 до 18 часов (время Московское).
+                        Укажите аккаунт на который будут начисляться средства: <br>
+                    </span>
+                    <input type="text" id="otherLogin" style="width: 200px; margin-top: 20px;" name="login" placeholder="Аккаунт" class="form-control" value="">
+                    <input type="hidden" id="otherType" name="otype" value="">
+                </p>
+                <div style="display: none" class="desc facebook check-required">
+                    <div class="row">
+                        <div class="col-xs-3">
+                            <label for="fcId" class="control-label">ID приложения *</label>
+                        </div>
+                        <div class="col-xs-9">
+                            <input type="number" required="" class="form-control" id="fcId" name="facebook[app_id]">
+                        </div>
+                    </div>
+                    <br>
+                    <div class="row">
+                        <div class="col-xs-3">
+                            <label for="fcSecr" class="control-label">Секретный Ключ *</label>
+                        </div>
+                        <div class="col-xs-9">
+                            <input type="text" required="" class="form-control" id="fcSecr" name="facebook[app_secret]">
+                        </div>
+                    </div>
+                    <br>
+                    <div class="row">
+                        <div class="col-xs-3">
+                            <label for="fcToken" class="control-label">Маркер доступа *</label>
+                        </div>
+                        <div class="col-xs-9">
+                            <input type="text" required="" class="form-control" id="fcToken" name="facebook[token]">
+                        </div>
+                    </div>
+                </div>
+                <div style="display: none" class="desc mytarget check-required">
+                    <div class="row">
+                        <div class="col-xs-3">
+                            <label for="mtId" class="control-label">Логин *</label>
+                        </div>
+                        <div class="col-xs-9">
+                            <input type="text" required="" class="form-control" id="mtId" name="mytarget[login]">
+                        </div>
+                    </div>
+                    <br>
+                    <div class="row">
+                        <div class="col-xs-3">
+                            <label for="mtSecr" class="control-label">Пароль *</label>
+                        </div>
+                        <div class="col-xs-9">
+                            <input type="text" required="" class="form-control" id="mtSecr" name="mytarget[password]">
+                        </div>
+                    </div>
+                </div>
+                <div style="display: none" class="other_calltouch">
+                    <div class="row">
+                        <div class="col-xs-3">
+                            <label for="ctIdProject" class="control-label">ID проекта *</label>
+                        </div>
+                        <div class="col-xs-9">
+                            <input type="number" required="" class="form-control" id="ctIdProject" name="calltouch[project_id]">
+                        </div>
+                    </div>
+                    <br>
+                    <div class="row">
+                        <div class="col-xs-3">
+                            <label for="ctApiKey" class="control-label">Ключ API *</label>
+                        </div>
+                        <div class="col-xs-9">
+                            <input type="text" required="" class="form-control" id="ctApiKey" name="calltouch[api_key]">
+                        </div>
+                    </div>
+                </div>
+                <p class="other_other desc" style="display: none;">
+                    Площадка «Прочее» создана для оплаты услуг сервиса Р-брокер
+                    <input type="hidden" id="otherWorksLogin" value="agency_r3">
+                </p>
+                <div class="vk desc" style="display: none;">
+                    Перед добавлением логина необходимо авторизоваться на
+                    <a href="https://vk.com/" target="_blank">Vk.com</a>
+                    под тем логином, который Вы намерены добавить.
+                    Далее необходимо подтвердить, что Вы согласны открыть доступ к своим рекламным кампаниям.
+                </div>
+                <div class="other_custom desc" style="display: none;">
+                    <p>Рекомендуем максимально полно заполнить информацию.</p>
+                    <form class="form-horizontal" role="form">
+                        <div class="form-group">
+                            <label for="otherCustomPlatformName" class="col-sm-3 control-label">Название площадки*</label>
+                            <div class="col-sm-9">
+                                <input type="text" class="form-control oc-data" id="otherCustomPlatformName" name="oc[platformName]">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="otherCustomAccount" class="col-sm-3 control-label">Аккаунт*</label>
+                            <div class="col-sm-9">
+                                <input type="text" class="form-control oc-data" id="otherCustomAccount" name="oc[account]">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="otherCustomPassword" class="col-sm-3 control-label">Пароль</label>
+                            <div class="col-sm-9">
+                                <input type="text" class="form-control oc-data" id="otherCustomPassword" name="oc[password]">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="otherCustomComment" class="col-sm-3 control-label">Комментарий</label>
+                            <div class="col-sm-9">
+                                <textarea type="text" class="form-control oc-data" id="otherCustomComment" name="oc[comment]"></textarea>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="pv desc" style="display: none;">
+                    <p>Укажите логин Вашего аккаунта на <a href="http://priceva.ru/" target="_blank">priceva.ru</a>, который вы хотите подключить к сервису.</p>
+                    <form class="form-horizontal" role="form">
+                        <div class="form-group">
+                            <label for="pvAccount" class="col-sm-3 control-label">Аккаунт</label>
+                            <div class="col-sm-9">
+                                <input type="text" class="form-control pv-data" id="pvAccount" name="pv[account]">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="pvToken" class="col-sm-3 control-label">Ключ API</label>
+                            <div class="col-sm-9">
+                                <input type="text" class="form-control pv-data" id="pvToken" name="pv[token]">
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="rs desc" style="display: none;">
+                    <form class="form-horizontal" role="form" id="addRoiStatForm">
+                        <div class="form-group">
+                            <label for="rsLogin" class="col-sm-3 control-label">Логин <span class="reqired">*</span></label>
+                            <div class="col-sm-9">
+                                <input type="text" class="form-control rs-data" id="rsLogin" name="rs[login]">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="rsToken" class="col-sm-3 control-label">Ключ API <span class="reqired">*</span></label>
+                            <div class="col-sm-9">
+                                <input type="text" class="form-control rs-data" id="rsToken" name="rs[token]">
+                            </div>
+                        </div>
+                        <div class="rsProjects">
+                            <div class="form-group projectsRow">
+                                <label for="rsToken" class="col-sm-3 control-label">Проект <span class="reqired">*</span></label>
+                                <div class="col-sm-3">
+                                    <input type="text" class="form-control rs-data" name="rs[project][id][]" placeholder="№">
+                                </div>
+                                <div class="col-sm-5">
+                                    <input type="text" class="form-control rs-data" name="rs[project][name][]" placeholder="Название">
+                                </div>
+                                <div class="col-sm-1 deleteProj">
+                                    <a href="http://future.r-broker.ru/user_administration/#del" onclick="api.accounts.rs.removeBlock(this);
+                                            return false;"><span class="glyphicon glyphicon-remove"></span></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group addProjectsRow">
+                            <div class="col-sm-9 col-sm-offset-3">
+                                <a href="http://future.r-broker.ru/user_administration/#" onclick="api.accounts.rs.addProjectLine(this);return false;">+добавить проект</a>
+                            </div>
+                        </div>
+                        <div class="error red"></div>
+                    </form>
+                    <div id="rsProjectRowTemplate" class="hide">
+                        <div class="form-group projectsRow">
+                            <label for="rsToken" class="col-sm-3 control-label">Проект <span class="reqired">*</span></label>
+                            <div class="col-sm-3">
+                                <input type="text" class="form-control rs-data" name="rs[project][id][]" placeholder="№">
+                            </div>
+                            <div class="col-sm-5">
+                                <input type="text" class="form-control rs-data" name="rs[project][name][]" placeholder="Название">
+                            </div>
+                            <div class="col-sm-1 deleteProj">
+                                <a href="http://future.r-broker.ru/user_administration/#del" onclick="api.accounts.rs.removeBlock(this);
+                                            return false;"><span class="glyphicon glyphicon-remove"></span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                            <div class="modal-footer">
+                                        <button id="AddAccountBtn2_1" style="width: 135px;height: 39px;" onclick="api.accounts.addAccountSimple(); return false;" type="button" class="btn btn-ok font14_semi">Добавить</button>
+                    <button type="button" style="width: 135px;height: 39px;" class="btn btn-cancel font14_semi" data-dismiss="modal">Отмена</button>
+                </div>
+            
+        </div>
+            </div>
+</div>
+<script type="text/javascript">
+    jQuery(document).ready(function () {
+        if (window.location.hash == '#addAccount') {
+            jQuery('#addAccDialog').modal('show');
+        }
+        if (window.location.hash == '#addAccountGa') {
+            jQuery('#addAccDialog').modal('show');
+            jQuery('.selectAdv').val('ga').trigger('change');
+        }
+    });
+</script>
+<div id="editRoistatAccount" class="modal fade">
+    <div class="modal-dialog">
+        <div class="modal-content addProjectsRow">
+            <div class="modal-header">
+
+                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+                <div class="row">
+                    <div class="col-md-5"><h3 class="modal-title">Список аккаунтов</h3></div>
+                    <div class="col-md-4">
+                        <div style="margin-top: 10px"><a href="http://future.r-broker.ru/user_administration/#" onclick="api.accounts.rs.editBlockAddProjectLine({el: this});return false;">+добавить</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-body">
+                <form class="form-horizontal" role="form" id="addRoiStatForm">
+                    <div class="row">
+                        <input type="hidden" class="rs-data" name="rs[id]" value="0">
+                        <div class="col-sm-5 content-center">
+                            <span>№</span>
+                        </div>
+                        <div class="col-sm-6 content-center">
+                            <span>Название</span>
+                        </div>
+                        <div class="rsProjects">
+                            <!-- js инициализация -->
+                        </div>
+                    </div>
+                    <div class="error red"></div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <div class="row">
+                    <div class="col-md-6">
+                        <button type="button" onclick="api.accounts.rs.update(); return false;" class="btn btn-primary" style="float: right;">Сохранить</button></div>
+                    <div class="col-md-6">
+                        <button type="button" class="btn btn-default" data-dismiss="modal" style="float: left">Отмена</button></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div class="blockTitle">
+                    <h1>Мои аккаунты<span class="linkDashed"><a href="http://future.r-broker.ru/user_administration/#" class="addAccLink" data-toggle="modal" data-target="#addAccDialog" style=" font-size: 15px ">+добавить аккаунт</a></span>
+                            </h1>
+            </div>
+
+
+<div class="user-account-full"><div id="user-accounts-full" style="min-height:320px;" class="grid-view grid-view-rb">
+<div class="scroll-container table-responsive"><img src="./index_files/ajax-loader-big.gif" class="gridloader" style="display:none;"><table class="table table-striped table-condensed table-hover bluetable editPlan table">
+<thead>
+<tr>
+<th id="user-accounts-full_c0">аккаунт</th><th id="user-accounts-full_c1">платформа</th><th id="user-accounts-full_c2">создан</th><th id="user-accounts-full_c3">статус</th><th id="user-accounts-full_c4">создать аккаунт</th><th id="user-accounts-full_c5"></th></tr>
+<tr class="filters form-inline">
+<td nowrap="nowrap"><div class="filter-container"><input class="input-sm form-control" type="text" name="UserAccountFilters[account]" id="UserAccountFilters_account"></div></td><td nowrap="nowrap"><div class="filter-container"><select class="input-sm form-control" name="UserAccountFilters[adv]" id="UserAccountFilters_adv">
+<option value="" selected="selected">Все</option>
+<option value="yd">Яндекс.Директ</option>
+<option value="adwords">GoogleAds</option>
+<option value="ga">Google Analytics</option>
+<option value="gcalend">Google Календарь</option>
+<option value="pv">Priceva</option>
+<option value="rs">RoiStat</option>
+<option value="vk">VK</option>
+<option value="other">Остальные</option>
+<option value="facebook">Facebook</option>
+<option value="mytarget">myTarget</option>
+</select></div></td><td nowrap="nowrap"><div class="filter-container">&nbsp;</div></td><td nowrap="nowrap"><div class="filter-container">&nbsp;</div></td><td nowrap="nowrap"><div class="filter-container">&nbsp;</div></td><td nowrap="nowrap"><div class="filter-container">&nbsp;</div></td></tr>
+</thead>
+<tbody>
+<tr class="account_11572 accounts-row odd" id="userAccountRow_11572" ydclient="" style="">
+<td><span class="yd-account-toggle collapsed">fullgy </span></td><td>Яндекс.Директ</td><td>12.12.2024</td><td>            <span style="color:#19A340;">Валидный</span>
+    </td><td><a class="createAccLink" data-toggle="modal" data-target="#createAccDialog" data-acc="fullgy" href="http://future.r-broker.ru/user_administration/#">создать аккаунт</a></td><td>
+
+                                <div class="hoverActions refreshacc">
+                    <a href="http://future.r-broker.ru/accounts/update/adv/yd/login/fullgy/?bu=/user_administration/"><span class="glyphicon glyphicon-refresh"></span></a>
+                </div>
+                                        <div class="hoverActions removeYD">
+                    <a href="http://future.r-broker.ru/user_administration/#del" onclick="api.accounts.accountsDeleteCert(&#39;11572&#39;, &#39;fullgy&#39;, &#39;yd&#39;);
+                            return false;"><span class="glyphicon glyphicon-remove"></span></a>
+                </div>
+                &nbsp;</td></tr>
+<tr class="account_11550 accounts-row even" id="userAccountRow_11550" ydclient="" style="">
+<td><span class="yd-account-toggle collapsed">katerina-andrianovna </span></td><td>Яндекс.Директ</td><td>28.07.2023</td><td>            <span style="color:#19A340;">Валидный</span>
+    </td><td><a class="createAccLink" data-toggle="modal" data-target="#createAccDialog" data-acc="katerina-andrianovna" href="http://future.r-broker.ru/user_administration/#">создать аккаунт</a></td><td>
+
+                                <div class="hoverActions refreshacc">
+                    <a href="http://future.r-broker.ru/accounts/update/adv/yd/login/katerina-andrianovna/?bu=/user_administration/"><span class="glyphicon glyphicon-refresh"></span></a>
+                </div>
+                                        <div class="hoverActions removeYD">
+                    <a href="http://future.r-broker.ru/user_administration/#del" onclick="api.accounts.accountsDeleteCert(&#39;11550&#39;, &#39;katerina-andrianovna&#39;, &#39;yd&#39;);
+                            return false;"><span class="glyphicon glyphicon-remove"></span></a>
+                </div>
+                &nbsp;</td></tr>
+<tr class="account_11544 accounts-row odd" id="userAccountRow_11544" ydclient="" style="">
+<td><span class="yd-account-toggle collapsed">rbdvericm </span>(lozovoy-rb)</td><td>Яндекс.Директ</td><td>27.11.2023</td><td>            <span style="color:#19A340;">Валидный</span>
+    </td><td><a class="createAccLink" data-toggle="modal" data-target="#createAccDialog" data-acc="rbdvericm" href="http://future.r-broker.ru/user_administration/#">создать аккаунт</a></td><td>
+
+                                <div class="hoverActions refreshacc">
+                    <a href="http://future.r-broker.ru/accounts/update/adv/yd/login/rbdvericm/?bu=/user_administration/"><span class="glyphicon glyphicon-refresh"></span></a>
+                </div>
+                                        <div class="hoverActions removeYD">
+                    <a href="http://future.r-broker.ru/user_administration/#del" onclick="api.accounts.accountsDeleteCert(&#39;11544&#39;, &#39;rbdvericm&#39;, &#39;yd&#39;);
+                            return false;"><span class="glyphicon glyphicon-remove"></span></a>
+                </div>
+                &nbsp;</td></tr>
+</tbody>
+</table></div>
+<div class="page-container form-inline"><div class="form-group"></div><div class="form-group pagesize">&nbsp;Показывать по&nbsp;<select class="page-sizer form-control" getid="user-accounts-full" pagesizevar="user_accounts_size" pagevar="page" onchange="api.sizer.change(this);return false;" name="" id="">
+<option value="10" selected="selected">10</option>
+<option value="20">20</option>
+<option value="999999">Все</option>
+</select></div></div><div class="keys" style="display:none" title="/user_administration/"><span>11572</span><span>11550</span><span>11544</span></div>
+</div>    </div>
+    <style>
+        .user-account-full .table tr > td:nth-child(1) {
+            width: 20%;
+        }
+
+        .user-account-full .table tr > td:nth-child(2) {
+            width: 15%;
+        }
+
+        .user-account-full .table tr > td:nth-child(3) {
+            width: 10%;
+        }
+
+        .user-account-full .table tr > td:nth-child(4) {
+            width: 10%;
+        }
+
+        .user-account-full .table tr > td:nth-child(5) {
+            width: 10%;
+        }
+
+        .user-account-full .table tr > td:nth-child(6) {
+            width: 8%;
+        }
+
+        .user-account-full .table tr > td:nth-child(7) {
+            width: 8%;
+        }
+
+        .user-account-full .table tr > td:nth-child(8) {
+            width: 8%;
+        }
+
+        .user-account-full .table tr > td:nth-child(9) {
+            width: 11%;
+        }
+
+        .noHover.collapse > td > .table tr > td:first-child {
+            padding-left: 15px;
+        }
+
+        table.table .noHover > td {
+            padding: 0;
+            border: 0;
+        }
+    </style>
+    <style media="screen">
+        tr[ydclient^="acc_"] td:first-child {
+            padding-left: 30px;
+        }
+
+        tr[ydclient^="acc_"] {
+            display: none;
+        }
+
+        table.block_parent {
+            display: none;
+        }
+
+        .recommendation-block {
+            position: relative;
+            display: inline-block;
+            margin-left: 10px;
+        }
+
+        .recommendation-block img {
+            height: 20px;
+        }
+
+        .recommendation-block .recommendation-title {
+            /*color: #428bca;*/
+            cursor: pointer;
+        }
+
+        .recommendation-block:hover .recommendation-title {
+            text-decoration: underline;
+        }
+
+        .recommendation-block .recommendation-dropdown {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 23px;
+            border: 1px solid;
+            flex-direction: column;
+            background: #ffffff;
+            z-index: 1;
+        }
+
+        .recommendation-block:hover .recommendation-dropdown {
+            display: flex;
+        }
+
+        .recommendation-block .recommendation-dropdown a {
+            padding: 5px 10px;
+            border-top: 1px solid #000000;
+            white-space: nowrap;
+        }
+
+        .recommendation-block .recommendation-dropdown a:first-child {
+            border-top: 0;
+        }
+    </style>
+<style>
+    .mb40 {
+        margin-bottom: 40px;
+    }
+
+    .advTitlePic {
+        max-width: 150px;
+        max-height: 40px;
+    }
+
+    .inputArr {	
+        background-color: #ffb7b7;
+    }
+
+    .addAccLink {
+        border-bottom: 1px dashed #5B9BD5;
+    }
+
+    .addAccLink:hover {
+        text-decoration: none;
+        border-bottom: 1px dashed #5B9BD5;
+    }
+
+    #campsCount {
+        display: none;
+    }
+
+    .hoverActions {
+        opacity: 0;
+        display: inline-block;
+        position: relative;
+    }
+    .hoverActions span{
+        padding: 5px;
+    }
+    .hoverActions span.cog {
+        border-radius: 5px;
+        background: #00bfe3;
+        color: white;
+        cursor: pointer;
+    }
+    .hoverActions span.cog:focus, .hoverActions span.cog:hover {
+        background: #2a6496;
+        cursor: pointer;
+    }
+
+    tr:hover .hoverActions {
+        opacity: 1;
+    }
+
+    .deleteProj {
+     margin-top: 8px;
+    }
+
+</style><h1>Мои агентства и клиенты</h1>
+<ul class="nav nav-tabs">
+            <li class="active"><a href="http://future.r-broker.ru/user_administration/clients/clientList">Клиенты</a></li>
+    </ul><div class="padbox tab-content">
+        <script src="./index_files/bootbox.min.js"></script>
+<div class="row filtersul">
+    <div class="col-md-12">
+    <span>Общий поиск</span>
+    <input class="input-sm form-control" id="InputFindAll" onkeyup="UL.filterDataAll.input(event, this)" onblur="UL.filterDataAll.send(event)" type="text" value="" name="FiltersUsers[all]">    <span class="iconSettings" onclick="UL.settings.toggle()"></span>
+    </div>
+</div>
+<div class="block__settings_user_list_widget">
+    <div class="settings_user_list_widget">
+        <div>
+            <h2>НАСТРОЙКА ТАБЛИЦЫ</h2>
+            <span class="close" onclick="UL.settings.toggle()">x</span>
+        </div>
+        <ul>
+                            <li><input type="checkbox" class="checkbox_settings" name="fio">ФИО контакта</li>
+                            <li><input type="checkbox" class="checkbox_settings" name="login">RB логин / контрагент</li>
+                            <li><input type="checkbox" class="checkbox_settings" name="account">Аккаунт</li>
+                            <li><input type="checkbox" class="checkbox_settings" name="mail">E-mail</li>
+                            <li><input type="checkbox" class="checkbox_settings" name="manager">Менеджер</li>
+                            <li><input type="checkbox" class="checkbox_settings" name="creation_time">Дата создания</li>
+                            <li><input type="checkbox" class="checkbox_settings" name="status">Статус</li>
+                    </ul>
+        <div>
+            <button class="btn btn-primary" onclick="UL.settings.saveSettings()">СОХРАНИТЬ</button>
+            <button class="btn btn-default" onclick="UL.settings.toggle()">ОТМЕНА</button>
+        </div>
+    </div>
+</div>
+<div class="row">
+    <div class="col-md-12">
+                <div class="create-user-section">
+            <a onclick="UCD.open(&#39;client&#39;);
+                            return false;">+ добавить</a>
+            <a onclick="UCD.openFile()">+добавить xls (15 мб)</a>
+            <div class="hidden">
+                <form>
+                    <input type="file" name="userList" id="userListFile" onchange="UCD.uploadFile(this)" onclick="event.target.value = &#39;&#39;">
+                </form>
+            </div>
+            <a onclick="UCD.openLinkModal()">+добавить по ссылке</a>
+        </div>
+            <div class="clear-both"></div>
+    <div id="userslist" class="grid-view grid-view-rb">
+<div class="scroll-container table-responsive"><img src="./index_files/ajax-loader-big.gif" class="gridloader" style="display:none;"><table class="table table-striped table-condensed table-hover bluetable editPlan table">
+<thead>
+<tr>
+<th id="userslist_c0">ФИО контакта</th><th id="userslist_c1">RB логин / контрагент</th><th id="userslist_c2">Аккаунт</th><th id="userslist_c3">E-mail</th><th id="userslist_c4">менеджер</th><th id="userslist_c5">Дата создания</th><th id="userslist_c6">Статус</th><th id="userslist_c7"></th><th id="userslist_c8"></th></tr>
+<tr class="filters form-inline">
+<td nowrap="nowrap"><div class="filter-container"><input class="input-sm form-control" type="text" name="FiltersUsers[fio]" id="FiltersUsers_fio"></div></td><td nowrap="nowrap"><div class="filter-container"><input class="input-sm form-control" type="text" name="FiltersUsers[login]" id="FiltersUsers_login"></div></td><td nowrap="nowrap"><div class="filter-container"><input class="input-sm form-control" type="text" name="FiltersUsers[account]" id="FiltersUsers_account"></div></td><td nowrap="nowrap"><div class="filter-container"><input class="input-sm form-control" type="text" name="FiltersUsers[mail]" id="FiltersUsers_mail"></div></td><td nowrap="nowrap"><div class="filter-container"><select class="input-sm form-control" name="FiltersUsers[manager]" id="FiltersUsers_manager">
+<option value="" selected="selected">Все</option>
+<option value="48361">test1222222222</option>
+<option value="48369">sotr_agency_r3778</option>
+</select></div></td><td nowrap="nowrap"><div class="filter-container"><button class="btn-sm daterange creation_time btn btn-default" name="yt0" type="button">Фильтр по дате</button><input class="daterangevalue" field="creation_time" type="hidden" name="FiltersUsers[creation_time]" id="FiltersUsers_creation_time"></div></td><td nowrap="nowrap"><div class="filter-container"><select class="input-sm form-control" name="FiltersUsers[status]" id="FiltersUsers_status">
+<option value="all">Все</option>
+<option value="start">Запуск</option>
+<option value="progress">В работе</option>
+<option value="not_start">Не запуск</option>
+<option value="close">Отказ</option>
+</select></div></td><td nowrap="nowrap"><div class="filter-container">&nbsp;</div></td><td nowrap="nowrap"><div class="filter-container"><input class="input-sm form-control" style="display: none;" type="text" name="FiltersUsers[all]" id="FiltersUsers_all"></div></td></tr>
+</thead>
+<tbody>
+<tr class="canBeFiltered showHover odd" id="userRow_47877" name="test333333" utype="Client" manager="48369" node="103" date="16.08.2023">
+<td>-</td><td><div style="display:flex;justify-content: space-between;"><a href="http://future.r-broker.ru/user_administration/clients/clientCard/id/47877">test333333</a></div></td><td></td><td>sdvsdv@deg.rh</td><td><a onclick="MSD.open(&#39;47877&#39;,this,&#39;48369&#39;);return false;" value="&#39;48369&#39;" href="http://future.r-broker.ru/user_administration/#">sotr_agency_r3778</a></td><td>16.08.2023</td><td><select style="height:30px;padding: 2px;" class="form-control setClientStatus" data-uid="47877"><option value="0">Не выбрано</option><option value="start">Запуск</option><option value="progress">В работе</option><option value="not_start">Не запуск</option><option value="close">Отказ</option></select></td><td><div class="showOnHover" style="width: 70px;"><a onclick="UL.managerLogin(47877); return false" style="margin-right: 15px;"><img style="width: 15px;" src="./index_files/mlogin.png" title="вход под пользователя"></a><a id="userDel_47877" onclick="UL.deleteUser(&#39;client&#39;, &#39;47877&#39;,1); return false" href="http://future.r-broker.ru/user_administration/#"><span class="glyphicon glyphicon-remove" style="top: 3px;" ,="" title="удалить пользователя"></span></a></div></td><td>&nbsp;</td></tr>
+<tr class="canBeFiltered showHover even" id="userRow_47878" name="test3333333" utype="Client" manager="48369" node="103" date="16.08.2023">
+<td>-</td><td><div style="display:flex;justify-content: space-between;"><a href="http://future.r-broker.ru/user_administration/clients/clientCard/id/47878">test3333333</a></div></td><td></td><td>sdcsdv@wefwef.wef</td><td><a onclick="MSD.open(&#39;47878&#39;,this,&#39;48369&#39;);return false;" value="&#39;48369&#39;" href="http://future.r-broker.ru/user_administration/#">sotr_agency_r3778</a></td><td>16.08.2023</td><td><select style="height:30px;padding: 2px;" class="form-control setClientStatus" data-uid="47878"><option value="0">Не выбрано</option><option value="start">Запуск</option><option value="progress">В работе</option><option value="not_start">Не запуск</option><option value="close">Отказ</option></select></td><td><div class="showOnHover" style="width: 70px;"><a onclick="UL.managerLogin(47878); return false" style="margin-right: 15px;"><img style="width: 15px;" src="./index_files/mlogin.png" title="вход под пользователя"></a><a id="userDel_47878" onclick="UL.deleteUser(&#39;client&#39;, &#39;47878&#39;,1); return false" href="http://future.r-broker.ru/user_administration/#"><span class="glyphicon glyphicon-remove" style="top: 3px;" ,="" title="удалить пользователя"></span></a></div></td><td>&nbsp;</td></tr>
+<tr class="canBeFiltered showHover odd" id="userRow_47879" name="tests123" utype="Client" manager="48369" node="103" date="16.08.2023">
+<td>-</td><td><div style="display:flex;justify-content: space-between;"><a href="http://future.r-broker.ru/user_administration/clients/clientCard/id/47879">tests123</a></div></td><td></td><td>tests@gmail.com</td><td><a onclick="MSD.open(&#39;47879&#39;,this,&#39;48369&#39;);return false;" value="&#39;48369&#39;" href="http://future.r-broker.ru/user_administration/#">sotr_agency_r3778</a></td><td>16.08.2023</td><td><select style="height:30px;padding: 2px;" class="form-control setClientStatus" data-uid="47879"><option value="0">Не выбрано</option><option value="start">Запуск</option><option value="progress">В работе</option><option value="not_start">Не запуск</option><option value="close">Отказ</option></select></td><td><div class="showOnHover" style="width: 70px;"><a onclick="UL.managerLogin(47879); return false" style="margin-right: 15px;"><img style="width: 15px;" src="./index_files/mlogin.png" title="вход под пользователя"></a><a id="userDel_47879" onclick="UL.deleteUser(&#39;client&#39;, &#39;47879&#39;,1); return false" href="http://future.r-broker.ru/user_administration/#"><span class="glyphicon glyphicon-remove" style="top: 3px;" ,="" title="удалить пользователя"></span></a></div></td><td>&nbsp;</td></tr>
+<tr class="canBeFiltered showHover even" id="userRow_47880" name="tests321" utype="Client" manager="48369" node="103" date="16.08.2023">
+<td>-</td><td><div style="display:flex;justify-content: space-between;"><a href="http://future.r-broker.ru/user_administration/clients/clientCard/id/47880">tests321</a></div></td><td></td><td>test@test.tom</td><td><a onclick="MSD.open(&#39;47880&#39;,this,&#39;48369&#39;);return false;" value="&#39;48369&#39;" href="http://future.r-broker.ru/user_administration/#">sotr_agency_r3778</a></td><td>16.08.2023</td><td><select style="height:30px;padding: 2px;" class="form-control setClientStatus" data-uid="47880"><option value="0">Не выбрано</option><option value="start">Запуск</option><option value="progress">В работе</option><option value="not_start">Не запуск</option><option value="close">Отказ</option></select></td><td><div class="showOnHover" style="width: 70px;"><a onclick="UL.managerLogin(47880); return false" style="margin-right: 15px;"><img style="width: 15px;" src="./index_files/mlogin.png" title="вход под пользователя"></a><a id="userDel_47880" onclick="UL.deleteUser(&#39;client&#39;, &#39;47880&#39;,1); return false" href="http://future.r-broker.ru/user_administration/#"><span class="glyphicon glyphicon-remove" style="top: 3px;" ,="" title="удалить пользователя"></span></a></div></td><td>&nbsp;</td></tr>
+<tr class="canBeFiltered showHover odd" id="userRow_47881" name="tests32154" utype="Client" manager="48369" node="103" date="16.08.2023">
+<td>-</td><td><div style="display:flex;justify-content: space-between;"><a href="http://future.r-broker.ru/user_administration/clients/clientCard/id/47881">tests32154</a></div></td><td></td><td>test@test.tom54</td><td><a onclick="MSD.open(&#39;47881&#39;,this,&#39;48369&#39;);return false;" value="&#39;48369&#39;" href="http://future.r-broker.ru/user_administration/#">sotr_agency_r3778</a></td><td>16.08.2023</td><td><select style="height:30px;padding: 2px;" class="form-control setClientStatus" data-uid="47881"><option value="0">Не выбрано</option><option value="start">Запуск</option><option value="progress">В работе</option><option value="not_start">Не запуск</option><option value="close">Отказ</option></select></td><td><div class="showOnHover" style="width: 70px;"><a onclick="UL.managerLogin(47881); return false" style="margin-right: 15px;"><img style="width: 15px;" src="./index_files/mlogin.png" title="вход под пользователя"></a><a id="userDel_47881" onclick="UL.deleteUser(&#39;client&#39;, &#39;47881&#39;,1); return false" href="http://future.r-broker.ru/user_administration/#"><span class="glyphicon glyphicon-remove" style="top: 3px;" ,="" title="удалить пользователя"></span></a></div></td><td>&nbsp;</td></tr>
+<tr class="canBeFiltered showHover even" id="userRow_47882" name="testtest@test.com" utype="Client" manager="48369" node="103" date="16.08.2023">
+<td>-</td><td><div style="display:flex;justify-content: space-between;"><a href="http://future.r-broker.ru/user_administration/clients/clientCard/id/47882">testtest@test.com</a></div></td><td></td><td>testtestterrf@test.com</td><td><a onclick="MSD.open(&#39;47882&#39;,this,&#39;48369&#39;);return false;" value="&#39;48369&#39;" href="http://future.r-broker.ru/user_administration/#">sotr_agency_r3778</a></td><td>16.08.2023</td><td><select style="height:30px;padding: 2px;" class="form-control setClientStatus" data-uid="47882"><option value="0">Не выбрано</option><option value="start">Запуск</option><option value="progress">В работе</option><option value="not_start">Не запуск</option><option value="close">Отказ</option></select></td><td><div class="showOnHover" style="width: 70px;"><a onclick="UL.managerLogin(47882); return false" style="margin-right: 15px;"><img style="width: 15px;" src="./index_files/mlogin.png" title="вход под пользователя"></a><a id="userDel_47882" onclick="UL.deleteUser(&#39;client&#39;, &#39;47882&#39;,1); return false" href="http://future.r-broker.ru/user_administration/#"><span class="glyphicon glyphicon-remove" style="top: 3px;" ,="" title="удалить пользователя"></span></a></div></td><td>&nbsp;</td></tr>
+<tr class="canBeFiltered showHover odd" id="userRow_47883" name="testtes1t@test.com" utype="Client" manager="48369" node="103" date="16.08.2023">
+<td>-</td><td><div style="display:flex;justify-content: space-between;"><a href="http://future.r-broker.ru/user_administration/clients/clientCard/id/47883">testtes1t@test.com</a></div></td><td></td><td>testtestt1errf@test.com</td><td><a onclick="MSD.open(&#39;47883&#39;,this,&#39;48369&#39;);return false;" value="&#39;48369&#39;" href="http://future.r-broker.ru/user_administration/#">sotr_agency_r3778</a></td><td>16.08.2023</td><td><select style="height:30px;padding: 2px;" class="form-control setClientStatus" data-uid="47883"><option value="0">Не выбрано</option><option value="start">Запуск</option><option value="progress">В работе</option><option value="not_start">Не запуск</option><option value="close">Отказ</option></select></td><td><div class="showOnHover" style="width: 70px;"><a onclick="UL.managerLogin(47883); return false" style="margin-right: 15px;"><img style="width: 15px;" src="./index_files/mlogin.png" title="вход под пользователя"></a><a id="userDel_47883" onclick="UL.deleteUser(&#39;client&#39;, &#39;47883&#39;,1); return false" href="http://future.r-broker.ru/user_administration/#"><span class="glyphicon glyphicon-remove" style="top: 3px;" ,="" title="удалить пользователя"></span></a></div></td><td>&nbsp;</td></tr>
+<tr class="canBeFiltered showHover even" id="userRow_47884" name="testetst" utype="Client" manager="0" node="103" date="16.08.2023">
+<td>-</td><td><div style="display:flex;justify-content: space-between;"><a href="http://future.r-broker.ru/user_administration/clients/clientCard/id/47884">testetst</a></div></td><td></td><td>testetst@gmail.com</td><td><a onclick="MSD.open(&#39;47884&#39;,this,false);return false;" value="false" href="http://future.r-broker.ru/user_administration/#">назначить</a></td><td>16.08.2023</td><td><select style="height:30px;padding: 2px;" class="form-control setClientStatus" data-uid="47884"><option value="0">Не выбрано</option><option value="start">Запуск</option><option value="progress">В работе</option><option value="not_start">Не запуск</option><option value="close">Отказ</option></select></td><td><div class="showOnHover" style="width: 70px;"><a onclick="UL.managerLogin(47884); return false" style="margin-right: 15px;"><img style="width: 15px;" src="./index_files/mlogin.png" title="вход под пользователя"></a><a id="userDel_47884" onclick="UL.deleteUser(&#39;client&#39;, &#39;47884&#39;,1); return false" href="http://future.r-broker.ru/user_administration/#"><span class="glyphicon glyphicon-remove" style="top: 3px;" ,="" title="удалить пользователя"></span></a></div></td><td>&nbsp;</td></tr>
+<tr class="canBeFiltered showHover odd" id="userRow_47885" name="testtes3t@test.com" utype="Client" manager="0" node="103" date="16.08.2023">
+<td>-</td><td><div style="display:flex;justify-content: space-between;"><a href="http://future.r-broker.ru/user_administration/clients/clientCard/id/47885">testtes3t@test.com</a></div></td><td></td><td>testtestt3errf@test.com</td><td><a onclick="MSD.open(&#39;47885&#39;,this,false);return false;" value="false" href="http://future.r-broker.ru/user_administration/#">назначить</a></td><td>16.08.2023</td><td><select style="height:30px;padding: 2px;" class="form-control setClientStatus" data-uid="47885"><option value="0">Не выбрано</option><option value="start">Запуск</option><option value="progress">В работе</option><option value="not_start">Не запуск</option><option value="close">Отказ</option></select></td><td><div class="showOnHover" style="width: 70px;"><a onclick="UL.managerLogin(47885); return false" style="margin-right: 15px;"><img style="width: 15px;" src="./index_files/mlogin.png" title="вход под пользователя"></a><a id="userDel_47885" onclick="UL.deleteUser(&#39;client&#39;, &#39;47885&#39;,1); return false" href="http://future.r-broker.ru/user_administration/#"><span class="glyphicon glyphicon-remove" style="top: 3px;" ,="" title="удалить пользователя"></span></a></div></td><td>&nbsp;</td></tr>
+<tr class="canBeFiltered showHover even" id="userRow_47886" name="test3333333333" utype="Client" manager="48369" node="103" date="17.08.2023">
+<td>-</td><td><div style="display:flex;justify-content: space-between;"><a href="http://future.r-broker.ru/user_administration/clients/clientCard/id/47886">test3333333333</a></div></td><td></td><td>ascsccsc@wefwef.weff</td><td><a onclick="MSD.open(&#39;47886&#39;,this,&#39;48369&#39;);return false;" value="&#39;48369&#39;" href="http://future.r-broker.ru/user_administration/#">sotr_agency_r3778</a></td><td>17.08.2023</td><td><select style="height:30px;padding: 2px;" class="form-control setClientStatus" data-uid="47886"><option value="0">Не выбрано</option><option value="start">Запуск</option><option value="progress">В работе</option><option value="not_start">Не запуск</option><option value="close">Отказ</option></select></td><td><div class="showOnHover" style="width: 70px;"><a onclick="UL.managerLogin(47886); return false" style="margin-right: 15px;"><img style="width: 15px;" src="./index_files/mlogin.png" title="вход под пользователя"></a><a id="userDel_47886" onclick="UL.deleteUser(&#39;client&#39;, &#39;47886&#39;,1); return false" href="http://future.r-broker.ru/user_administration/#"><span class="glyphicon glyphicon-remove" style="top: 3px;" ,="" title="удалить пользователя"></span></a></div></td><td>&nbsp;</td></tr>
+</tbody>
+</table></div>
+<div class="page-container form-inline"><div class="form-group"><div class="pagination"><ul id="yw1" class="pagination"><li activelabelsronly="(current)" class="disabled"><a href="http://future.r-broker.ru/user_administration/clients/index">&lt;&lt; Первая</a></li><li activelabelsronly="(current)" class="disabled"><a href="http://future.r-broker.ru/user_administration/clients/index">&lt; Предыдущая</a></li><li class="active"><a href="http://future.r-broker.ru/user_administration/clients/index">1<span class="sr-only">(current)</span></a></li><li activelabelsronly="(current)"><a href="http://future.r-broker.ru/user_administration/clients/index/page/2">2</a></li><li activelabelsronly="(current)"><a href="http://future.r-broker.ru/user_administration/clients/index/page/3">3</a></li><li activelabelsronly="(current)"><a href="http://future.r-broker.ru/user_administration/clients/index/page/4">4</a></li><li activelabelsronly="(current)"><a href="http://future.r-broker.ru/user_administration/clients/index/page/5">5</a></li><li activelabelsronly="(current)"><a href="http://future.r-broker.ru/user_administration/clients/index/page/2">Следующая &gt;</a></li><li activelabelsronly="(current)"><a href="http://future.r-broker.ru/user_administration/clients/index/page/5">Последняя &gt;&gt;</a></li></ul></div></div><div class="form-group pagesize">&nbsp;Показывать по&nbsp;<select class="page-sizer form-control" getid="userslist" pagesizevar="userslist_size" pagevar="page" onchange="api.sizer.change(this);return false;" name="" id="">
+<option value="10" selected="selected">10</option>
+<option value="20">20</option>
+<option value="999999">Все</option>
+</select></div></div><div class="keys" style="display:none" title="/user_administration/"><span>47877</span><span>47878</span><span>47879</span><span>47880</span><span>47881</span><span>47882</span><span>47883</span><span>47884</span><span>47885</span><span>47886</span></div>
+</div>        <script type="text/javascript">
+
+            $('body').on('change', '.setClientStatus' ,function() {
+                $.ajax({
+                    url: '/user_administration/clients/setStatus',
+                    type: 'post',
+                    dataType: 'json',
+                    data: {
+                        uid: $(this).attr('data-uid'),
+                        value: $(this).val()
+                    }
+                })
+            });
+
+            function tableInit() {
+                $('.daterange').daterangepicker({
+                    "locale": {
+                        "format": "DD.MM.YYYY",
+                        "separator": " - ",
+                        "applyLabel": "Применить",
+                        "cancelLabel": "Сбросить фильтр",
+                        "fromLabel": "От",
+                        "toLabel": "До",
+                        "customRangeLabel": "Свой",
+                        "daysOfWeek": [
+                            "Вс",
+                            "Пн",
+                            "Вт",
+                            "Ср",
+                            "Чт",
+                            "Пт",
+                            "Сб"
+                        ],
+                        "monthNames": [
+                            "Январь",
+                            "Февраль",
+                            "Март",
+                            "Апрель",
+                            "Май",
+                            "Июнь",
+                            "Июль",
+                            "Август",
+                            "Сентябрь",
+                            "Октябрь",
+                            "Ноябрь",
+                            "Декабрь"
+                        ],
+                        "firstDay": 1
+                    },
+                    opens: 'left',
+                    autoUpdateInput: false
+                });
+                $('.daterange').on('apply.daterangepicker', daterangeapply);
+                $('.daterange').on('cancel.daterangepicker', daterangecancel);
+                $('.daterange').each(function (index, el) {
+                    //Нужно проинициализировать выбранные даты (если они есть)
+                    var drval = $(this).parent().children('.daterangevalue').val();
+                    if (drval) {
+                        var tmp = drval.split(' - ');
+                        var start = moment(tmp[0], "DD.MM.YYYY");
+                        var end = moment(tmp[1], "DD.MM.YYYY");
+                        var drp = $(this).data('daterangepicker');
+                        drp.setStartDate(start);
+                        drp.setEndDate(end);
+                    }
+                });
+
+            }
+
+            function daterangeapply(ev, picker) {
+                var val = picker.startDate.format('DD.MM.YYYY') + ' - ' + picker.endDate.format('DD.MM.YYYY');
+                $(this).parent().children('.daterangevalue').val(val);
+                $(this).html(val);
+                jQuery('#userslist').yiiGridView('update', {
+                    data: $('#userslist .filters input, #tasks-archive-grid .filters select').serialize()
+                });
+            }
+
+            function daterangecancel(ev, picker) {
+                $(this).html('Фильтр по дате');
+                $(this).parent().children('.daterangevalue').val('');
+                jQuery('#userslist').yiiGridView('update', {
+                    data: $('#userslist .filters input, #tasks-archive-grid .filters select').serialize()
+                });
+            }
+
+            jQuery(document).ready(function () {
+                tableInit();
+            });
+        </script>
+
+
+                </div>
+</div>
+<div id="fileModal" class="modal fade in" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-body">
+                <div class="userRegisterStep1">
+                    <div>
+                        <img src="./index_files/ajax-loader-big.gif" class="gridLoader">
+                    </div>
+                    <br><p>Подождите, идет обработка файла</p>
+                    <br><button onclick="UCD.stopProcess()" class="btn btn-info">Остановить обработку</button>
+                </div>
+                <div class="userRegisterStep2">
+                    <p>Информация успешно обработана.</p><br>
+                    <button class="btn btn-info" data-dismiss="modal" aria-label="Close">OK</button>
+                </div>
+                <div class="error">
+                    <p>Файл не корректный.</p><br>
+                    <button class="btn btn-info" data-dismiss="modal" aria-label="Close">OK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="createByGoogleDoc" class="modal" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title"><b>Добавление ссылки</b></h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">×</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <input type="text" onkeypress="UCD.startUserSync(event, this)" placeholder="https://" class="form-control">
+                <br>
+                <div class="infoBlockModal">
+                    <div class="infoStep1">
+                        <p>
+                            <img class="gridLoader" src="./index_files/ajax-loader-big.gif">
+                            Подождите, идет анализ информации. <a onclick="UCD.stopProcess()">Отменить</a>
+                        </p>
+                    </div>
+                    <div class="infoStep2">
+                        Информация обработана успешно.
+                    </div>
+                </div>
+                <div class="linkModalError">
+                    <p></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+
+    function getXlsReport() {
+        jQuery('.loader').show();
+        /*let i = 0;
+        let interval = setInterval(function() {
+            i++;
+            if (i === 1) {
+                $('.dots').html('.');
+            } else if (i === 2) {
+                $('.dots').html('..');
+            } else if (i === 3) {
+                $('.dots').html('...');
+            } else {
+                $('.dots').empty();
+                i = 0;
+            }
+        }, 500)*/
+
+        jQuery.ajax({
+            url : '/user_administration/clients/getXlsReportp',
+            type : 'get',
+            dataType : 'json',
+            data : {},
+            success:function(response) {
+                //clearInterval(interval);
+                //$('.dots').empty();
+                if (response.status == 'ok') {
+                    jQuery('.loader').hide();
+                    window.open(response.url);
+                }
+            },
+            error: function(e) {
+                bootbox.alert('Произошла ошибка!');
+            }
+        });
+    }
+
+    $('.dPicker').datetimepicker({
+        locale: 'ru',
+        format: 'DD.MM.YYYY',
+        allowInputToggle: true,
+        widgetPositioning: {
+            vertical: "bottom"
+        }
+    }).on("dp.change", function (e) {
+        UL.filter();
+    });
+
+    var clients = {
+        boolSend: [],
+        showContrparties: function (uid, event, bool) {
+            if (clients.boolSend.indexOf(uid) != -1) return false;
+            let $closestTr = jQuery(event.target).closest('tr')
+            if (jQuery(event.target).closest('a[id^="showCP"]').find('span').hasClass('up')) {
+                $closestTr.nextAll("tr").each(function (key, value) {
+                    if (jQuery(value).hasClass('contragent')) {
+                        jQuery(value).hide()
+                    } else {
+                        return false;
+                    }
+                })
+                jQuery(event.target).closest('a[id^="showCP"]').find('span').removeClass('collapsed up')
+                return false;
+            }
+            if ($closestTr.next().hasClass('contragent')) {
+                $closestTr.nextAll("tr").each(function (key, value) {
+                    if (jQuery(value).hasClass('contragent')) {
+                        jQuery(value).show()
+                    } else {
+                        return false;
+                    }
+                })
+                jQuery(event.target).closest('a[id^="showCP"]').find('span').addClass('collapsed up')
+                return false;
+            }
+            jQuery(event.target).closest('a[id^="showCP"]').find('span').removeClass('triangle').addClass('lineLoader')
+            clients.boolSend.push(uid)
+            $.ajax({
+                url: "/user_administration/clients/getContragents?uid=" + uid + "&activeItem=" + _activeItem + "&value=" + jQuery('input[name="FiltersUsers[login]"]').val() || jQuery('input[name="FiltersUsers[all]"]').val(),
+                success: function (ans) {
+                    ans = jQuery.parseJSON(ans)
+                    jQuery(event.target).closest('a[id^="showCP"]').find('span').removeClass('lineLoader').addClass('triangle')
+                    delete clients.boolSend[clients.boolSend.indexOf(uid)]
+                    if (ans.show == false && bool == true) return false;
+                    jQuery(event.target).closest('a[id^="showCP"]').find('span').addClass('collapsed up')
+                    if (ans.html) jQuery(event.target).closest('tr').after(ans.html)
+                },
+                error: function (jqXHR, textStatus, errorThrown) {
+                    jQuery(event.target).closest('a[id^="showCP"]').addClass('triangle').removeClass('lineLoader')
+                    delete clients.boolSend[clients.boolSend.indexOf(uid)]
+                    bootbox.alert("Произошла непредвиденная ошибка. Попробуйте обновить страницу...");
+                }
+            });
+        },
+        showContrpartiesFind: function () {
+            jQuery('[id^="showCP"]').each(function (key, value) {
+                clients.showContrparties(jQuery(value).attr('data-id'), {target: value}, true);
+            })
+        }
+    }
+    setInterval(function () {
+        if (jQuery('#userslist').hasClass('grid-view-loading')) {
+            jQuery('#InputFindAll').prop('disabled', true)
+        } else {
+            jQuery('#InputFindAll').prop('disabled', false)
+        }
+    }, 500)
+    const _activeItem = 'clientList'
+</script></div>
+
+<div id="UserCreateDialog" class="modal fade">
+    <div class="modal-dialog" style="width: 860px;">
+	<div class="modal-content">
+	    <div class="modal-header">
+		<button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+		    		<h4 class="modal-title hidable hidable_user_creation">Создание пользователя</h4>
+		    		<h4 class="modal-title hidable hidable_agency">Настройка агенства</h4>
+		    		<h4 class="modal-title hidable hidable_client">Настройка клиента</h4>
+		    		<h4 class="modal-title hidable hidable_emploee">Настройка сотрудника</h4>
+		    		<h4 class="modal-title hidable hidable_client_emploee">Настройка сотрудника</h4>
+			    </div>
+	    <div class="modal-body">
+		<form class="form-horizontal" id="create-user-form" action="http://future.r-broker.ru/user_administration/" method="post">		<legend>Персональные данные</legend>
+		<div class="row">
+            <div class="col-sm-6">
+			    <div class="userdataform" validateblock="userdata">
+    <div class="form-group">
+        <div class="col-sm-8 col-sm-offset-4">
+            <h4>Аккаунт</h4>
+        </div>
+    </div>
+            <div class="form-group">
+	                <label class="col-sm-4 control-label small required" for="userData_login">Логин <span class="required">*</span></label>	                <div class="col-sm-8">
+                <input class="form-control" id="userData_login" field="login" name="UserModel[login]" type="text" maxlength="70" value="">                <span class="help-block">
+                                    </span>
+            </div>
+        </div>
+            <div class="form-group">
+	                <label class="col-sm-4 control-label small required" for="userData_mail">E-Mail <span class="required">*</span></label>	                <div class="col-sm-8">
+                <input class="form-control" id="userData_mail" field="mail" name="UserModel[mail]" type="text" maxlength="70">                <span class="help-block">
+                                    </span>
+            </div>
+        </div>
+            <div class="form-group">
+	    	    <label class="col-sm-4 control-label small required" for="userData_new_password">Пароль <span class="required">*</span></label>
+	                <div class="col-sm-8">
+                <input class="form-control" id="userData_new_password" field="new_password" name="UserModel[new_password]" type="password">                <span class="help-block">
+                                    </span>
+            </div>
+        </div>
+            <div class="form-group">
+	                <label class="col-sm-4 control-label small required" for="userData_repeat_password">Повтор пароля <span class="required">*</span></label>	                <div class="col-sm-8">
+                <input class="form-control" id="userData_repeat_password" field="repeat_password" name="UserModel[repeat_password]" type="password">                <span class="help-block">
+                                    </span>
+            </div>
+        </div>
+            <input class="form-control" id="level" field="level" name="UserModel[level]" type="hidden" value="10">    <input class="form-control" id="node_server" field="node_server" value="103" name="UserModel[node_server]" type="hidden"><input class="form-control" id="father" field="father" value="26958" name="UserModel[father]" type="hidden"></div>
+<style>
+    #newCrmId [type="radio"] {
+        vertical-align: top;
+    }
+</style>		    </div>
+		    <div class="col-sm-6">
+			    <div id="UCOTemplates" class="hide" style="display:none;">
+            <div id="template_delRowBtn">
+            <a href="http://future.r-broker.ru/user_administration/#" class="delRow" onclick="UserData.contacts.delRow(this);return false;"><span class="glyphicon glyphicon-remove"></span></a>        </div>
+            <div id="template_newContact">
+            <div class="tmbnal" validateblock="contact">
+    <div class="caption">
+	<div style="height: 21px;">
+	    <button type="button" class="close pull-right" onclick="UserData.contacts.delContact(this);return false;" style="">×</button>
+	</div>
+        <!--Контакт-->
+    </div>
+    <div class="col-sm-12" style="top: -6px;">
+        <input class="form-control" id="userContact_0_id" field="id" name="UserContact[id]" type="hidden">            <div class="form-group">
+                <label class="col-sm-2 col-label control-label small" for="userContact_0_title">Название</label>                <div class="col-sm-10">
+                    <input class="form-control" id="userContact_0_title" field="title" name="UserContact[title]" type="text" maxlength="255">                    <span class="help-block">
+                                            </span>
+                </div>
+            </div>
+                    <div class="form-group">
+                <label class="col-sm-2 col-label control-label small" for="userContact_0_fio">ФИО</label>                <div class="col-sm-10">
+                    <input class="form-control" id="userContact_0_fio" field="fio" name="UserContact[fio]" type="text" maxlength="255">                    <span class="help-block">
+                                            </span>
+                </div>
+            </div>
+                <div class="mails">
+                    <div class="form-group">
+            <label class="col-sm-2 col-label control-label small" for="userContactMail_0_0_mail">E-mail</label>            <div class="col-sm-9">
+                <input class="form-control" id="userContactMail_0_0_mail" field="mail" name="UserContactMail[mail]" type="text" maxlength="255">                <span class="help-block">
+                                    </span>
+            </div>
+            <div class="col-sm-1"></div>
+        </div>
+        </div>
+        <div class="phones">
+                    <div class="form-group">
+            <label class="col-sm-2 col-label control-label small" for="userContactPhone_0_0_phone">Телефон</label>            <div class="col-sm-9">
+                <input class="form-control" id="userContactPhone_0_0_phone" field="phone" name="UserContactPhone[phone]" type="text" maxlength="255">                <span class="help-block">
+                                    </span>
+            </div>
+            <div class="col-sm-1"></div>
+        </div>
+        </div>
+        <input class="form-control" id="qualifications" field="qualifications" name="UserContact[qualifications]" type="hidden">
+    </div>
+</div>
+        </div>
+    </div>
+<script>
+    UserData.contacts.max = 3;
+</script>
+<div class="ucoform">
+    <div class="form-group" style="margin-bottom: 0px;">
+        <div class="col-sm-10 col-sm-offset-2">
+            <h4>Контактная информация</h4>
+        </div>
+    </div>
+    <div class="tmbnal" validateblock="contact">
+    <div class="caption">
+	<div style="height: 21px;">
+	    <button type="button" class="close pull-right" onclick="UserData.contacts.delContact(this);return false;" style="display:none;">×</button>
+	</div>
+        <!--Контакт-->
+    </div>
+    <div class="col-sm-12" style="top: -6px;">
+                    <div class="form-group">
+                <label class="col-sm-2 col-label control-label small" for="userContact_0_title">Название</label>                <div class="col-sm-10">
+                    <input class="form-control" id="userContact_0_title" field="title" name="UserContact[title]" type="text" maxlength="255">                    <span class="help-block">
+                                            </span>
+                </div>
+            </div>
+                    <div class="form-group">
+                <label class="col-sm-2 col-label control-label small" for="userContact_0_fio">ФИО</label>                <div class="col-sm-10">
+                    <input class="form-control" id="userContact_0_fio" field="fio" name="UserContact[fio]" type="text" maxlength="255">                    <span class="help-block">
+                                            </span>
+                </div>
+            </div>
+                <div class="mails">
+                    <div class="form-group">
+            <label class="col-sm-2 col-label control-label small" for="userContactMail_0_0_mail">E-mail</label>            <div class="col-sm-9">
+                <input class="form-control" id="userContactMail_0_0_mail" field="mail" name="UserContactMail[mail]" type="text" maxlength="255">                <span class="help-block">
+                                    </span>
+            </div>
+            <div class="col-sm-1"><a href="http://future.r-broker.ru/user_administration/#" class="addEmail" onclick="UserData.contacts.addEmail(this);return false;"><span class="glyphicon glyphicon-plus-sign"></span></a></div>
+        </div>
+        </div>
+        <div class="phones">
+                    <div class="form-group">
+            <label class="col-sm-2 col-label control-label small" for="userContactPhone_0_0_phone">Телефон</label>            <div class="col-sm-9">
+                <input class="form-control" id="userContactPhone_0_0_phone" field="phone" name="UserContactPhone[phone]" type="text" maxlength="255">                <span class="help-block">
+                                    </span>
+            </div>
+            <div class="col-sm-1"><a href="http://future.r-broker.ru/user_administration/#" class="addPhone" onclick="UserData.contacts.addPhone(this);return false;"><span class="glyphicon glyphicon-plus-sign"></span></a></div>
+        </div>
+        </div>
+        <input class="form-control" id="qualifications" field="qualifications" name="UserContact[qualifications]" type="hidden">
+    </div>
+</div>
+            <div class="form-group">
+        <div class="col-sm-10 col-sm-offset-2">
+            <a href="http://future.r-broker.ru/user_administration/#" class="addContact" onclick="UserData.contacts.addContact(this);return false;">+ добавить контакт</a>
+        </div>
+    </div>
+    </div>
+		    </div>
+		</div>
+		<div class="hidable hidable_agency">
+		    <legend>Параметры</legend>
+<div class="row">
+            <div style="padding-left: 20px;">Менеджер
+            <select class="form-control managerAssign" id="managerAssignAg">
+                <option value="">нет менеджера</option>
+                                    <option value="48022">
+                        sotr_agency_r3                    </option>
+                                    <option value="48073">
+                        sotrr_agency_r3                    </option>
+                                    <option value="48361">
+                        test1222222222                    </option>
+                                    <option value="48362">
+                        sotrr_agency_r3_1                    </option>
+                                    <option value="48363">
+                        sotrr_agency_r3_2                    </option>
+                                    <option value="48365">
+                        sotrr_agency_r3_3                    </option>
+                                    <option value="48366">
+                        sotrr_agency_r3_4                    </option>
+                                    <option value="48367">
+                        sotrr_agency_r3_5                    </option>
+                                    <option value="48369">
+                        sotr_agency_r3778                    </option>
+                                    <option value="48368">
+                        sotr_agency_r377                    </option>
+                            </select>
+        </div>
+    </div>
+
+
+		</div>
+        <div class="hidable hidable_emploee">
+            <legend>Доступ к клиентам агенства</legend>
+<div class="">
+    <div class="form" style="padding-left: 40px;">
+        <div class="form-group">
+            <label><input type="radio" class="radioPos clientEmploeeControlAccessClient" name="controlAccessClient" value="all" checked="true"> Видит всех клиентов агенства</label>
+        </div>
+        <div class="form-group">
+            <label><input type="radio" class="radioPos clientEmploeeControlAccessClient" name="controlAccessClient" value="current"> Видит только назначенных ему</label>
+        </div>
+
+
+
+
+
+        <div class="clientECAList" style="display: none; margin-left: 15px">
+                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="47877"> test333333<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="47878"> test3333333<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="47879"> tests123<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="47880"> tests321<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="47881"> tests32154<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="47882"> testtest@test.com<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="47883"> testtes1t@test.com<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="47884"> testetst<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="47885"> testtes3t@test.com<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="47886"> test3333333333<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="47890"> test792388<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="47891"> tetstest<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="47892"> test2398239<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="47893"> tesetstetste<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="47894"> test2732888<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="47974"> testbill3<br>
+            </div>
+                                                                                <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48024"> test2837283<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48025"> test298329382888<br>
+            </div>
+                                                                                <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48034"> test_bill33484<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48069"> bill_test6@test.test<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48072"> asvasd@wef.wef<br>
+            </div>
+                                                                                <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48208"> test_1c@test.test<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48249"> test_bill_103<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48250"> test_bill_100003<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48251"> test_bill_10000003<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48252"> test_bill11103<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48253"> bill_test100000003<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48262"> tets999999999<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48263"> test45333333<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48265"> test332352133333333<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48266"> sdfvsdvf234234<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48268"> test233230230<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48347"> test209302392<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48348"> test99900099<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48354"> test23021111<br>
+            </div>
+                                                                                                                                                                                                                                                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48370"> billl_tessst<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48371"> tbill_r2<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48372"> ttbill_r3<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48504"> test10749238<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48523"> test27832783<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48524"> asv2323asd<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48526"> test_kl322332<br>
+            </div>
+                                                    <div class="form-group">
+                <input type="checkbox" class="clientEmploeeControlAccessClientList" name="clientEmploeeControlAccessClientList[]" value="48529"> kl_bl_103<br>
+            </div>
+                                    </div>
+</div>
+</div>
+
+
+            <legend>Доступ к биллингу клиентов</legend>
+<div class="">
+    <div class="form" style="padding-left: 40px;">
+        <div class="form-group">
+            <label><input type="radio" class="radioPos clientEmploeeControlBilling" name="controlBilling" value="yes" checked="true"> Доступ открыт</label>
+        </div>
+        <div class="form-group">
+            <label><input type="radio" class="radioPos clientEmploeeControlBilling" name="controlBilling" value="no"> Доступ закрыт</label>
+        </div>
+    </div>
+</div>
+
+
+        </div>
+		<div class="hidable hidable_client">
+		    <legend>Параметры</legend>
+    <div style="padding-left: 20px; margin-top: 10px;">Менеджер
+        <select class="form-control managerAssign" id="managerAssignCl">
+            <option value="">нет менеджера</option>
+                                        <option value="48022">
+                    sotr_agency_r3                </option>
+                            <option value="48073">
+                    sotrr_agency_r3                </option>
+                            <option value="48361">
+                    test1222222222                </option>
+                            <option value="48362">
+                    sotrr_agency_r3_1                </option>
+                            <option value="48363">
+                    sotrr_agency_r3_2                </option>
+                            <option value="48365">
+                    sotrr_agency_r3_3                </option>
+                            <option value="48366">
+                    sotrr_agency_r3_4                </option>
+                            <option value="48367">
+                    sotrr_agency_r3_5                </option>
+                            <option value="48369">
+                    sotr_agency_r3778                </option>
+                            <option value="48368">
+                    sotr_agency_r377                </option>
+                    </select>
+    </div>
+<legend style="margin-top: 20px;">Закрепленные клиенты
+<!--    <a onclick="CLSD.open(UCOE.getIds(),'UserCreateDialog','clientContainer'); return false;" class="linkInLegend">+ настроить</a>-->
+</legend>
+<div class="" style="max-height: 130px; overflow-y: scroll;">
+    <div id="clientContainer">
+        <div class="emptyList">Нет подключенных аккаунтов</div>
+    </div>
+</div>
+		</div>
+		<div class="hidable hidable_emploee originalEmploee">
+		    		</div>
+		<div class="hidable hidable_client_emploee originalClientEmploee">
+		    <legend>Доступ к рекламным кампаниям</legend>
+<div class="">
+    <div class="form" style="padding-left: 40px;">
+	<div class="form-group">
+	    <label><input type="radio" class="radioPos clientEmploeeControlAve" name="controlAve" value="no" checked="true"> Просмотр</label>
+	</div>
+    <div class="form-group">
+        <label><input type="radio" class="radioPos clientEmploeeControlAve" name="controlAve" value="noBilling"> Управление без биллинга</label>
+    </div>
+	<div class="form-group">
+	    <label><input type="radio" class="radioPos clientEmploeeControlAve" name="controlAve" value="yes"> Просмотр, управление, биллинг.</label>
+	</div>
+    </div>
+</div>
+
+
+		</div>
+		</form>	    </div>
+	    <div class="modal-footer">
+            <spna class="check_user_account_block">
+                <img src="./index_files/loading.gif" alt="">
+                Проверка реквизитов!
+            </spna>
+            <spna class="check_user_account_block_accept">
+                Подтвердите создание!
+            </spna>
+                            <button id="createUser" type="button" onclick="UCD.createUser.send();
+                        return false;" class="btn btn-ok bsizeok">Создать</button>
+                <button type="button" class="btn btn-cancel bsizeok" data-dismiss="modal">Отмена</button>
+            	    </div>
+	</div>
+    </div>
+</div>
+<script type="text/javascript">
+    jQuery(document).ready(function(){
+	var levels = jQuery.parseJSON('{"client":11,"emploee":4,"client_emploee":4,"agency":13}');
+	UCD.init(levels);
+            });
+</script>
+<div id="ManagerSelectDialog" class="modal fade">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+                <h4 class="modal-title">Назначение менеджера</h4>
+            </div>
+            <div class="modal-body">
+                <div>
+                                            <div style="margin-bottom: 0px; ">
+                            <table class="table table-striped" style="margin-bottom: 0px;">
+                                <thead>
+                                    <tr>
+                                        <th class="chWidth"></th>
+                                        <th>Логин</th>
+                                    </tr>
+                                    <tr>
+                                        <th class="chWidth"></th>
+                                        <th><input class="form-control filter" fval="login" ftype="substr" style="width: 250px;"></th>
+                                    </tr>
+                                </thead>
+                            </table>
+                        </div>
+                        <div>
+                            <table class="table table-striped" style="margin-bottom: 0px;">
+                                <tbody>
+                                    <tr login="">
+                                        <td class="chWidth"><input type="radio" class="clSell" id="sellCl_" name="manager" value="" login=""></td>
+                                        <td><label for="sellCl_">Нет менеджера</label></td>
+                                        <td></td>
+                                    </tr>
+                                                                                                                <tr class="filtered" login="sotr_agency_r3">
+                                            <td class="chWidth"><input type="radio" class="clSell" id="sellCl_48022" name="manager" value="48022" login="sotr_agency_r3"></td>
+                                            <td><label for="sellCl_48022">sotr_agency_r3</label></td>
+                                            <td>sotr_agency_r3</td>
+                                        </tr>
+                                                                            <tr class="filtered" login="sotrr_agency_r3">
+                                            <td class="chWidth"><input type="radio" class="clSell" id="sellCl_48073" name="manager" value="48073" login="sotrr_agency_r3"></td>
+                                            <td><label for="sellCl_48073">sotrr_agency_r3</label></td>
+                                            <td>sotrr_agency_r3</td>
+                                        </tr>
+                                                                            <tr class="filtered" login="test1222222222">
+                                            <td class="chWidth"><input type="radio" class="clSell" id="sellCl_48361" name="manager" value="48361" login="test1222222222"></td>
+                                            <td><label for="sellCl_48361">test1222222222</label></td>
+                                            <td>test1222222222</td>
+                                        </tr>
+                                                                            <tr class="filtered" login="sotrr_agency_r3_1">
+                                            <td class="chWidth"><input type="radio" class="clSell" id="sellCl_48362" name="manager" value="48362" login="sotrr_agency_r3_1"></td>
+                                            <td><label for="sellCl_48362">sotrr_agency_r3_1</label></td>
+                                            <td>sotrr_agency_r3_1</td>
+                                        </tr>
+                                                                            <tr class="filtered" login="sotrr_agency_r3_2">
+                                            <td class="chWidth"><input type="radio" class="clSell" id="sellCl_48363" name="manager" value="48363" login="sotrr_agency_r3_2"></td>
+                                            <td><label for="sellCl_48363">sotrr_agency_r3_2</label></td>
+                                            <td>sotrr_agency_r3_2</td>
+                                        </tr>
+                                                                            <tr class="filtered" login="sotrr_agency_r3_3">
+                                            <td class="chWidth"><input type="radio" class="clSell" id="sellCl_48365" name="manager" value="48365" login="sotrr_agency_r3_3"></td>
+                                            <td><label for="sellCl_48365">sotrr_agency_r3_3</label></td>
+                                            <td>sotrr_agency_r3_3</td>
+                                        </tr>
+                                                                            <tr class="filtered" login="sotrr_agency_r3_4">
+                                            <td class="chWidth"><input type="radio" class="clSell" id="sellCl_48366" name="manager" value="48366" login="sotrr_agency_r3_4"></td>
+                                            <td><label for="sellCl_48366">sotrr_agency_r3_4</label></td>
+                                            <td>sotrr_agency_r3_4</td>
+                                        </tr>
+                                                                            <tr class="filtered" login="sotrr_agency_r3_5">
+                                            <td class="chWidth"><input type="radio" class="clSell" id="sellCl_48367" name="manager" value="48367" login="sotrr_agency_r3_5"></td>
+                                            <td><label for="sellCl_48367">sotrr_agency_r3_5</label></td>
+                                            <td>sotrr_agency_r3_5</td>
+                                        </tr>
+                                                                            <tr class="filtered" login="sotr_agency_r3778">
+                                            <td class="chWidth"><input type="radio" class="clSell" id="sellCl_48369" name="manager" value="48369" login="sotr_agency_r3778"></td>
+                                            <td><label for="sellCl_48369">sotr_agency_r3778</label></td>
+                                            <td>sotr_agency_r3778</td>
+                                        </tr>
+                                                                            <tr class="filtered" login="sotr_agency_r377">
+                                            <td class="chWidth"><input type="radio" class="clSell" id="sellCl_48368" name="manager" value="48368" login="sotr_agency_r377"></td>
+                                            <td><label for="sellCl_48368">sotr_agency_r377</label></td>
+                                            <td>sotr_agency_r377</td>
+                                        </tr>
+                                                                    </tbody>
+                            </table>
+                        </div>
+                                    </div>
+            </div>
+            <div class="modal-footer">
+                <button id="setManagerBtn" type="button" onclick="MSD.setManager();
+                        return false;" class="btn btn-info">Назначить</button>
+                <button type="button" class="btn btn-default" onclick="MSD.close()">Отмена</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .padbox.tab-content .row {
+        min-height: 350px;
+    }
+</style>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            let platform = ''
+
+            if(platform !== '') {
+                $('.addAccLink').click();
+                $('#addAccountBlockTS > div.modal-header > form > select option[value=""]')
+                    .prop('selected', true)
+                    .trigger('change')
+            }
+        })
+    </script>
+<!--<style type="text/css">
+    .helpHolderWidnow{
+        position: fixed;
+        right: -790px;
+        top:0px;
+        height: 100vh;
+        width: 800px;
+        z-index: 1000;
+    }
+    .helpBody{
+        width: 790px;
+        height: 100%;
+        background-color: white;
+        position: absolute;
+        right: 0px;
+        border-left: 1px #ccc solid;
+        padding: 0px;
+    }
+    .helpBody h3{
+        color: #AAA;
+    }
+    .helpBody p,.helpBody ul{
+        color: #696969;
+    }
+    .helpBody img{
+        margin: 0px 15px 15px 0px;
+        width: 100%;
+    }
+    .helpPopUpTip{
+        width: 200px;
+        height: 160px;
+        font-size: 22px;
+        background-color: #5cb85c;
+        color: white;
+        -webkit-transform: rotate(270deg);
+        transform: rotate(270deg);
+        position: absolute;
+        bottom: 100px;
+        left: -55px;
+        padding: 5px;
+        text-align: center;
+        cursor: pointer;
+    }
+    .helpPopUpTip:hover{
+        background-color: #398439;
+        color: white;
+    }
+
+    .overlayHelp{
+        display: none;
+        z-index: 999;
+        opacity: 0.25;
+        background: black;
+        -webkit-box-shadow: inset 0 1px 1px rgba(0,0,0,.075);
+        box-shadow: inset 0 1px 1px rgba(0,0,0,.075);
+        -webkit-transition: border-color ease-in-out .15s,box-shadow ease-in-out .1;
+        transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s;
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        -webkit-overflow-scrolling: touch;
+        outline: 0;
+    }
+    .helpContent {
+        overflow-y: scroll; height: 100vh; padding: 5px 20px;
+    }
+    .competitionHelpBtnHolder{
+        float: right!important;
+    }
+    .competitionHelpBtn {
+        color: #ffffff!important;
+        background-color: #5cb85c!important;
+        font-size: 24px!important;
+        padding: 3px 50px!important;
+    }
+    .competitionHelpBtn:hover {
+        background-color: #398439!important;
+    }
+</style>
+<div class="helpHolderWidnow" style=" display: none">
+    <div class="helpPopUpTip" state="closed">
+        превьюпомощь <span class="glyphicon glyphicon-chevron-up" style="margin-left: 5px;"></span>
+    </div>
+    <div class="helpBody">
+        <div class="helpContent">            
+                    </div>
+    </div>
+</div>
+<div class="overlayHelp">&nbsp;</div>
+<script type="text/javascript">
+    jQuery(document).ready(function () {
+        if(!api.help) {
+            api.help = {};
+        }
+        api.help.id = ;
+        api.help.mainOpenSaved = false;
+        api.help.exampleOpenSaved = false;
+        api.help.exampleOpenSave = function() {
+            if(!api.help.exampleOpenSaved) {
+                api.help.exampleOpenSaved = true;
+                jQuery.ajax('/help_administration/stat/examples/hid/'+api.help.id, {});
+            }
+            return true;
+        };
+        jQuery('.competitionHelpBtn').click(function () {
+            jQuery('.helpPopUpTip').trigger('click');
+            return false;
+        });
+        jQuery('.helpHolderWidnow').show();
+        jQuery('.overlayHelp').click(function () {
+            jQuery('.helpPopUpTip').attr('state', 'closed');
+            jQuery('.helpPopUpTip').find('.glyphicon').addClass('glyphicon-chevron-up');
+            jQuery('.helpPopUpTip').find('.glyphicon').removeClass('glyphicon-chevron-down');
+            jQuery('.helpHolderWidnow').animate({right: -790}, 'fast');
+            jQuery('.overlayHelp').hide();
+        });
+        jQuery('.helpPopUpTip').click(function () {
+            if (jQuery(this).attr('state') == 'closed') {
+                if(!api.help.mainOpenSaved) {
+                    api.help.mainOpenSaved = true;
+                    jQuery.ajax('/help_administration/stat/main/hid/'+api.help.id, {});
+                }
+                jQuery(this).attr('state', 'open');
+                jQuery(this).find('.glyphicon').addClass('glyphicon-chevron-down');
+                jQuery(this).find('.glyphicon').removeClass('glyphicon-chevron-up');
+                jQuery('.helpHolderWidnow').animate({right: 0}, 'fast');
+                jQuery('.overlayHelp').show();
+                 api.help.settings.editing.loadPreview();             } else {
+                jQuery(this).attr('state', 'closed');
+                jQuery(this).find('.glyphicon').addClass('glyphicon-chevron-up');
+                jQuery(this).find('.glyphicon').removeClass('glyphicon-chevron-down');
+                jQuery('.helpHolderWidnow').animate({right: -790}, 'fast');
+                jQuery('.overlayHelp').hide();
+            }
+        });
+    });
+</script>
+-->    </div>
+</div>
+                            </div>
+                        </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal -->
+        <div class="modal fade" id="multipurpose-modal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+            <div class="modal-dialog modal-lg" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <div class="row">
+                            <div class="col-sm-12 modal-header-row">
+                                <span class="modal-title"></span>
+                                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                    <span aria-hidden="true">×</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-body">
+                        <div class="scroll-container text-center">
+                            <img src="./index_files/ajax-loader-big.gif" class="gridLoader">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade" id="eventCallModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalLabel">Информация по текущему звонку</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">×</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Закрыть</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <script type="text/javascript" src="./index_files/jquery.yiigridview.js"></script>
+<script type="text/javascript" src="./index_files/sizer.js"></script>
+<script type="text/javascript" src="./index_files/bootstrap-editable.min.js"></script>
+<script type="text/javascript" src="./index_files/index(3).js"></script>
+<script type="text/javascript" src="./index_files/index(4).js"></script>
+<script type="text/javascript" src="./index_files/index(5).js"></script>
+<script type="text/javascript" src="./index_files/attachments.js"></script>
+<script type="text/javascript">
+/*<![CDATA[*/
+jQuery.fn.editable.defaults.mode='inline'
+jQuery.fn.editableform.buttons ='<button class="btn btn-sm btn-success editable-submit">сохранить</button><button class="btn btn-sm btn-info editable-cancel">отмена</button>'
+jQuery(function($) {
+jQuery('#user-accounts-full').yiiGridView({'ajaxUpdate':['user\x2Daccounts\x2Dfull'],'ajaxVar':'ajax','pagerClass':'pagination','loadingClass':'grid\x2Dview\x2Dloading','filterClass':'filters','tableClass':'table\x20table\x2Dstriped\x20table\x2Dcondensed\x20table\x2Dhover\x20bluetable\x20editPlan\x20table','selectableRows':1,'enableHistory':false,'updateSelector':'\x7Bpage\x7D,\x20\x7Bsort\x7D','filterSelector':'\x7Bfilter\x7D','url':'\x2Fuser_administration\x2Fclients','pageVar':'page','beforeAjaxUpdate':function(id) { jQuery("#user-accounts-full .gridloader").show();jQuery("#user-accounts-full .scroll-container .table").css("opacity",0.3); },'afterAjaxUpdate':function(id,data){jQuery("#user-accounts-full .gridloader").hide(); jQuery('table.block_parent').each(function(key, value){$this = jQuery(value); 
+        var titles = [];
+        $this.find('tbody tr').each(function(index, tr) {
+            var client = jQuery(tr).attr("ydclient")
+            if (titles.indexOf(client) !== -1) {
+                jQuery(tr).remove();
+            }
+            titles.push(client)
+        });
+        jQuery('tr#userAccountRow_' + $this.attr('data-parent')).after($this.find('tbody').html()); })} });
+jQuery('#userslist').yiiGridView({'ajaxUpdate':['userslist'],'ajaxVar':'ajax','pagerClass':'pagination','loadingClass':'grid\x2Dview\x2Dloading','filterClass':'filters','tableClass':'table\x20table\x2Dstriped\x20table\x2Dcondensed\x20table\x2Dhover\x20bluetable\x20editPlan\x20table','selectableRows':1,'enableHistory':false,'updateSelector':'\x7Bpage\x7D,\x20\x7Bsort\x7D','filterSelector':'\x7Bfilter\x7D','url':'\x2Fuser_administration\x2Fclients\x2FclientList','pageVar':'page','beforeAjaxUpdate':function(id) { jQuery("#userslist .gridloader").show();jQuery("#userslist .scroll-container .table").css("opacity",0.3);tableInit(); },'afterAjaxUpdate':function(id,data){jQuery("#userslist .gridloader").hide();tableInit();if(jQuery("[name='FiltersUsers[login]']").val() != '') clients.showContrpartiesFind()}});
+jQuery('.x-edit').editable();
+});
+/*]]>*/
+</script>
+
+
+<div class="daterangepicker ltr show-calendar opensleft"><div class="ranges"></div><div class="calendar left"><div class="calendar-table"></div><div class="calendar-time" style="display: none;"></div></div><div class="calendar right"><div class="calendar-table"></div><div class="calendar-time" style="display: none;"></div></div><div class="drp-buttons"><span class="drp-selected"></span><button class="cancelBtn btn btn-sm btn-default" type="button">Сбросить фильтр</button><button class="applyBtn btn btn-sm btn-primary" disabled="disabled" type="button">Применить</button> </div></div></body></html>

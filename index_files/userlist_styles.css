@@ -1,0 +1,202 @@
+/* UserList Widget Styles */
+
+/* Filters row */
+.filtersul {
+    display: flex;
+    align-items: center;
+    min-height: auto !important;
+    padding-bottom: 20px;
+}
+
+.filtersul span:first-child {
+    min-width: 100px;
+}
+
+/* Settings block */
+.block__settings_user_list_widget {
+    /* Add positioning and visibility styles as needed */
+}
+
+.settings_user_list_widget {
+    /* Add container styles */
+}
+
+.settings_user_list_widget > div:first-child {
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-between;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 15px;
+}
+
+/* Create user section */
+.create-user-section {
+    margin-bottom: 10px;
+    margin-left: 10px;
+    float: left;
+}
+
+.create-user-section a {
+    margin-right: 15px;
+}
+
+.create-user-section a:last-child {
+    margin-left: 20px;
+}
+
+.clear-both {
+    clear: both;
+}
+
+/* File modal */
+#fileModal .modal-dialog {
+    width: 300px;
+}
+
+#fileModal .modal-content {
+    text-align: center;
+}
+
+/* Create by Google Doc modal */
+#createByGoogleDoc .modal-header {
+    border: none;
+}
+
+#createByGoogleDoc .close {
+    margin-top: -20px;
+}
+
+.linkModalError p {
+    color: #ff0000;
+}
+
+/* Info block modal */
+.infoBlockModal .gridLoader {
+    width: 20px;
+}
+
+/* Employee clients dialog */
+#EmploeeClientsDialog .modal-body > div {
+    height: 400px;
+    overflow-y: scroll;
+}
+
+/* Grid loader styles */
+.gridLoader {
+    /* Add styles for grid loader if needed */
+}
+
+/* Loader styles */
+.loader {
+    display: none;
+}
+
+/* Show/hide utilities */
+.hidden {
+    display: none;
+}
+
+.showOnHover {
+    /* Add hover-specific styles */
+}
+
+/* Small padding utility */
+.smPad {
+    /* Add small padding styles */
+}
+
+/* Empty list message */
+.emptyList {
+    /* Add styles for empty list message */
+}
+
+/* User row specific styles */
+.canBeFiltered.showHover {
+    /* Add hover effects for user rows */
+}
+
+/* Form control styles for filtering */
+.form-control.filtering {
+    /* Add specific styles for filter inputs */
+}
+
+.form-control.filtering.filterFTShort {
+    /* Add styles for short filter inputs */
+}
+
+/* Date picker styles */
+.dPicker {
+    /* Add date picker specific styles */
+}
+
+/* Icons */
+.iconSettings {
+    /* Add settings icon styles */
+    cursor: pointer;
+}
+
+/* Table styles */
+.table.table-striped.table-condensed.table-hover.bluetable.editPlan {
+    /* Add specific table styles */
+}
+
+/* Info step styles */
+.infoStep1,
+.infoStep2 {
+    display: none;
+}
+
+.userRegisterStep1,
+.userRegisterStep2 {
+    display: none;
+}
+
+.error {
+    display: none;
+}
+
+/* Triangle and loader icons */
+.triangle,
+.lineLoader,
+.collapsed.up {
+    /* Add triangle and loader icon styles */
+}
+
+/* Modal positioning */
+.modal .modal-dialog {
+    /* Add modal dialog positioning if needed */
+}
+
+/* Input group styles */
+.input-group.date {
+    /* Add date input group styles */
+}
+
+/* Button spacing */
+.btn + .btn {
+    /* Add button spacing if needed */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .filtersul {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .filtersul span:first-child {
+        min-width: auto;
+        margin-bottom: 10px;
+    }
+    
+    .create-user-section {
+        margin-left: 0;
+        float: none;
+    }
+    
+    .settings_user_list_widget > div:first-child {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

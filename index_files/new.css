@@ -1,0 +1,84 @@
+.infoBlockContent .infoBlockLine span {
+    display: inline-block;
+}
+.infoBlockLine {
+    padding: 10px;
+    height: 50px;
+    border-bottom: 1px solid #E4E4E4;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.lastSpan .blockField .value {
+    white-space: nowrap;
+    overflow-x: hidden;
+    text-overflow: ellipsis;
+}
+
+.infoBlockLine > span:first-child {
+    color: #ccc;
+    width: 130px;
+}
+.infoBlockTitleColor {
+    width: 6px;
+    height: 20px;
+    display: inline-block;
+    position: relative;
+    top: 3px;
+    margin-right: 5px;
+}
+.infoBlock {
+    background: #fff;
+    padding: 20px;
+    width: 80%;
+    border-radius: 10px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+.infoBlock table thead{
+    background: #F6F9FC;
+}
+.infoBlock table td {
+    border-top: 1px solid #ccc;
+    border-left: 1px solid #ccc;
+    border-right: 1px solid #ccc;
+}
+.infoBlock table td:first-child {
+    border-left: none;
+}
+.infoBlock table td:last-child {
+    border-right: none;
+}
+.infoBlock table tr td {
+    padding: 10px;
+    width: 150px;
+    overflow: hidden;
+}
+.TasksTable td {
+    text-align: center;
+}
+.infoBlockLine ul {
+    padding: 0;
+    margin: 0;
+}
+.infoBlockLine [usercardblock] {
+    margin: 0 !important;
+}
+/*.noBorder tr td{
+    border: none !important;
+}*/
+#filterByStatus a{
+    font-size: 14px;
+}
+#filterByStatus a.active {
+    color: #000;
+}
+
+@media (max-width: 1366px) and (min-width: 100px) {
+    .infoBlock {
+        width: auto;
+        margin: 0;
+    }
+}

@@ -1,0 +1,111 @@
+.fmHead{
+    max-width: 100%;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-family: "Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-size: 18px;
+    line-height: 1.42857143;
+    color: #aaa;
+}
+.addFileHolder{
+    margin-left: 20px;
+}
+.addFileHint{
+    margin-left: 5px;
+    color: lightgray;
+}
+.noFilesHint{
+    color: lightgray;
+    font-style: italic;
+    padding-left: 0px;
+}
+.aFileList{
+    padding: 10px;
+}
+.aFileList.row{
+    padding: 0px;
+}
+.fnDel:hover{
+    cursor: pointer;
+}
+.fnName{
+    color: #aaa;
+    word-break: break-all;
+}
+.fnSize{
+    color: #aaa;
+}
+.fnDate{
+    color: #aaa;
+}
+
+.fullcard-attachments {
+    margin-bottom: 15px;
+}    
+.fullcard-attachments fullcard-block .js-control {
+    margin-top: -2px;
+}    
+
+.fullcard-attachments .aFileList {
+    padding: 0 0 0 0;
+}   
+
+.fullcard-attachments .aFileList-table table th {
+    font-weight: normal;
+    color: gray;
+    font-size: 85%;
+}
+
+/*
+
+.fullcard-attachments .aFileList-table table tr th {
+    text-align: center;
+}
+.fullcard-attachments .aFileList-table table tr th {
+    padding: 2px  2px 2px 2px;
+    text-align: center;
+    font-weight: normal;
+    background-color: #E7E9EA;
+}
+.fullcard-attachments .aFileList-table table tr td {
+    padding: 2px  2px 2px 5px;
+}
+*/
+.fullcard-attachments .aFileList-table table tr td.center {
+    text-align: center;
+}
+/*
+.fullcard-attachments .aFileList-table table tr:nth-child(even) td{
+    background-color: #E7E9EA;
+}
+*/
+.fullcard-attachments .aFileList-table .alert {
+    margin-bottom: 0px;
+}
+
+.attachment-preview {
+    margin-left: 5px;
+    cursor: pointer;
+    vertical-align: text-bottom;
+    color: #009fda;
+}
+.attachment-preview:hover {
+    color: #2a6496;
+}
+.attachment-preview-holder {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    top: -150px;
+    left: -150px;
+    background-color: #ffffff;
+    border: 1px solid #eaeaea;
+    cursor: pointer;
+    z-index: 10000;
+    padding: 5px;
+}
+
+.attachment-preview-holder img {
+    max-height: 100%;
+    max-width: 100%;
+}

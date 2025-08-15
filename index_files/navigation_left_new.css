@@ -1,0 +1,78 @@
+/* Стили для navigation_left_new.php - вынесенные inline-стили */
+
+/* Стили для контейнера аватара менеджера */
+.nav-manager-avatar-container {
+    height: 57px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Стили для элементов FAQ */
+.nav-faq-container {
+    position: absolute;
+    width: 200px;
+    margin-left: -20px;
+}
+
+/* Стили для видео контейнера */
+.nav-video-container {
+    position: absolute;
+    width: 200px;
+    margin-left: -2px;
+}
+
+/* Стили для кнопки сворачивания сайдбара */
+.nav-sidebar-collapse {
+    cursor: pointer;
+    position: fixed;
+}
+
+/* Стили для субменю с отступом 20px */
+.nav-submenu-margin20 {
+    margin-top: 20px;
+}
+
+/* Стили для автослоя с отрицательным отступом */
+.nav-auto-layer-negative {
+    margin-top: -2px;
+}
+
+/* Стили для контейнера выхода */
+.nav-exit-container {
+    margin-top: 34px !important;
+}
+
+/* Стили для имени пользователя */
+.nav-name-container {
+    padding-right: 55px;
+    padding-left: 5px;
+    margin-top: 34px !important;
+}
+
+/* Стили для текста управления с отступом */
+.nav-management-text {
+    margin-left: 5px;
+}
+
+/* Стили для кнопки добавления аккаунта */
+.nav-add-account-btn {
+    display: block;
+}
+
+/* Стили для автоматического отображения */
+.nav-auto-display {
+    display: auto;
+}
+
+/* Стили для навбара со стандартным отступом */
+.nav-bar-list-margin {
+    margin-top: 50px;
+}
+
+/* Стили для иконки партнера */
+.nav-partner-icon {
+    height: 52px;
+}

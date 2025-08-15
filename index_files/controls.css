@@ -1,0 +1,82 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 25.01.2017, 10:00:59
+    Author     : alex
+*/
+.glyphicon.glyphicon-control {
+    color: lightgray;
+    cursor: pointer;
+}
+
+.glyphicon.glyphicon-control:hover {
+    color: #2a6496;
+}
+
+.js-control {
+    color: #009fda;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.js-control:not(.active):not(.disabled):hover {
+    color: #2a6496;
+    text-decoration: none;
+    border-bottom: 1px #2a6496 dashed;
+}
+
+.js-control.nodash, .js-control.nodash:hover {
+    border-bottom: none!important;
+}
+
+.js-control.active {
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    font-weight: bold;
+    border-bottom: none;
+    cursor: default;
+}
+
+.js-control.active:hover {
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: none;
+    cursor: default;
+}
+
+.js-control.disabled {
+    color: #AAAAAA;
+    cursor: default;
+    border-bottom: 1px #AAAAAA dashed;
+}
+
+.js-control.disabled:hover {
+    color: #AAAAAA;
+    cursor: default;
+}
+
+.redDot {
+    color: red;
+}
+
+.emptyList {
+    font-weight: bold;
+    color: #CCC;
+}
+
+.tasks-count {
+    color: #333;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.tasks-count a {
+    text-decoration: none;
+    color: #009fda;
+    border-bottom: 1px #009fda dashed;
+}

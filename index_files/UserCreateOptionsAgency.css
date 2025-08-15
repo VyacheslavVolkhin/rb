@@ -1,0 +1,10 @@
+.empty {
+    font-weight: bold;
+    color: lightgrey;
+    padding-left: 20px;
+    
+}
+.managerAssign{
+    width: 200px!important;
+    display: inline!important;
+}

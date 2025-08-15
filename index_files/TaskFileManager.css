@@ -1,0 +1,34 @@
+.fmHead{
+    max-width: 100%;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-family: "Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-size: 18px;
+    line-height: 1.42857143;
+    color: #aaa;
+}
+.addFileHolder{
+    margin-left: 20px;
+}
+.addFileHint{
+    margin-left: 5px;
+    color: lightgray;
+}
+.noFilesHint{
+    color: lightgray;
+    font-style: italic;
+    padding-left: 0px;
+}
+.aFileList{
+    padding: 10px;
+}
+.fnDel:hover{
+    cursor: pointer;
+}
+.fnName{
+    color: #aaa;
+    word-break: break-all;
+}
+.fnSize{
+    color: #aaa;
+}

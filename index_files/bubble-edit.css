@@ -1,0 +1,89 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 10.03.2016, 14:50:14
+    Author     : Алекс
+*/
+
+.mainBubbleEditHolder{
+    cursor: text;
+}
+.mainBubbleEditHolder .blinkPlank {
+    display: inline-block;
+    -webkit-animation: blink1 1s linear infinite;
+    animation: blink1 1s linear infinite;
+    font-size: 24px;
+    margin-top: -5px;
+}
+.mainBubbleEditHolder .bubble {
+    display: inline-block;
+    background-color: #F4F3F4;
+    border: 1px solid #E3E2E3;
+    margin: 4px 2px;
+    padding: 0px 4px;
+    cursor: move;
+}
+.mainBubbleEditHolder .bubbleText{
+    display: inline-block;
+    margin: 4px 0px;
+    padding: 0px;
+}
+.mainBubbleEditHolder .bubble.ui-sortable-placeholder{
+    height: 8px!important;
+}
+.mainBubbleEditHolder .bubble .delBubble{
+    opacity: 0;
+    cursor: pointer;
+    position: relative;
+    left: 2px;
+    top: 2px;
+    color: gray;
+}
+.mainBubbleEditHolder .bubble:hover .delBubble{
+    opacity: 1;
+}
+
+.mainBubbleEditHolder .bubble .editableBubble{
+    cursor: text;
+}
+.mainBubbleEditHolder .bubble .bubbleInput{
+    border: none;
+    background-color: #F4F3F4;
+    height: 17px;
+    position: relative;
+    top: -2px;
+}
+
+@-webkit-keyframes blink1 {
+    0% { color: rgba(34, 34, 34, 1); }
+    50% { color: rgba(34, 34, 34, 0); }
+    100% { color: rgba(34, 34, 34, 1); }
+}
+@keyframes blink1 {
+    0% { color: rgba(34, 34, 34, 1); }
+    50% { color: rgba(34, 34, 34, 0); }
+    100% { color: rgba(34, 34, 34, 1); }
+}
+
+.paletteUl {
+    list-style: none;
+    padding-left: 0px;
+    padding-top: 5px;
+}
+
+.paletteUl .paletteButton {
+    color: #428bca;
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: 12px;
+}
+.paletteUl .paletteButton:hover {
+    color: #2a6496;
+}
+
+.paletteUl .paletteHint {
+    font-size: 12px;
+}

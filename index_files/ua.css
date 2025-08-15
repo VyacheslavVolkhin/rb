@@ -1,0 +1,73 @@
+/**
+    Стили модуля пользователей
+    Created on : 01.10.2017, 22:48:38
+    Author     : Ilya Perfilyev <ilya_perfi@mail.ru>
+*/
+
+
+/* <------- Карточка пользователя ------------ */
+[usercardblock] {
+    margin-bottom: 15px;
+}
+
+[usercardblock] h4 {
+    font-weight: normal;
+    color: gray;
+    font-size: 14px;
+    margin: 0px 0px 5px;
+}
+
+[usercardblock] .userCardBlockEdit {
+    display: none;
+}
+
+[usercardblock] .userCardBlockEdit .input-group-sm {
+    margin-bottom: 5px;
+}
+
+.clientCard h3 {
+    margin-top: 0px;
+}
+
+.userCardBlockDisplay li a{
+    vertical-align: middle;
+}
+
+.blockTitle {
+    margin-bottom: 10px;
+}
+/* -------- Карточка пользователя -----------> */
+.contact-item {
+    border-radius: 5px;
+    padding: 22px 0 5px 0;
+    margin-bottom: 0!important;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+
+    -webkit-flex-wrap: wrap;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+}
+.contact-item:nth-child(odd) {
+    background-color: #f9f9f9;
+}
+.contact-item .row {
+    margin-bottom: 0!important;
+}
+.contact-item ul {
+    margin-bottom: 0;
+}
+.contact-item>div{
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+}
+.contact-item>div>div{
+    width: 100%!important;
+}
+.contact-item>.text-right>a{
+    display: inline-block;
+    margin: auto;
+    padding-bottom: 18px;
+}
