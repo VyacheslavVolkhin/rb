@@ -11,10 +11,25 @@
 .rectangle.active .side-menu-box .menu .menu .btn-menu .button-ico {
   display: block;
 }
+.rectangle.active .side-menu-box .open > .btn-menu {
+  background-color: transparent;
+}
+.rectangle.active .side-menu-box .open > .btn-menu:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
 .rectangle.active .side-menu-box .btn-menu {
   width: 36px;
   height: 36px;
   padding: 0;
+}
+.rectangle.active .side-menu-box .btn-menu.active {
+  background-color: transparent;
+}
+.rectangle.active .side-menu-box .btn-menu.active:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+.rectangle.active .side-menu-box .btn-menu:before {
+  opacity: 0;
 }
 .rectangle.active .side-menu-box .btn-menu .button-ico {
   margin: 0 auto;
@@ -26,7 +41,6 @@
   display: none;
 }
 .rectangle.active .side-menu-box .btn-menu:has(.button-toggle-menu) {
-  padding-right: 36px;
   padding-right: 0;
 }
 .side-menu-box {
@@ -48,9 +62,21 @@
   min-height: 36px;
 }
 .side-menu-box .btn-menu:has(.button-toggle-menu) {
-  padding-right: 36px;
+  padding-right: 40px;
 }
-.side-menu-box .btn-menu:hover {
+.side-menu-box .btn-menu:has(.button-toggle-menu):before {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 50%;
+  right: 32px;
+  height: 18px;
+  margin-top: -9px;
+  width: 1px;
+  background: #fff;
+}
+.side-menu-box .btn-menu:hover,
+.side-menu-box .btn-menu.active {
   background-color: rgba(255, 255, 255, 0.3);
   color: #fff;
   text-decoration: none;
@@ -75,7 +101,10 @@
 .side-menu-box .menu li {
   list-style-type: none;
   padding: 0;
-  margin: 0;
+  margin: 0 0 5px 0;
+}
+.side-menu-box .menu li:last-child {
+  margin-bottom: 0;
 }
 .side-menu-box .menu li:before {
   display: none;
@@ -90,11 +119,16 @@
 .side-menu-box .menu .menu .btn-menu .button-ico {
   display: none;
 }
+.side-menu-box .open > .btn-menu {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: #fff;
+  text-decoration: none;
+}
 .side-menu-box .open .menu {
   display: block;
 }
 .side-menu-box .open .button-toggle-menu:before {
-  rotate: 90deg;
+  rotate: -180deg;
 }
 .side-menu-box .button-toggle-menu {
   display: block;
@@ -102,13 +136,14 @@
   height: 36px;
   position: absolute;
   top: 50%;
-  right: 5px;
+  right: -1px;
   margin-top: -18px;
   z-index: 2;
   cursor: pointer;
+  rotate: 90deg;
 }
 .side-menu-box .button-toggle-menu:hover:before {
-  transform: scale(1.5);
+  transform: scale(1.3);
 }
 .side-menu-box .button-toggle-menu:before {
   content: "";

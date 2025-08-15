@@ -15,9 +15,26 @@
 				}
 			}
 		}
+		.open {
+			&>.btn-menu {
+				background-color: transparent;
+				&:hover {
+					background-color: rgba(255, 255, 255, 0.3);
+				}
+			}
+		}
 		.btn-menu {
 			width: 36px;height: 36px;
 			padding: 0;
+			&.active {
+				background-color: transparent;
+				&:hover {
+					background-color: rgba(255, 255, 255, 0.3);
+				}
+			}
+			&:before {
+				opacity: 0;
+			}
 			.button-ico {
 				margin: 0 auto;
 			}
@@ -28,7 +45,6 @@
 				display: none;
 			}
 			&:has(.button-toggle-menu) {
-				padding-right: 36px;
 				padding-right: 0;
 			}
 		}
@@ -49,9 +65,19 @@
 		text-decoration: none;
 		min-height: 36px;
 		&:has(.button-toggle-menu) {
-			padding-right: 36px;
+			padding-right: 40px;
+			&:before {
+				content: "";
+				display: block;
+				position: absolute;
+				top: 50%;right: 32px;
+				height: 18px;
+				margin-top: -9px;
+				width: 1px;
+				background: #fff;
+			}
 		}
-		&:hover {
+		&:hover, &.active {
 			background-color: rgba(255, 255, 255, 0.3);
 			color: #fff;
 			text-decoration: none;
@@ -73,7 +99,10 @@
 		li {
 			list-style-type: none;
 			padding: 0;
-			margin: 0;
+			margin: 0 0 5px 0;
+			&:last-child {
+				margin-bottom: 0;
+			}
 			&:before {
 				display: none;
 			}
@@ -92,12 +121,17 @@
 		}
 	}
 	.open {
+		&>.btn-menu {
+			background-color: rgba(255, 255, 255, 0.3);
+			color: #fff;
+			text-decoration: none;
+		}
 		.menu {
 			display: block;
 		}
 		.button-toggle-menu {
 			&:before {
-				rotate: 90deg;
+				rotate: -180deg;
 			}
 		}
 	}
@@ -105,13 +139,14 @@
 		display: block;
 		width: 36px;height: 36px;
 		position: absolute;
-		top: 50%;right: 5px;
+		top: 50%;right: -1px;
 		margin-top: -18px;
 		z-index: 2;
 		cursor: pointer;
+		rotate: 90deg;
 		&:hover {
 			&:before {
-				transform: scale(1.5);
+				transform: scale(1.3);
 			}
 		}
 		&:before {
